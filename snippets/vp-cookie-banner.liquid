@@ -8,18 +8,38 @@
     assign accept_text = settings.vp_cookie_banner_accept_text | default: '#ffffff'
     assign decline_bg = settings.vp_cookie_banner_decline_bg | default: '#ffffff'
     assign decline_text = settings.vp_cookie_banner_decline_text | default: '#1d1d1f'
-    assign btn_height = settings.vp_cookie_banner_btn_height | default: 34
+    assign btn_height = settings.vp_cookie_banner_btn_height | default: 30
   -%}
   <style>
+    #shopify-pc__banner .shopify-pc__banner__dialog,
+    #shopify-pc__banner [role='dialog'],
+    #shopify-pc__banner .shopify-pc__banner__wrapper {
+      padding: 0.65rem 1rem !important;
+      box-sizing: border-box;
+    }
+
+    #shopify-pc__banner .shopify-pc__banner__body,
+    #shopify-pc__banner .shopify-pc__banner__dialog p,
+    #shopify-pc__banner [role='dialog'] p {
+      margin: 0 0 0.5rem !important;
+      font-size: 0.8125rem !important;
+      line-height: 1.3 !important;
+    }
+
     #shopify-pc__banner .shopify-pc__banner__btns {
       display: flex;
       flex-wrap: wrap;
-      align-items: stretch;
-      gap: 0.75rem;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0 !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs {
       order: 1;
+      padding: 0 !important;
+      min-height: 0 !important;
+      font-size: 0.8125rem !important;
+      line-height: 1.2 !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btn-decline {
@@ -35,9 +55,9 @@
       box-sizing: border-box;
       min-height: {{ btn_height }}px;
       height: {{ btn_height }}px;
-      padding: 0 1.25rem;
+      padding: 0 0.9rem;
       border-radius: 2px;
-      font-size: 0.9375rem;
+      font-size: 0.8125rem;
       font-weight: 600;
       line-height: 1;
       cursor: pointer;
@@ -67,6 +87,25 @@
       filter: brightness(0.97);
       border-color: {{ decline_text }} !important;
       color: {{ decline_text }} !important;
+    }
+
+    @media screen and (max-width: 749px) {
+      #shopify-pc__banner .shopify-pc__banner__dialog,
+      #shopify-pc__banner [role='dialog'],
+      #shopify-pc__banner .shopify-pc__banner__wrapper {
+        padding: 0.55rem 0.75rem !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__body,
+      #shopify-pc__banner .shopify-pc__banner__dialog p,
+      #shopify-pc__banner [role='dialog'] p {
+        margin-bottom: 0.4rem !important;
+        font-size: 0.75rem !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__btns {
+        gap: 0.4rem;
+      }
     }
   </style>
 {%- endif -%}
