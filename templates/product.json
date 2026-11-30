@@ -72,7 +72,7 @@
             "price_color": "#0071e3",
             "text_size": "h5-size",
             "show_discount_badge": true,
-            "discount_badge_format": "amount",
+            "discount_badge_format": "percent",
             "discount_badge_label": "[value] OFF"
           }
         },
