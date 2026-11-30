@@ -2,19 +2,17 @@
   if (window.VpCardCountdown) return;
 
   var CARD_SELECTOR = '.card__countdown .samita-countdown';
+  var CARD_ROOT = '.card__countdown';
+  var IGNORE_SELECTOR = '.samita-countdown, [class*="samiCountdown"]';
   var syncing = false;
   var reinitTimer = null;
   var observedNodes = new WeakSet();
 
   function isDisplayNone(el) {
     if (!el) return true;
+    if (el.style && el.style.display === 'none') return true;
     var inline = el.getAttribute('style') || '';
-    if (/display\s*:\s*none/i.test(inline)) return true;
-    try {
-      return window.getComputedStyle(el).display === 'none';
-    } catch (e) {
-      return false;
-    }
+    return /display\s*:\s*none/i.test(inline);
   }
 
   function isRendered(el) {
@@ -30,9 +28,7 @@
       if (window.Samita && window.Samita.Countdowns && typeof window.Samita.Countdowns.init === 'function') {
         window.Samita.Countdowns.init();
       }
-    } catch (e) {
-      /* App missing or init failed — fail silently */
-    }
+    } catch (e) {}
   }
 
   function getReference(id) {
@@ -68,7 +64,7 @@
         for (var j = 0; j < duplicates.length; j++) {
           var el = duplicates[j];
           if (el === ref) continue;
-          if (isDisplayNone(el)) {
+          if (isDisplayNone(el) && el.style.display !== 'block') {
             el.style.display = 'block';
           }
         }
@@ -89,17 +85,13 @@
 
     observer.observe(el, {
       attributes: true,
-      attributeFilter: ['style'],
-      childList: true,
-      subtree: true
+      attributeFilter: ['style']
     });
   }
 
   function observeAllCardTimers(root) {
     var scope = root && root.querySelectorAll ? root : document;
-    var nodes = scope.querySelectorAll
-      ? scope.querySelectorAll(CARD_SELECTOR)
-      : [];
+    var nodes = scope.querySelectorAll ? scope.querySelectorAll(CARD_SELECTOR) : [];
     for (var i = 0; i < nodes.length; i++) {
       observeCardTimer(nodes[i]);
     }
@@ -119,21 +111,30 @@
     }, typeof delay === 'number' ? delay : 50);
   }
 
+  function nodeNeedsWork(node) {
+    if (!node || node.nodeType !== 1) return false;
+    if (node.closest && node.closest(IGNORE_SELECTOR) && !(node.matches && node.matches(CARD_ROOT))) {
+      return false;
+    }
+    if (node.matches && (node.matches(CARD_ROOT) || node.matches(CARD_SELECTOR))) return true;
+    if (node.querySelector && node.querySelector(CARD_SELECTOR)) return true;
+    return false;
+  }
+
   function onDomMutations(mutations) {
     var needsWork = false;
     for (var i = 0; i < mutations.length; i++) {
       var m = mutations[i];
-      if (m.type === 'childList') {
-        for (var j = 0; j < m.addedNodes.length; j++) {
-          var node = m.addedNodes[j];
-          if (node.nodeType !== 1) continue;
-          if (
-            (node.matches && node.matches(CARD_SELECTOR)) ||
-            (node.querySelector && node.querySelector(CARD_SELECTOR))
-          ) {
-            needsWork = true;
-            break;
-          }
+      if (m.type !== 'childList' || !m.addedNodes.length) continue;
+
+      if (m.target && m.target.closest && m.target.closest(IGNORE_SELECTOR)) {
+        continue;
+      }
+
+      for (var j = 0; j < m.addedNodes.length; j++) {
+        if (nodeNeedsWork(m.addedNodes[j])) {
+          needsWork = true;
+          break;
         }
       }
       if (needsWork) break;
@@ -142,6 +143,8 @@
   }
 
   function init() {
+    if (!document.body) return;
+
     observeAllCardTimers(document);
     syncDuplicates();
     scheduleReinit(200);

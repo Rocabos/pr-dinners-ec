@@ -84,9 +84,6 @@
 {%- endcapture -%}
 
 {{ 'vp-product-badge.css' | asset_url | stylesheet_tag }}
-{%- if vp_show_card_countdown -%}
-  {% render 'vp-card-countdown-assets' %}
-{%- endif -%}
 
 {%- if card_product.quantity_price_breaks_configured? -%}
   <link

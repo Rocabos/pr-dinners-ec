@@ -889,6 +889,9 @@
     {%- endunless -%}
 
     {% render 'vp-cookie-banner' %}
+    {%- if settings.card_countdown_enable -%}
+      {% render 'vp-card-countdown-assets' %}
+    {%- endif -%}
     {% render 'vp-consent-analytics' %}
   </body>
 </html>
