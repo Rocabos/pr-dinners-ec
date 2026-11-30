@@ -4567,11 +4567,11 @@
         "type": "range",
         "id": "vp_cookie_banner_btn_height",
         "label": "Alto de los botones",
-        "min": 28,
-        "max": 48,
+        "min": 24,
+        "max": 44,
         "step": 1,
         "unit": "px",
-        "default": 34,
+        "default": 30,
         "info": "Aceptar y Rechazar comparten el mismo alto."
       }
     ]
