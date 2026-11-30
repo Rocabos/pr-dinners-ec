@@ -1,0 +1,21 @@
+.price--on-sale .price__sale:has(.vp-pdp-discount-badge__pill) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+
+.vp-pdp-discount-badge__pill {
+  align-self: center;
+  margin-left: 0.25rem;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1.2;
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: middle;
+}

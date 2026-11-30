@@ -8,6 +8,9 @@
   - price_class: {String} Adds a price class to the price element (optional)
   - show_compare_at_price: {Boolean} Renders the compare at price if the product matches the condition (optional)
   - sale_color: {Object} Theme color setting. Optional.
+  - show_discount_badge: {Boolean} Show PDP discount badge next to compare-at price (optional)
+  - discount_badge_format: {String} percent | amount (optional)
+  - discount_badge_label: {String} Label template with [value] (optional)
 
   Usage:
   {% render 'price', product: product %}
@@ -173,6 +176,15 @@
               </s>
             </span>
           {%- endunless -%}
+
+          {%- if show_discount_badge -%}
+            {% render 'vp-pdp-discount-badge',
+              product: product,
+              use_variant: use_variant,
+              format: discount_badge_format,
+              label_text: discount_badge_label
+            %}
+          {%- endif -%}
         </div>
       {%- endif -%}
 

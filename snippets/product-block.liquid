@@ -127,6 +127,9 @@
   </div>
 
 {%- elsif block.type == 'price' -%}
+  {%- if block.settings.show_discount_badge -%}
+    {{ 'vp-pdp-discount-badge.css' | asset_url | stylesheet_tag }}
+  {%- endif -%}
   <div
     class="mb-0 no-js-hidden font-bold"
     id="price-{{ section.id }}"
@@ -139,7 +142,10 @@
       product: product,
       use_variant: true,
       price_class: block.settings.text_size,
-      sale_color: block.settings.price_color
+      sale_color: block.settings.price_color,
+      show_discount_badge: block.settings.show_discount_badge,
+      discount_badge_format: block.settings.discount_badge_format,
+      discount_badge_label: block.settings.discount_badge_label
     -%}
   </div>
 

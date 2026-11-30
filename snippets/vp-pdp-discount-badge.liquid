@@ -1,0 +1,44 @@
+{% doc %}
+  Discount badge pill for PDP price (percent or amount).
+  @param {object} product - Product Liquid object
+  @param {boolean} [use_variant] - Use selected variant pricing
+  @param {string} [format] - percent | amount
+  @param {string} [label_text] - Template with [value] placeholder
+{% enddoc %}
+{%- liquid
+  if use_variant
+    assign target = product.selected_or_first_available_variant
+  else
+    assign target = product
+  endif
+
+  assign format = format | default: 'percent'
+  assign label_tpl = label_text | default: '[value] OFF' | strip
+  if label_tpl == blank
+    assign label_tpl = '[value] OFF'
+  endif
+
+  assign discount_label = ''
+  assign dynamic_value = ''
+
+  if target.compare_at_price > target.price
+    assign saving = target.compare_at_price | minus: target.price
+    if format == 'amount'
+      if saving > 0
+        assign dynamic_value = saving | money
+      endif
+    else
+      assign pct = target.compare_at_price | minus: target.price | times: 100.0 | divided_by: target.compare_at_price | floor
+      if pct > 0
+        assign dynamic_value = pct | append: '%'
+      endif
+    endif
+
+    if dynamic_value != blank
+      assign discount_label = label_tpl | replace: '[value]', dynamic_value | replace: '{{value}}', dynamic_value | replace: '{{ value }}', dynamic_value
+    endif
+  endif
+-%}
+{%- if discount_label != blank -%}
+  <span class="vp-pdp-discount-badge__pill">{{ discount_label | escape }}</span>
+{%- endif -%}
