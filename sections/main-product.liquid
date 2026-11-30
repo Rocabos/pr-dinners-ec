@@ -1101,6 +1101,42 @@
           ],
           "default": "h4-size",
           "label": "Text size"
+        },
+        {
+          "type": "header",
+          "content": "Badge de descuento"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_discount_badge",
+          "label": "Mostrar badge de descuento",
+          "default": false,
+          "info": "Se muestra junto al precio tachado cuando hay compare-at."
+        },
+        {
+          "type": "select",
+          "id": "discount_badge_format",
+          "label": "Formato del descuento",
+          "options": [
+            {
+              "value": "percent",
+              "label": "Porcentaje (ej. 5%)"
+            },
+            {
+              "value": "amount",
+              "label": "Monto (ej. US $20.00)"
+            }
+          ],
+          "default": "percent",
+          "visible_if": "{{ block.settings.show_discount_badge }}"
+        },
+        {
+          "type": "text",
+          "id": "discount_badge_label",
+          "label": "Texto de la etiqueta",
+          "default": "[value] OFF",
+          "info": "Usa [value] para el valor dinamico. Ej. [value] OFF o [value] USD OFF.",
+          "visible_if": "{{ block.settings.show_discount_badge }}"
         }
       ]
     },

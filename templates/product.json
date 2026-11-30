@@ -70,14 +70,10 @@
           "settings": {
             "show_tax_info": false,
             "price_color": "#0071e3",
-            "text_size": "h5-size"
-          }
-        },
-        "custom_liquid_7TyzfF": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign variante = product.selected_or_first_available_variant -%}\n{%- assign sticker = '' -%}\n\n{%- if variante.compare_at_price > variante.price -%}\n  {%- assign porcentaje = variante.compare_at_price | minus: variante.price | times: 100.0 | divided_by: variante.compare_at_price | floor -%}\n  {%- if porcentaje > 0 -%}\n    {%- assign sticker = porcentaje | append: '% OFF' -%}\n  {%- endif -%}\n{%- endif -%}\n\n{% if sticker != blank %}\n  <span id=\"badge-descuento\" style=\"align-self:center; margin-left:10px; background-color:#000000; color:#FFFFFF; padding:4px 8px; border-radius:6px; font-size:11px; font-weight:bold; line-height:1.2; display:inline-block; white-space:nowrap; vertical-align:middle;\">\n    {{ sticker }}\n  </span>\n\n  <script>\n    (function () {\n      var badge = document.getElementById('badge-descuento');\n      if (!badge) return;\n      var origen = badge.parentElement;\n\n      function buscarPrecio() {\n        var zona = origen.closest('product-info, .product__info-container, .product, section') || document;\n        return zona.querySelector('.price');\n      }\n\n      function colocar() {\n        var precio = buscarPrecio();\n        if (!precio) return;\n        var destino = precio.querySelector('.price__container') || precio;\n        if (!destino.contains(badge)) {\n          if (destino === precio) { precio.style.display = 'flex'; precio.style.alignItems = 'center'; }\n          destino.appendChild(badge);\n        }\n      }\n\n      colocar();\n      window.addEventListener('load', colocar);\n\n      var precio = buscarPrecio();\n      if (precio && precio.parentElement) {\n        new MutationObserver(colocar).observe(precio.parentElement, { childList: true, subtree: true });\n      }\n    })();\n  </script>\n{% endif %}",
-            "stock_visibility": "either"
+            "text_size": "h5-size",
+            "show_discount_badge": true,
+            "discount_badge_format": "percent",
+            "discount_badge_label": "[value] OFF"
           }
         },
         "product_installment_info_rdGxyX": {
@@ -409,7 +405,6 @@
         "product_availability_info_RayMqa",
         "spacer_yabJcX",
         "price",
-        "custom_liquid_7TyzfF",
         "product_installment_info_rdGxyX",
         "custom_liquid_tLCEL9",
         "vp_pdp_benefits_diiFfc",
