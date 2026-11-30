@@ -33,23 +33,33 @@
 
     #shopify-pc__banner .shopify-pc__banner__body,
     #shopify-pc__banner .shopify-pc__banner__body p,
+    #shopify-pc__banner .shopify-pc__banner__body h1,
+    #shopify-pc__banner .shopify-pc__banner__body h2,
+    #shopify-pc__banner .shopify-pc__banner__body h3,
     .shopify-pc__banner__dialog p {
       margin: 0 0 4px !important;
       font-size: 12px !important;
       line-height: 1.2 !important;
+      text-align: center !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btns {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: center !important;
       gap: 4px !important;
       margin: 0 !important;
       padding: 0 !important;
+      width: 100% !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs {
       order: 1;
+      flex: 0 0 100% !important;
+      width: 100% !important;
+      text-align: center !important;
       padding: 0 !important;
       min-height: 0 !important;
       height: auto !important;
@@ -68,6 +78,10 @@
     #shopify-pc__banner .shopify-pc__banner__btn-accept,
     #shopify-pc__banner .shopify-pc__banner__btn-decline {
       box-sizing: border-box;
+      flex: 1 1 0 !important;
+      width: auto !important;
+      max-width: none !important;
+      min-width: 0 !important;
       min-height: {{ btn_height }}px !important;
       height: {{ btn_height }}px !important;
       padding: 0 12px !important;
@@ -106,21 +120,55 @@
     @media screen and (max-width: 749px) {
       section#shopify-pc__banner,
       #shopify-pc__banner {
-        padding-top: 3px !important;
-        padding-bottom: 3px !important;
+        padding-top: 2px !important;
+        padding-bottom: 2px !important;
         padding-left: 8px !important;
         padding-right: 8px !important;
       }
 
       #shopify-pc__banner .shopify-pc__banner__dialog,
       .shopify-pc__banner__dialog {
-        padding: 3px 8px !important;
+        padding: 2px 8px !important;
       }
 
       #shopify-pc__banner .shopify-pc__banner__body,
       #shopify-pc__banner .shopify-pc__banner__body p,
+      #shopify-pc__banner .shopify-pc__banner__body h1,
+      #shopify-pc__banner .shopify-pc__banner__body h2,
+      #shopify-pc__banner .shopify-pc__banner__body h3,
       .shopify-pc__banner__dialog p {
-        margin-bottom: 3px !important;
+        margin: 0 0 2px !important;
+        font-size: 11px !important;
+        line-height: 1.15 !important;
+        text-align: center !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__btns {
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 6px !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        margin-bottom: 2px !important;
+        font-size: 11px !important;
+        text-align: center !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__btn-accept,
+      #shopify-pc__banner .shopify-pc__banner__btn-decline {
+        flex: 1 1 calc(50% - 3px) !important;
+        width: calc(50% - 3px) !important;
+        max-width: none !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-height: 26px !important;
+        height: 26px !important;
+        padding: 0 8px !important;
         font-size: 11px !important;
       }
     }
