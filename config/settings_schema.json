@@ -4571,7 +4571,7 @@
         "max": 44,
         "step": 1,
         "unit": "px",
-        "default": 30,
+        "default": 28,
         "info": "Aceptar y Rechazar comparten el mismo alto."
       }
     ]
