@@ -1,7 +1,6 @@
 {%- comment -%}
   Styles Shopify Customer Privacy banner (#shopify-pc__banner).
   Selectors target Shopify-injected classes and may change with platform updates.
-  Shopify injects banner CSS late, so compact rules are re-applied when the banner mounts.
 {%- endcomment -%}
 {%- if settings.vp_cookie_banner_enable -%}
   {%- liquid
@@ -11,17 +10,51 @@
     assign decline_text = settings.vp_cookie_banner_decline_text | default: '#1d1d1f'
     assign btn_height = settings.vp_cookie_banner_btn_height | default: 28
   -%}
-  <style id="vp-cookie-banner-base">
+  <style id="vp-cookie-banner-compact">
+    section#shopify-pc__banner,
+    #shopify-pc__banner {
+      padding-top: 4px !important;
+      padding-bottom: 4px !important;
+      padding-left: 10px !important;
+      padding-right: 10px !important;
+      min-height: 0 !important;
+      height: auto !important;
+      box-sizing: border-box !important;
+    }
+
+    #shopify-pc__banner .shopify-pc__banner__dialog,
+    .shopify-pc__banner__dialog {
+      padding: 4px 10px !important;
+      min-height: 0 !important;
+      height: auto !important;
+      max-height: none !important;
+      box-sizing: border-box !important;
+    }
+
+    #shopify-pc__banner .shopify-pc__banner__body,
+    #shopify-pc__banner .shopify-pc__banner__body p,
+    .shopify-pc__banner__dialog p {
+      margin: 0 0 4px !important;
+      font-size: 12px !important;
+      line-height: 1.2 !important;
+    }
+
     #shopify-pc__banner .shopify-pc__banner__btns {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.4rem;
+      gap: 4px !important;
       margin: 0 !important;
+      padding: 0 !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btn-manage-prefs {
       order: 1;
+      padding: 0 !important;
+      min-height: 0 !important;
+      height: auto !important;
+      font-size: 12px !important;
+      line-height: 1.2 !important;
     }
 
     #shopify-pc__banner .shopify-pc__banner__btn-decline {
@@ -35,17 +68,16 @@
     #shopify-pc__banner .shopify-pc__banner__btn-accept,
     #shopify-pc__banner .shopify-pc__banner__btn-decline {
       box-sizing: border-box;
-      min-height: {{ btn_height }}px;
-      height: {{ btn_height }}px;
-      padding: 0 0.75rem;
+      min-height: {{ btn_height }}px !important;
+      height: {{ btn_height }}px !important;
+      padding: 0 12px !important;
       border-radius: 2px;
-      font-size: 0.75rem;
+      font-size: 12px !important;
       font-weight: 600;
-      line-height: 1;
+      line-height: 1 !important;
       cursor: pointer;
     }
 
-    /* Shopify injects banner button styles that need overriding */
     #shopify-pc__banner .shopify-pc__banner__btn-accept {
       background-color: {{ accept_bg }} !important;
       border: 1px solid {{ accept_bg }} !important;
@@ -70,117 +102,27 @@
       border-color: {{ decline_text }} !important;
       color: {{ decline_text }} !important;
     }
+
+    @media screen and (max-width: 749px) {
+      section#shopify-pc__banner,
+      #shopify-pc__banner {
+        padding-top: 3px !important;
+        padding-bottom: 3px !important;
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__dialog,
+      .shopify-pc__banner__dialog {
+        padding: 3px 8px !important;
+      }
+
+      #shopify-pc__banner .shopify-pc__banner__body,
+      #shopify-pc__banner .shopify-pc__banner__body p,
+      .shopify-pc__banner__dialog p {
+        margin-bottom: 3px !important;
+        font-size: 11px !important;
+      }
+    }
   </style>
-  <script>
-    (function () {
-      var CSS_ID = 'vp-cookie-banner-compact';
-      var btnHeight = {{ btn_height }};
-      var css =
-        'section#shopify-pc__banner,' +
-        '#shopify-pc__banner{' +
-        'padding-top:4px!important;' +
-        'padding-bottom:4px!important;' +
-        'padding-left:10px!important;' +
-        'padding-right:10px!important;' +
-        'min-height:0!important;' +
-        'height:auto!important;' +
-        'box-sizing:border-box!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__dialog,' +
-        '.shopify-pc__banner__dialog{' +
-        'padding:4px 10px!important;' +
-        'min-height:0!important;' +
-        'height:auto!important;' +
-        'max-height:none!important;' +
-        'box-sizing:border-box!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__body,' +
-        '#shopify-pc__banner .shopify-pc__banner__body p,' +
-        '.shopify-pc__banner__dialog p{' +
-        'margin:0 0 4px!important;' +
-        'font-size:12px!important;' +
-        'line-height:1.2!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__btns{' +
-        'gap:4px!important;' +
-        'margin:0!important;' +
-        'padding:0!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__btn-manage-prefs{' +
-        'padding:0!important;' +
-        'min-height:0!important;' +
-        'height:auto!important;' +
-        'font-size:12px!important;' +
-        'line-height:1.2!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__btn-accept,' +
-        '#shopify-pc__banner .shopify-pc__banner__btn-decline{' +
-        'min-height:' + btnHeight + 'px!important;' +
-        'height:' + btnHeight + 'px!important;' +
-        'padding:0 12px!important;' +
-        'font-size:12px!important;' +
-        'line-height:1!important;' +
-        '}' +
-        '@media screen and (max-width:749px){' +
-        'section#shopify-pc__banner,' +
-        '#shopify-pc__banner{' +
-        'padding-top:3px!important;' +
-        'padding-bottom:3px!important;' +
-        'padding-left:8px!important;' +
-        'padding-right:8px!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__dialog,' +
-        '.shopify-pc__banner__dialog{' +
-        'padding:3px 8px!important;' +
-        '}' +
-        '#shopify-pc__banner .shopify-pc__banner__body,' +
-        '#shopify-pc__banner .shopify-pc__banner__body p,' +
-        '.shopify-pc__banner__dialog p{' +
-        'margin-bottom:3px!important;' +
-        'font-size:11px!important;' +
-        '}' +
-        '}';
-
-      function applyCompactStyles() {
-        var el = document.getElementById(CSS_ID);
-        if (!el) {
-          el = document.createElement('style');
-          el.id = CSS_ID;
-        }
-        el.textContent = css;
-        document.head.appendChild(el);
-
-        var banner = document.querySelector('section#shopify-pc__banner, #shopify-pc__banner');
-        if (banner) {
-          banner.style.setProperty('padding-top', '4px', 'important');
-          banner.style.setProperty('padding-bottom', '4px', 'important');
-          banner.style.setProperty('min-height', '0', 'important');
-          banner.style.setProperty('height', 'auto', 'important');
-        }
-
-        var dialog = document.querySelector('#shopify-pc__banner .shopify-pc__banner__dialog, .shopify-pc__banner__dialog');
-        if (dialog) {
-          dialog.style.setProperty('padding', '4px 10px', 'important');
-          dialog.style.setProperty('min-height', '0', 'important');
-          dialog.style.setProperty('height', 'auto', 'important');
-        }
-      }
-
-      function onReady() {
-        applyCompactStyles();
-        var observer = new MutationObserver(function () {
-          if (document.querySelector('#shopify-pc__banner, .shopify-pc__banner__dialog')) {
-            applyCompactStyles();
-          }
-        });
-        observer.observe(document.documentElement, { childList: true, subtree: true });
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', onReady);
-      } else {
-        onReady();
-      }
-    })();
-  </script>
 {%- endif -%}
