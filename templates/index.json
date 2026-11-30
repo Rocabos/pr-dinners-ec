@@ -15,8 +15,8 @@
         "slide_rxd8KQ": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_iPHONE_18_PRO_1.jpg",
-            "mobile_image": "shopify://shop_images/MOB_iphone_18_pro_1.jpg",
+            "image": "shopify://shop_images/desk_iPHONE_18_PRO_2_9454aca7-f8e1-4917-a4e1-5639af1e16e4.jpg",
+            "mobile_image": "shopify://shop_images/MOB_iphone_18_pro_2_0efc13d2-2304-4ea7-88f2-f707bfffa87d.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://collections/iphone-18",
             "horizontal_offset": 0.4,
@@ -57,8 +57,8 @@
         "slide_yLYyRi": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/DESK_iPad_Air_128GB_WiF_1.jpg",
-            "mobile_image": "shopify://shop_images/MOB_iPad_Air_1.jpg",
+            "image": "shopify://shop_images/DESK_iPad_Air_128GB_WiF_2.jpg",
+            "mobile_image": "shopify://shop_images/MOB_iPad_Air_2.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://products/ipad-air",
             "horizontal_offset": -6,
@@ -99,8 +99,8 @@
         "slide_BJep7n": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_airpods_5_5.jpg",
-            "mobile_image": "shopify://shop_images/mob_airposd_5_6.jpg",
+            "image": "shopify://shop_images/desk_airpods_5_7.jpg",
+            "mobile_image": "shopify://shop_images/mob_airposd_5_6_9e403c6b-a6ba-4539-8fa5-b1a89272ed24.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://collections/airpods",
             "horizontal_offset": 0.4,
@@ -141,8 +141,8 @@
         "slide_9WgPPM": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_iPHONE_18_PRO_2.jpg",
-            "mobile_image": "shopify://shop_images/MOB_iphone_18_pro_2.jpg",
+            "image": "shopify://shop_images/desk_iPHONE_18_PRO_4.jpg",
+            "mobile_image": "shopify://shop_images/MOB_iphone_18_pro_3.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://products/iphone-17-a",
             "horizontal_offset": 0.4,
