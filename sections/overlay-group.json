@@ -252,7 +252,7 @@
       "settings": {
         "mode": "enabled",
         "show_trigger": "delay",
-        "show_delay": 4,
+        "show_delay": 15,
         "popup_id": "",
         "visibility": "both",
         "show_close": true,
@@ -274,6 +274,9 @@
         "show_success_in_popup": true,
         "success_heading": "Te damos la bienvenida a iClub",
         "success_text": "<p>Así usas tu 10% de descuento:</p>",
+        "success_step_1": "Agrega tus productos al carrito",
+        "success_step_2": "En el checkout, escribe el código BIENVENIDA",
+        "success_step_3": "Listo, el 10% se descuenta de tu compra",
         "success_message": "Te damos la bienvenida a iClub",
         "success_button_label": "Empezar a comprar",
         "success_button_link": "/",
