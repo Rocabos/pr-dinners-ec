@@ -4473,14 +4473,14 @@
         "type": "checkbox",
         "id": "seo_schema_organization",
         "label": "Add Organization schema to home page",
-        "info": "[Organization schema documentation](https://schema.org/Organization)",
+        "info": "OnlineStore schema with logo, email and social profiles. [Organization](https://developers.google.com/search/docs/appearance/structured-data/organization)",
         "default": true
       },
       {
         "type": "checkbox",
         "id": "seo_schema_searchaction",
-        "label": "Add SearchAction schema to home page",
-        "info": "[SearchAction schema documentation](https://schema.org/SearchAction)",
+        "label": "Add WebSite schema to home page",
+        "info": "Defines the site name for Google Search. Optional SearchAction is nested when enabled. [Site names](https://developers.google.com/search/docs/appearance/site-names)",
         "default": true
       },
       {

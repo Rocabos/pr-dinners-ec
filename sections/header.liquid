@@ -693,50 +693,77 @@
   customElements.define('sticky-header', StickyHeader);
 {% endjavascript %}
 
-{%- if request.page_type == 'index' and settings.seo_schema_organization -%}
-  {% comment %} https://developers.google.com/search/docs/appearance/structured-data/organization {% endcomment %}
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "OnlineStore",
-      "name": {{ shop.name | json }},
-      "url": {{ request.origin | append: page.url | json }},
-      {% if section.settings.logo %}
-        "logo": {{ section.settings.logo | image_url: width: 500 | prepend: "https:" | json }},
-      {% endif %}
-      "sameAs": [
-        {{ settings.social_x_link | json }},
-        {{ settings.social_facebook_link | json }},
-        {{ settings.social_pinterest_link | json }},
-        {{ settings.social_instagram_link | json }},
-        {{ settings.social_tiktok_link | json }},
-        {{ settings.social_tumblr_link | json }},
-        {{ settings.social_snapchat_link | json }},
-        {{ settings.social_youtube_link | json }},
-        {{ settings.social_vimeo_link | json }},
-        {{ settings.social_whatsapp_link | json }},
-        {{ settings.social_threads_link | json }},
-        {{ settings.social_linkedin_link | json }}
-      ]
-    }
-  </script>
-{%- endif -%}
+{%- if request.page_type == 'index' -%}
+  <h1 class="visually-hidden">{{ shop.name | escape }}</h1>
 
-{%- if request.page_type == 'index' and settings.seo_schema_searchaction -%}
-  {% assign potential_action_target = request.origin | append: routes.search_url | append: "?q={search_term_string}" %}
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": {{ shop.name | json }},
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {{ potential_action_target | json }},
-        "query-input": "required name=search_term_string"
-      },
-      "url": {{ request.origin | append: page.url | json }}
-    }
-  </script>
+  {%- liquid
+    assign home_url = request.origin | append: '/'
+    assign site_domain = request.host | downcase
+    assign org_same_as = ''
+    assign org_same_as_first = true
+    assign social_urls = settings.social_facebook_link | append: '|||' | append: settings.social_instagram_link | append: '|||' | append: settings.social_youtube_link | append: '|||' | append: settings.social_tiktok_link | append: '|||' | append: settings.social_x_link | append: '|||' | append: settings.social_pinterest_link | append: '|||' | append: settings.social_snapchat_link | append: '|||' | append: settings.social_tumblr_link | append: '|||' | append: settings.social_vimeo_link | append: '|||' | append: settings.social_whatsapp_link | append: '|||' | append: settings.social_threads_link | append: '|||' | append: settings.social_linkedin_link | split: '|||'
+  -%}
+  {%- capture org_same_as -%}
+    {%- for social_url in social_urls -%}
+      {%- if social_url != blank -%}
+        {%- unless org_same_as_first -%},{%- endunless -%}
+        {{ social_url | json }}
+        {%- assign org_same_as_first = false -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign org_same_as = org_same_as | strip -%}
+
+  {%- if settings.seo_schema_organization -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "OnlineStore",
+        "name": {{ shop.name | json }},
+        "url": {{ home_url | json }}
+        {%- if shop.description != blank -%}
+          ,"description": {{ shop.description | strip_html | json }}
+        {%- endif -%}
+        {%- if shop.email != blank -%}
+          ,"email": {{ shop.email | json }}
+          ,"contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "email": {{ shop.email | json }}
+          }
+        {%- endif -%}
+        {%- if section.settings.logo != blank -%}
+          ,"logo": {
+            "@type": "ImageObject",
+            "url": {{ section.settings.logo | image_url: width: 512 | prepend: 'https:' | json }}
+          }
+        {%- endif -%}
+        {%- if org_same_as != blank -%}
+          ,"sameAs": [{{ org_same_as }}]
+        {%- endif -%}
+      }
+    </script>
+  {%- endif -%}
+
+  {%- if settings.seo_schema_organization or settings.seo_schema_searchaction -%}
+    {%- assign potential_action_target = request.origin | append: routes.search_url | append: '?q={search_term_string}' -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": {{ shop.name | json }},
+        "alternateName": [{{ site_domain | json }}],
+        "url": {{ home_url | json }}
+        {%- if settings.seo_schema_searchaction -%}
+          ,"potentialAction": {
+            "@type": "SearchAction",
+            "target": {{ potential_action_target | json }},
+            "query-input": "required name=search_term_string"
+          }
+        {%- endif -%}
+      }
+    </script>
+  {%- endif -%}
 {%- endif -%}
 
 {% schema %}
