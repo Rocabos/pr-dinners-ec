@@ -266,7 +266,7 @@
       "type": "video-banner",
       "name": "Video banner",
       "settings": {
-        "video": "shopify://files/videos/iphone-collection-banner-video-1.mp4",
+        "video": "shopify://files/videos/iPhone_18_Pro_Product_Animation_16x9_Alpha_Small_Left.mp4",
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "show_play_pause": false,
         "reveal_content_timer": 0,
