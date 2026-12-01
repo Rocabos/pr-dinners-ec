@@ -11,24 +11,50 @@
   elsif request.page_type == 'password'
     assign og_url = request.origin
   endif
-%}
 
-<meta property="og:site_name" content="{{ shop.name }}">
+  if page_image != blank
+    assign og_image_url = page_image | image_url: width: 1200
+  elsif request.page_type == 'product' and product.featured_media
+    assign og_image_url = product.featured_media | image_url: width: 1200
+  endif
+-%}
+
+<meta property="og:site_name" content="{{ shop.name | escape }}">
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:type" content="{{ og_type }}">
 <meta property="og:description" content="{{ og_description | escape }}">
 
-{%- if page_image -%}
-  <meta property="og:image" content="http:{{ page_image | image_url }}">
-  <meta property="og:image:secure_url" content="https:{{ page_image | image_url }}">
-  <meta property="og:image:width" content="{{ page_image.width }}">
-  <meta property="og:image:height" content="{{ page_image.height }}">
+{%- if og_image_url != blank -%}
+  <meta property="og:image" content="http:{{ og_image_url }}">
+  <meta property="og:image:secure_url" content="https:{{ og_image_url }}">
+  {%- if page_image != blank -%}
+    <meta property="og:image:width" content="{{ page_image.width }}">
+    <meta property="og:image:height" content="{{ page_image.height }}">
+  {%- endif -%}
+  {%- if request.page_type == 'product' and product.featured_media.alt != blank -%}
+    <meta property="og:image:alt" content="{{ product.featured_media.alt | escape }}">
+  {%- elsif page_image.alt != blank -%}
+    <meta property="og:image:alt" content="{{ page_image.alt | escape }}">
+  {%- endif -%}
 {%- endif -%}
 
 {%- if request.page_type == 'product' -%}
-  <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html }}">
+  <meta property="og:price:amount" content="{{ product.selected_or_first_available_variant.price | money_without_currency | strip_html }}">
   <meta property="og:price:currency" content="{{ cart.currency.iso_code }}">
+  <meta property="product:price:amount" content="{{ product.selected_or_first_available_variant.price | money_without_currency | strip_html }}">
+  <meta property="product:price:currency" content="{{ cart.currency.iso_code }}">
+  <meta
+    property="product:availability"
+    content="{% if product.selected_or_first_available_variant.available %}in stock{% else %}out of stock{% endif %}"
+  >
+  <meta property="product:condition" content="new">
+  {%- if product.vendor != blank -%}
+    <meta property="product:brand" content="{{ product.vendor | escape }}">
+  {%- endif -%}
+  {%- if product.selected_or_first_available_variant.sku != blank -%}
+    <meta property="product:retailer_item_id" content="{{ product.selected_or_first_available_variant.sku | escape }}">
+  {%- endif -%}
 {%- endif -%}
 
 {%- if settings.social_x_link != blank -%}
@@ -37,6 +63,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ og_title | escape }}">
 <meta name="twitter:description" content="{{ og_description | escape }}">
+{%- if og_image_url != blank -%}
+  <meta name="twitter:image" content="https:{{ og_image_url }}">
+{%- endif -%}
 
 <meta name="theme:name" content="Ignite">
 <meta name="theme:version" content="2.6.1">
