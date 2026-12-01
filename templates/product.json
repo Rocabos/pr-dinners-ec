@@ -356,7 +356,7 @@
           "settings": {
             "layout": "stack",
             "product_list_limit": 4,
-            "block_heading": "Often bought with",
+            "block_heading": "Productos complementarios",
             "label_text_size": "t2",
             "label_text_weight": "bold",
             "color_scheme": "scheme-2",
@@ -415,6 +415,7 @@
         "variant_picker",
         "spacer_UYdQbz",
         "buy_buttons",
+        "complementary_V7Ew3r",
         "sami_flash_sale_discount_app_block_countdown_AniGFp",
         "spacer_gBXtRY",
         "icon_with_text_BHNnm7",
@@ -423,7 +424,6 @@
         "panel_CUQjtB",
         "product_information_N9QNBY",
         "panel_gQ7GzV",
-        "complementary_V7Ew3r",
         "panel_bWz9dJ",
         "image_single_idm4q4"
       ],
