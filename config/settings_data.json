@@ -148,6 +148,8 @@
     "cart_show_shipping_calculator": false,
     "seo_title_tag_store_name": true,
     "seo_schema_product": "shopify",
+    "seo_schema_organization": true,
+    "seo_schema_searchaction": true,
     "installment_rules": [
       "diferido-3-m-sin-interes",
       "diferido-6-m-sin-interes",
