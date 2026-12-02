@@ -261,7 +261,7 @@
       ],
       "settings": {
         "text_size": "t5",
-        "change_slides_speed": 8,
+        "change_slides_speed": 4,
         "enable_accounts": false,
         "link_1_icon": "alert",
         "link_1_label": "",
