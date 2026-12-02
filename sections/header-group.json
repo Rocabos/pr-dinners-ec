@@ -182,7 +182,7 @@
           "type": "announcement",
           "settings": {
             "text": "<p>💳 Llévalo a 12 cuotas con 0% de interés pagando Con tu Diners</p>",
-            "text_before_size": 14,
+            "text_before_size": 16,
             "mobile_text": "<p>💳 Llévalo a 12 cuotas con 0% de interés pagando Con tu Diners</p>",
             "text_before_size_mobile": 13,
             "image_alt": "",
@@ -206,9 +206,9 @@
             "image_alt": "",
             "image_height": 18,
             "image_height_mobile": 18,
-            "text_after": "<p>Aplica T&amp;C</p>",
+            "text_after": "<p>Aplica T&C</p>",
             "text_after_size": 9,
-            "mobile_text_after": "<p>Aplica T&amp;C</p>",
+            "mobile_text_after": "<p>Aplica T&C</p>",
             "text_after_size_mobile": 9,
             "announcement_pages": "",
             "color_scheme": "scheme-5"
