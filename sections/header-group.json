@@ -200,7 +200,7 @@
           "type": "announcement",
           "settings": {
             "text": "<p>🚚 Envío gratis a todo el Ecuador</p>",
-            "text_before_size": 14,
+            "text_before_size": 16,
             "mobile_text": "<p>🚚 Envío gratis a todo el Ecuador</p>",
             "text_before_size_mobile": 13,
             "image_alt": "",
