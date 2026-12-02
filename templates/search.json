@@ -21,6 +21,7 @@
     },
     "main": {
       "type": "main-search",
+      "disabled": true,
       "settings": {
         "article_show_date": true,
         "article_show_author": false,
