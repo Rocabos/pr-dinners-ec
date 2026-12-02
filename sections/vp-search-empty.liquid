@@ -1,0 +1,338 @@
+{%- liquid
+  assign vp_show = false
+  if request.design_mode
+    assign vp_show = true
+  endif
+  if search.performed and search.results_count == 0
+    assign vp_show = true
+  endif
+-%}
+
+{%- if vp_show -%}
+  {% render 'featured-collection', products_to_show: section.settings.products_to_show %}
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "VP Sin resultados",
+  "tag": "section",
+  "class": "section section-featured-collection vp-search-empty",
+  "enabled_on": {
+    "templates": ["search"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Solo se muestra cuando la búsqueda no tiene resultados."
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Colección"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 2,
+      "max": 24,
+      "step": 1,
+      "default": 8,
+      "label": "Máximo de productos"
+    },
+    {
+      "type": "header",
+      "content": "Cuadrícula / carrusel"
+    },
+    {
+      "type": "select",
+      "id": "desktop_layout",
+      "default": "carousel",
+      "label": "Diseño en desktop",
+      "options": [
+        { "value": "carousel", "label": "Carrusel" },
+        { "value": "grid", "label": "Cuadrícula" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "mobile_layout",
+      "default": "carousel",
+      "label": "Diseño en móvil",
+      "options": [
+        { "value": "carousel", "label": "Carrusel" },
+        { "value": "grid", "label": "Cuadrícula" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "columns_desktop",
+      "options": [
+        { "value": "6", "label": "XS" },
+        { "value": "5", "label": "S" },
+        { "value": "4", "label": "M" },
+        { "value": "3", "label": "L" },
+        { "value": "2", "label": "XL" }
+      ],
+      "default": "5",
+      "label": "Tamaño de tarjeta en desktop"
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "default": "2",
+      "label": "Columnas en móvil",
+      "options": [
+        { "value": "1", "label": "1" },
+        { "value": "2", "label": "2" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "carousel_width_desktop",
+      "options": [
+        { "value": "narrow", "label": "Ancho de página" },
+        { "value": "normal", "label": "Estándar" },
+        { "value": "wide", "label": "Ancho" }
+      ],
+      "default": "narrow",
+      "label": "Ancho en desktop"
+    },
+    {
+      "type": "checkbox",
+      "id": "always_show_arrows",
+      "default": true,
+      "label": "Mostrar flechas siempre"
+    },
+    {
+      "type": "header",
+      "content": "Encabezado"
+    },
+    {
+      "type": "select",
+      "id": "content_max_width",
+      "options": [
+        { "value": "xs", "label": "XS" },
+        { "value": "s", "label": "S" },
+        { "value": "m", "label": "M" },
+        { "value": "l", "label": "L" },
+        { "value": "xl", "label": "XL" }
+      ],
+      "default": "s",
+      "label": "Ancho máximo del encabezado"
+    },
+    {
+      "type": "text_alignment",
+      "id": "desktop_heading_alignment",
+      "default": "left",
+      "label": "Alineación del título en desktop"
+    },
+    {
+      "type": "text_alignment",
+      "id": "mobile_heading_alignment",
+      "default": "left",
+      "label": "Alineación del título en móvil"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "También te puede interesar",
+      "label": "Título"
+    },
+    {
+      "type": "select",
+      "id": "italic_convert",
+      "options": [
+        { "value": "", "label": "Off" },
+        { "value": "light", "label": "Lighter" },
+        { "value": "accent_color", "label": "Accent color" },
+        { "value": "accent", "label": "Accent gradient" }
+      ],
+      "default": "",
+      "label": "Convertir cursiva a"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        { "value": "h4", "label": "XS" },
+        { "value": "h3", "label": "S" },
+        { "value": "h2", "label": "M" },
+        { "value": "h1", "label": "L" },
+        { "value": "h0", "label": "XL" }
+      ],
+      "default": "h4",
+      "label": "Tamaño del título"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "options": [
+        { "value": "h2", "label": "H2" },
+        { "value": "h3", "label": "H3" },
+        { "value": "h4", "label": "H4" },
+        { "value": "p", "label": "Párrafo" }
+      ],
+      "default": "h2",
+      "label": "Etiqueta del título"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Descripción"
+    },
+    {
+      "type": "select",
+      "id": "text_size",
+      "options": [
+        { "value": "t5", "label": "XS" },
+        { "value": "t4", "label": "S" },
+        { "value": "t3", "label": "M" },
+        { "value": "t2", "label": "L" }
+      ],
+      "default": "t3",
+      "label": "Tamaño del texto"
+    },
+    {
+      "type": "header",
+      "content": "Ver más"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_view_all_link",
+      "default": false,
+      "label": "Mostrar enlace ver más"
+    },
+    {
+      "type": "text",
+      "id": "view_all_text",
+      "default": "Ver más",
+      "label": "Texto del enlace"
+    },
+    {
+      "type": "select",
+      "id": "view_all_text_size",
+      "options": [
+        { "value": "t4", "label": "S" },
+        { "value": "t3", "label": "M" },
+        { "value": "t2", "label": "L" }
+      ],
+      "default": "t3",
+      "label": "Tamaño del enlace"
+    },
+    {
+      "type": "select",
+      "id": "view_all_card_visibility",
+      "options": [
+        { "value": "off", "label": "Oculto" },
+        { "value": "", "label": "Visible" }
+      ],
+      "default": "off",
+      "label": "Tarjeta ver más"
+    },
+    {
+      "type": "text",
+      "id": "view_all_card_text",
+      "default": "Ver todos",
+      "label": "Texto de la tarjeta ver más"
+    },
+    {
+      "type": "header",
+      "content": "Estilo"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Esquema de color"
+    },
+    {
+      "type": "color_scheme",
+      "id": "view_all_color_scheme",
+      "label": "Esquema de color ver más"
+    },
+    {
+      "type": "select",
+      "id": "line_separator",
+      "options": [
+        { "value": "", "label": "Ninguno" },
+        { "value": "border-top", "label": "Arriba" },
+        { "value": "border-bottom", "label": "Abajo" }
+      ],
+      "default": "",
+      "label": "Separador"
+    },
+    {
+      "type": "select",
+      "id": "top_padding",
+      "options": [
+        { "value": "pt-0", "label": "Ninguno" },
+        { "value": "pt-s05", "label": "XS" },
+        { "value": "pt-s", "label": "S" },
+        { "value": "pt-m", "label": "M" },
+        { "value": "pt-l", "label": "L" }
+      ],
+      "default": "pt-s",
+      "label": "Padding superior"
+    },
+    {
+      "type": "select",
+      "id": "bottom_padding",
+      "options": [
+        { "value": "pb-0", "label": "Ninguno" },
+        { "value": "pb-s05", "label": "XS" },
+        { "value": "pb-s", "label": "S" },
+        { "value": "pb-m", "label": "M" },
+        { "value": "pb-l", "label": "L" }
+      ],
+      "default": "pb-s",
+      "label": "Padding inferior"
+    },
+    {
+      "type": "text",
+      "id": "visibility",
+      "label": "Clase de visibilidad",
+      "info": "Opcional"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_when_empty",
+      "default": true,
+      "label": "Ocultar si la colección está vacía"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_at_specific_time_of_day",
+      "default": false,
+      "label": "Mostrar según hora del día"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_time_morning",
+      "default": true,
+      "label": "Mañana"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_time_afternoon",
+      "default": true,
+      "label": "Tarde"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_time_evening",
+      "default": true,
+      "label": "Noche"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_time_night",
+      "default": true,
+      "label": "Madrugada"
+    }
+  ],
+  "presets": [
+    {
+      "name": "VP Sin resultados"
+    }
+  ]
+}
+{% endschema %}
