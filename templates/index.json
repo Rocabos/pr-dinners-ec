@@ -15,10 +15,10 @@
         "slide_rxd8KQ": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_1920x800_1.jpg",
-            "mobile_image": "shopify://shop_images/mob_1080x1400_1.jpg",
+            "image": "shopify://shop_images/desk_1920x800_3.jpg",
+            "mobile_image": "shopify://shop_images/mobile_1080x1400_4f9b2acf-17d8-4698-a859-5ed7656d77f1.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://products/iphone-17-pro-max-a",
+            "image_link": "shopify://collections/iphone-18",
             "horizontal_offset": 0.4,
             "vertical_offset": 5.8,
             "desktop_content_position": "md:justify-start md:items-center",
