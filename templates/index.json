@@ -56,12 +56,11 @@
         },
         "slide_yLYyRi": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/DESK_iPad_Air_128GB_WiF_2.jpg",
-            "mobile_image": "shopify://shop_images/MOB_iPad_Air_2.jpg",
+            "image": "shopify://shop_images/Escritorio-_1920_x_800px_17.jpg",
+            "mobile_image": "shopify://shop_images/Mobile-_1080_x_1400px_17.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://products/ipad-air",
+            "image_link": "shopify://products/airpods-5-con-cancelacion-de-ruido",
             "horizontal_offset": -6,
             "vertical_offset": -4.8,
             "desktop_content_position": "md:justify-start md:items-center",
