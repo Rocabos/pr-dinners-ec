@@ -70,7 +70,9 @@
         "link_list_ze9xMi"
       ],
       "settings": {
-        "footer_image": "shopify://shop_images/diners-club-logo_3a4510a6-98e2-47d0-a9f4-565099822fcb.svg",
+        "footer_image": "shopify://shop_images/DinersClub_NACIONAL_Logo-02.png",
+        "footer_image_width": 200,
+        "footer_image_width_mobile": 160,
         "footer_middle_image_link": "",
         "footer_middle_image_text": "Pago por:",
         "footer_image_middle": "shopify://shop_images/placetopay-logo-square-dark-background.svg",
