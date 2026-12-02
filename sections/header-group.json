@@ -188,9 +188,9 @@
             "image_alt": "",
             "image_height": 12,
             "image_height_mobile": 18,
-            "text_after": "<p>Aplica T&C</p>",
+            "text_after": "",
             "text_after_size": 9,
-            "mobile_text_after": "<p>Aplica T&C</p>",
+            "mobile_text_after": "",
             "text_after_size_mobile": 9,
             "announcement_pages": "",
             "color_scheme": "scheme-5"
