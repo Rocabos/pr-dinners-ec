@@ -52,10 +52,51 @@
         "top_padding": "pt-s05",
         "bottom_padding": "pb-s"
       }
+    },
+    "vp_search_empty": {
+      "type": "vp-search-empty",
+      "name": "VP Sin resultados",
+      "settings": {
+        "collection": "mejores-ofertas",
+        "products_to_show": 8,
+        "desktop_layout": "carousel",
+        "mobile_layout": "carousel",
+        "columns_desktop": "5",
+        "columns_mobile": "2",
+        "carousel_width_desktop": "narrow",
+        "always_show_arrows": true,
+        "content_max_width": "s",
+        "desktop_heading_alignment": "left",
+        "mobile_heading_alignment": "left",
+        "title": "También te puede interesar",
+        "italic_convert": "",
+        "heading_size": "h4",
+        "heading_tag": "h2",
+        "text": "",
+        "text_size": "t3",
+        "show_view_all_link": false,
+        "view_all_text": "Ver más",
+        "view_all_text_size": "t3",
+        "view_all_card_visibility": "off",
+        "view_all_card_text": "Ver todos",
+        "color_scheme": "",
+        "view_all_color_scheme": "",
+        "line_separator": "",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s",
+        "visibility": "",
+        "hide_when_empty": true,
+        "show_at_specific_time_of_day": false,
+        "show_time_morning": true,
+        "show_time_afternoon": true,
+        "show_time_evening": true,
+        "show_time_night": true
+      }
     }
   },
   "order": [
     "breadcrumbs",
-    "main"
+    "main",
+    "vp_search_empty"
   ]
 }
