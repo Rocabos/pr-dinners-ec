@@ -1,0 +1,52 @@
+{% doc %}
+  Comma-separated SEO image alt from product title parts and variant options.
+  Example: "iPhone 17 Pro, 256 GB, Naranja"
+  @param {object} product - Product Liquid object
+  @param {object} [variant] - Variant override (defaults to selected_or_first_available_variant)
+  @example
+  {% render 'vp-product-image-alt', product: product %}
+{% enddoc %}
+{%- liquid
+  assign vp_alt = ''
+  if product == blank
+    echo vp_alt
+  else
+    assign vp_variant = variant
+    if vp_variant == blank
+      assign vp_variant = product.selected_or_first_available_variant
+    endif
+
+    assign title_parts = product.title | split: ','
+    for title_part in title_parts
+      assign cleaned = title_part | strip
+      if cleaned != blank
+        if vp_alt != blank
+          assign vp_alt = vp_alt | append: ', '
+        endif
+        assign vp_alt = vp_alt | append: cleaned
+      endif
+    endfor
+
+    if vp_variant != blank
+      for option_value in vp_variant.options
+        assign cleaned_option = option_value | strip
+        if cleaned_option != blank
+          assign option_already_in_alt = false
+          assign alt_check = vp_alt | downcase
+          assign option_check = cleaned_option | downcase
+          if alt_check contains option_check
+            assign option_already_in_alt = true
+          endif
+          unless option_already_in_alt
+            if vp_alt != blank
+              assign vp_alt = vp_alt | append: ', '
+            endif
+            assign vp_alt = vp_alt | append: cleaned_option
+          endunless
+        endif
+      endfor
+    endif
+
+    echo vp_alt
+  endif
+-%}

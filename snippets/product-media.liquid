@@ -12,6 +12,12 @@
     %}
 {% endcomment %}
 
+{%- liquid
+  capture vp_image_alt
+    render 'vp-product-image-alt', product: product
+  endcapture
+  assign vp_image_alt = vp_image_alt | strip
+-%}
 {%- if media.media_type == 'image' -%}
   <img
     class="global-media-settings global-media-settings--no-shadow"
@@ -26,7 +32,7 @@
             {{ media.preview_image | image_url }} {{ media.preview_image.width }}w"
     sizes="(min-width: 750px) calc(100vw - 22rem), 1100px"
     src="{{ media.preview_image | image_url: width: 1445 }}"
-    alt="{{ media.alt | escape }}"
+    alt="{{ vp_image_alt | escape }}"
     loading="lazy"
     fetchpriority="low"
     width="1100"
@@ -61,7 +67,7 @@
         fetchpriority="low"
         width="576"
         height="{{ 576 | divided_by: media.preview_image.aspect_ratio }}"
-        alt="{{ media.preview_image.alt | escape }}"
+        alt="{{ vp_image_alt | escape }}"
       >
     </button>
     <template data-prevent-interpolation>

@@ -32,8 +32,14 @@
     <meta property="og:image:width" content="{{ page_image.width }}">
     <meta property="og:image:height" content="{{ page_image.height }}">
   {%- endif -%}
-  {%- if request.page_type == 'product' and product.featured_media.alt != blank -%}
-    <meta property="og:image:alt" content="{{ product.featured_media.alt | escape }}">
+  {%- if request.page_type == 'product' -%}
+    {%- capture vp_og_image_alt -%}
+      {%- render 'vp-product-image-alt', product: product -%}
+    {%- endcapture -%}
+    {%- assign vp_og_image_alt = vp_og_image_alt | strip -%}
+    {%- if vp_og_image_alt != blank -%}
+      <meta property="og:image:alt" content="{{ vp_og_image_alt | escape }}">
+    {%- endif -%}
   {%- elsif page_image.alt != blank -%}
     <meta property="og:image:alt" content="{{ page_image.alt | escape }}">
   {%- endif -%}

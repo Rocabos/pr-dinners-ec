@@ -253,6 +253,10 @@
             {%- endif -%}
 
             {%- capture thumbnail_id -%}Thumbnail-{{ section.id }}-{{ forloop.index }}{{ id_append }}{%- endcapture -%}
+            {%- capture vp_image_alt -%}
+              {%- render 'vp-product-image-alt', product: product -%}
+            {%- endcapture -%}
+            {%- assign vp_image_alt = vp_image_alt | strip -%}
             <button
               class="thumbnail global-media-settings global-media-settings--no-shadow{% if section.settings.thumbnail_cover == false %} thumbnail--contain{% else %} color-background-transparent{% endif %}{% if section.settings.image_replace_background %} mix-blend-multiply{% endif %}"
               aria-label="{%- if media.media_type == 'image' -%}{{ 'products.product.media.load_image' | t: index: media_index }}{%- elsif media.media_type == 'model' -%}{{ 'products.product.media.load_model' | t: index: media_index }}{%- elsif media.media_type == 'video' or media.media_type == 'external_video' -%}{{ 'products.product.media.load_video' | t: index: media_index }}{%- endif -%}"
@@ -275,7 +279,7 @@
                   widths: '54, 74, 104, 162, 208, 324, 416',
                   id: thumbnail_id,
                   class: thumb_class,
-                  alt: media.alt
+                  alt: vp_image_alt
                 | escape
               }}
             </button>
