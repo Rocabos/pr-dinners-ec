@@ -74,6 +74,7 @@
         },
         "column_standard_gpqc7t": {
           "type": "column_standard",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Phone_17Pro.png",
             "image_scale": 100,
@@ -85,7 +86,6 @@
         },
         "column_standard_q9k3tX": {
           "type": "column_standard",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/iPhone_17.png",
             "image_scale": 100,
@@ -97,6 +97,7 @@
         },
         "column_standard_Rpp6Aq": {
           "type": "column_standard",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/iphone-16-image.png",
             "image_scale": 100,
@@ -170,7 +171,7 @@
         "content_padding": 0,
         "desktop_layout": "grid",
         "mobile_layout": "carousel",
-        "columns_desktop": "6",
+        "columns_desktop": "5",
         "columns_mobile": "2",
         "carousel_width_desktop": "normal",
         "always_show_arrows": true,
