@@ -333,7 +333,7 @@
             "image_scale": 100,
             "text": "<p>iPad</p>",
             "text_size": "t3",
-            "card_link": "shopify://collections/ipad-1",
+            "card_link": "shopify://collections/ipad",
             "custom_background": ""
           }
         },
