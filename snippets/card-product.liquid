@@ -240,6 +240,10 @@
 {%- endif -%}
 
 {%- if card_product and card_product != empty -%}
+  {%- capture vp_image_alt -%}
+    {%- render 'vp-product-image-alt', product: card_product -%}
+  {%- endcapture -%}
+  {%- assign vp_image_alt = vp_image_alt | strip -%}
   <product-card class="block card-wrapper product-card-wrapper">
     <div
       class="
@@ -291,7 +295,7 @@
                 "
                 src="{{ card_product.featured_media | image_url: width: default_image_width }}"
                 sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 130 | divided_by: columns_desktop }}px, (min-width: 990px) calc((100vw - 130px) / {{ columns_desktop }}), (min-width: 750px) calc((100vw - 120px) / 3), calc((50vw - 35px) / {{ columns_mobile }})"
-                alt="{{ card_product.featured_media.alt | escape }}"
+                alt="{{ vp_image_alt | escape }}"
                 class="
                   card__image motion-reduce object-{{ image_position }}
                   {% if image_cover == false %} object-contain{% endif %}
@@ -319,7 +323,7 @@
                     "
                     src="{{ card_product.media[1] | image_url: width: default_image_width }}"
                     sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 130 | divided_by: columns_desktop }}px, (min-width: 990px) calc((100vw - 130px) / {{ columns_desktop }}), (min-width: 750px) calc((100vw - 120px) / 3), calc((50vw - 35px) / {{ columns_mobile }})"
-                    alt="{{ card_product.media[1].alt | escape }}"
+                    alt="{{ vp_image_alt | escape }}"
                     class="
                       card__image motion-reduce card__image-hover
                       {% if image_cover == false %} object-contain{% endif %}
@@ -1060,7 +1064,7 @@
                                     "
                                     src="{{ card_product.featured_media | image_url: width: 533 }}"
                                     sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 130 | divided_by: 4 }}px, (min-width: 990px) calc((100vw - 130px) / 4), (min-width: 750px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)"
-                                    alt="{{ card_product.featured_media.alt | escape }}"
+                                    alt="{{ vp_image_alt | escape }}"
                                     class="motion-reduce"
                                     {% unless lazy_load == false %}
                                       loading="lazy"

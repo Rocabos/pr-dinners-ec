@@ -1,0 +1,142 @@
+{{ 'section-main-page.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  if section.settings.page_width == 'normal'
+    assign custom_class = 'page-width'
+  else
+    assign custom_class = 'page-width page-width--narrow flex justify-center'
+  endif
+
+  assign page_title = page.title
+  assign page_description = page.content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' | replace: '<H1', '<h2' | replace: '</H1>', '</h2>'
+-%}
+
+<div class="color-{{ section.settings.color_scheme }} isolate gradient" id="vp-page-{{ section.id }}">
+  {% render 'standard-page-heading',
+    page__name: 'standard_page',
+    page_title: page_title,
+    page_description: page_description,
+    custom_class: custom_class,
+    section: section,
+    show_text: true
+  %}
+</div>
+
+{% schema %}
+{
+  "name": "VP Page SEO",
+  "tag": "section",
+  "class": "section section-main-page vp-page",
+  "enabled_on": {
+    "templates": ["page"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Página con un solo H1 (título). Los H1 del contenido enriquecido se bajan a H2."
+    },
+    {
+      "type": "select",
+      "id": "page_width",
+      "options": [
+        { "value": "normal", "label": "Estándar" },
+        { "value": "narrow", "label": "Centrado" }
+      ],
+      "default": "narrow",
+      "label": "Ancho del contenido"
+    },
+    {
+      "type": "select",
+      "id": "content_max_width",
+      "options": [
+        { "value": "xs", "label": "XS" },
+        { "value": "s", "label": "S" },
+        { "value": "m", "label": "M" },
+        { "value": "l", "label": "L" },
+        { "value": "xl", "label": "XL" }
+      ],
+      "default": "m",
+      "label": "Ancho máximo del encabezado"
+    },
+    {
+      "type": "text_alignment",
+      "id": "desktop_heading_alignment",
+      "default": "center",
+      "label": "Alineación desktop"
+    },
+    {
+      "type": "text_alignment",
+      "id": "mobile_heading_alignment",
+      "default": "center",
+      "label": "Alineación móvil"
+    },
+    {
+      "type": "checkbox",
+      "id": "custom_page_header",
+      "default": false,
+      "label": "Usar encabezado personalizado"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Título personalizado"
+    },
+    {
+      "type": "select",
+      "id": "italic_convert",
+      "options": [
+        { "value": "", "label": "Off" },
+        { "value": "accent", "label": "Accent" }
+      ],
+      "default": "",
+      "label": "Convertir cursiva"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        { "value": "h4", "label": "XS" },
+        { "value": "h3", "label": "S" },
+        { "value": "h2", "label": "M" },
+        { "value": "h1", "label": "L" },
+        { "value": "h0", "label": "XL" }
+      ],
+      "default": "h2",
+      "label": "Tamaño del título"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "options": [
+        { "value": "h1", "label": "H1" },
+        { "value": "h2", "label": "H2" }
+      ],
+      "default": "h1",
+      "label": "Etiqueta del título"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_top_padding",
+      "default": true,
+      "label": "Padding superior del título"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_bottom_padding",
+      "default": true,
+      "label": "Padding inferior del título"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Esquema de color",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "VP Page SEO"
+    }
+  ]
+}
+{% endschema %}

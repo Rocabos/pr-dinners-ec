@@ -711,6 +711,10 @@
         "show_time_evening": true,
         "show_time_night": true
       }
+    },
+    "vp_seo_product": {
+      "type": "vp-seo-product",
+      "settings": {}
     }
   },
   "order": [
@@ -722,6 +726,7 @@
     "rich_text_9RX4jB",
     "rich_text_cq3eiC",
     "video_banner_mQNJpX",
-    "related-products"
+    "related-products",
+    "vp_seo_product"
   ]
 }

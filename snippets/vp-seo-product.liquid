@@ -1,0 +1,75 @@
+{% doc %}
+  Product JSON-LD with configurable manufacturer brand (default Apple).
+  Seller remains the shop. Disable theme product schema to avoid duplicates.
+  @param {object} product - Product Liquid object
+{% enddoc %}
+{%- unless product == blank -%}
+  {%- liquid
+    assign seo_brand = settings.seo_product_brand | strip
+    if seo_brand == blank
+      assign seo_brand = 'Apple'
+    endif
+
+    if product.selected_or_first_available_variant.featured_media
+      assign seo_media = product.selected_or_first_available_variant.featured_media
+    else
+      assign seo_media = product.featured_media
+    endif
+  -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": {{ product.title | json }},
+      "url": {{ request.origin | append: product.url | json }}
+      {%- if seo_media -%}
+        ,"image": [{{ seo_media | image_url: width: 1920 | prepend: 'https:' | json }}]
+      {%- endif -%}
+      ,"description": {{ product.description | strip_html | json }}
+      {%- if product.selected_or_first_available_variant.sku != blank -%}
+        ,"sku": {{ product.selected_or_first_available_variant.sku | json }}
+      {%- endif -%}
+      ,"brand": {
+        "@type": "Brand",
+        "name": {{ seo_brand | json }}
+      }
+      {%- assign rating_count = product.metafields.reviews.rating_count | plus: 0 -%}
+      {%- if product.metafields.reviews.rating.value != blank and rating_count > 0 -%}
+        ,"aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": {{ product.metafields.reviews.rating.value | json }},
+          "reviewCount": {{ product.metafields.reviews.rating_count | json }}
+        }
+      {%- endif -%}
+      ,"offers": [
+        {%- for variant in product.variants -%}
+          {
+            "@type": "Offer",
+            {%- if variant.sku != blank -%}
+              "sku": {{ variant.sku | json }},
+            {%- endif -%}
+            {%- if variant.barcode.size == 12 -%}
+              "gtin12": {{ variant.barcode | json }},
+            {%- endif -%}
+            {%- if variant.barcode.size == 13 -%}
+              "gtin13": {{ variant.barcode | json }},
+            {%- endif -%}
+            {%- if variant.barcode.size == 14 -%}
+              "gtin14": {{ variant.barcode | json }},
+            {%- endif -%}
+            "itemCondition": "https://schema.org/NewCondition",
+            "availability": "https://schema.org/{% if variant.available %}InStock{% else %}OutOfStock{% endif %}",
+            "price": {{ variant.price | divided_by: 100.00 | json }},
+            "priceCurrency": {{ cart.currency.iso_code | json }},
+            "url": {{ request.origin | append: variant.url | json }},
+            "seller": {
+              "@type": "Organization",
+              "name": {{ shop.name | json }},
+              "url": {{ request.origin | append: '/' | json }}
+            }
+          }{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    }
+  </script>
+{%- endunless -%}

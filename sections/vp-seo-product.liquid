@@ -1,0 +1,23 @@
+{%- if request.page_type == 'product' and product != blank -%}
+  {% render 'vp-seo-product', product: product %}
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "VP SEO Product",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Schema Product con marca configurable. Desactiva el schema de producto del tema (SEO → Schema = None) para evitar duplicados."
+    }
+  ],
+  "presets": [
+    {
+      "name": "VP SEO Product"
+    }
+  ]
+}
+{% endschema %}

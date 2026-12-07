@@ -4399,8 +4399,27 @@
           }
         ],
         "default": "theme",
-        "info": "If your products have more than 250 variants, we recommend using the 'Shopify' product schema.",
+        "info": "Use None when VP SEO Product section is enabled (brand Apple). Otherwise Shopify/Theme.",
         "label": "Schema on product page and featured product section"
+      },
+      {
+        "type": "text",
+        "id": "seo_product_brand",
+        "label": "Product schema brand",
+        "default": "Apple",
+        "info": "Manufacturer brand in Product JSON-LD (VP SEO Product). Seller stays as the store name."
+      },
+      {
+        "type": "text",
+        "id": "seo_parent_organization_name",
+        "label": "Parent organization name",
+        "default": "Diners Club Ecuador",
+        "info": "Added to OnlineStore schema on the home page."
+      },
+      {
+        "type": "url",
+        "id": "seo_parent_organization_url",
+        "label": "Parent organization URL"
       },
       {
         "type": "header",

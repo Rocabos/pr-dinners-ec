@@ -318,10 +318,20 @@
         "show_time_evening": true,
         "show_time_night": true
       }
+    },
+    "vp_collection_h1": {
+      "type": "vp-collection-h1",
+      "settings": {
+        "show_count": false,
+        "heading_size": "h3",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s05"
+      }
     }
   },
   "order": [
     "breadcrumbs",
+    "vp_collection_h1",
     "banner",
     "product-grid",
     "video_banner_UT4NMc",

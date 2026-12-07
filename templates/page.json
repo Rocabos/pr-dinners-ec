@@ -14,8 +14,21 @@
       "settings": {}
     },
     "main": {
-      "type": "main-page",
-      "settings": {}
+      "type": "vp-page",
+      "settings": {
+        "page_width": "narrow",
+        "content_max_width": "m",
+        "desktop_heading_alignment": "center",
+        "mobile_heading_alignment": "center",
+        "custom_page_header": false,
+        "title": "",
+        "italic_convert": "",
+        "heading_size": "h2",
+        "heading_tag": "h1",
+        "enable_top_padding": true,
+        "enable_bottom_padding": true,
+        "color_scheme": "scheme-1"
+      }
     }
   },
   "order": [

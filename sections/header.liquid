@@ -741,6 +741,22 @@
         {%- if org_same_as != blank -%}
           ,"sameAs": [{{ org_same_as }}]
         {%- endif -%}
+        {%- if settings.seo_parent_organization_name != blank -%}
+          ,"parentOrganization": {
+            "@type": "Organization",
+            "name": {{ settings.seo_parent_organization_name | json }}
+            {%- if settings.seo_parent_organization_url != blank -%}
+              ,"url": {{ settings.seo_parent_organization_url | json }}
+            {%- endif -%}
+          }
+        {%- endif -%}
+        {%- if shop.refund_policy != blank -%}
+          ,"hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnLink": {{ request.origin | append: shop.refund_policy.url | json }}
+          }
+        {%- endif -%}
       }
     </script>
   {%- endif -%}

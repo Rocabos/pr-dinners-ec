@@ -72,6 +72,11 @@
   elsif media_aspect_ratio == 'adapt'
     assign ratio = media.aspect_ratio | default: 1.0
   endif
+
+  capture vp_image_alt
+    render 'vp-product-image-alt', product: product
+  endcapture
+  assign vp_image_alt = vp_image_alt | strip
 -%}
 
 {%- capture sizes -%}
@@ -105,7 +110,8 @@
         loading: lazy,
         fetchpriority: fetch_priority,
         sizes: sizes,
-        widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
+        widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
+        alt: vp_image_alt
       }}
     </div>
     <button class="product__media-toggle{% unless media.media_type == 'image' %} product__media-toggle-play{% endunless %} product__media-zoom-{{ zoom_mode }}" type="button" aria-haspopup="dialog" data-media-section-id="{{ section.id }}-{{ media.id }}" data-media-id="{{ media.id }}" tabindex="-1">
@@ -136,7 +142,8 @@
         loading: lazy,
         fetchpriority: fetch_priority,
         sizes: sizes,
-        widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
+        widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
+        alt: vp_image_alt
       }}
     </button>
     <template data-prevent-interpolation>

@@ -1,0 +1,74 @@
+{%- if collection != blank -%}
+  <div id="vp-collection-h1-{{ section.id }}" class="vp-collection-h1 page-width {{ section.settings.top_padding }} {{ section.settings.bottom_padding }}">
+    <h1 class="{{ section.settings.heading_size }} mt-0 mb-0">
+      {{ collection.title | escape }}
+      {%- if section.settings.show_count -%}
+        <span class="t4 font-normal"> ({{ collection.products_count }})</span>
+      {%- endif -%}
+    </h1>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "VP Collection H1",
+  "tag": "section",
+  "class": "section vp-collection-h1-section",
+  "enabled_on": {
+    "templates": ["collection"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Un solo H1 con el título de la colección. Úsalo si el banner principal está desactivado."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_count",
+      "default": false,
+      "label": "Mostrar cantidad de productos"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        { "value": "h4", "label": "XS" },
+        { "value": "h3", "label": "S" },
+        { "value": "h2", "label": "M" },
+        { "value": "h1", "label": "L" }
+      ],
+      "default": "h3",
+      "label": "Tamaño visual"
+    },
+    {
+      "type": "select",
+      "id": "top_padding",
+      "options": [
+        { "value": "pt-0", "label": "Ninguno" },
+        { "value": "pt-s05", "label": "XS" },
+        { "value": "pt-s", "label": "S" },
+        { "value": "pt-m", "label": "M" }
+      ],
+      "default": "pt-s",
+      "label": "Padding superior"
+    },
+    {
+      "type": "select",
+      "id": "bottom_padding",
+      "options": [
+        { "value": "pb-0", "label": "Ninguno" },
+        { "value": "pb-s05", "label": "XS" },
+        { "value": "pb-s", "label": "S" },
+        { "value": "pb-m", "label": "M" }
+      ],
+      "default": "pb-s05",
+      "label": "Padding inferior"
+    }
+  ],
+  "presets": [
+    {
+      "name": "VP Collection H1"
+    }
+  ]
+}
+{% endschema %}

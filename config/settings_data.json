@@ -147,9 +147,12 @@
     "cart_drawer_promo_text_color": "#000000",
     "cart_show_shipping_calculator": false,
     "seo_title_tag_store_name": true,
-    "seo_schema_product": "shopify",
+    "seo_schema_product": "none",
+    "seo_schema_collection": "theme",
     "seo_schema_organization": true,
     "seo_schema_searchaction": true,
+    "seo_product_brand": "Apple",
+    "seo_parent_organization_name": "Diners Club Ecuador",
     "installment_rules": [
       "diferido-3-m-sin-interes",
       "diferido-6-m-sin-interes",
