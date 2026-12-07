@@ -322,7 +322,7 @@
             "image_scale": 100,
             "text": "<p>Mac</p>",
             "text_size": "t3",
-            "card_link": "shopify://collections/mac-1",
+            "card_link": "shopify://collections/mac",
             "custom_background": ""
           }
         },
