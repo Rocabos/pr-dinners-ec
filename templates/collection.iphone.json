@@ -20,7 +20,6 @@
     },
     "vp_collection_h1": {
       "type": "vp-collection-h1",
-      "disabled": true,
       "settings": {
         "show_count": false,
         "heading_size": "h3",
@@ -187,7 +186,7 @@
         "content_max_width": "m",
         "desktop_heading_alignment": "left",
         "mobile_heading_alignment": "left",
-        "title": "{{ collection.title }}",
+        "title": "",
         "italic_convert": "",
         "heading_size": "h3",
         "text": "",
