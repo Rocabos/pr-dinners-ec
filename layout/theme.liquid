@@ -894,6 +894,7 @@
     {%- if settings.card_countdown_enable -%}
       {% render 'vp-card-countdown-assets' %}
     {%- endif -%}
+    <script src="{{ 'vp-plp-card-variants.js' | asset_url }}" defer="defer"></script>
     {% render 'vp-consent-analytics' %}
   </body>
 </html>

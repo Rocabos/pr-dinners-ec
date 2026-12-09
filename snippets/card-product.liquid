@@ -193,6 +193,9 @@
       for option in card_product.options_with_values
         assign swatches = option.values | where: 'swatch'
         for value in swatches
+          unless value.available
+            continue
+          endunless
           if swatch_count < settings.swatch_limit
             assign swatch_count = swatch_count | plus: 1
             render 'swatch', swatch: value.swatch, size: settings.swatch_size, interactive: true, swatch_object: value, swatch_product: card_product
@@ -683,6 +686,7 @@
               price_class: price_class,
               show_compare_at_price: true
             %}
+            {% render 'vp-plp-card-variants', product: card_product %}
 
             {%- if swatch_html != blank and swatch_placement == 'below_price' -%}
               {{ swatch_html }}
