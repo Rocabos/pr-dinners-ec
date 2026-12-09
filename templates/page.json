@@ -11,15 +11,20 @@
   "sections": {
     "breadcrumbs": {
       "type": "breadcrumbs",
-      "settings": {}
+      "settings": {
+        "spacing": 0,
+        "color_scheme": "",
+        "line_separator": "",
+        "visibility": ""
+      }
     },
     "main": {
       "type": "vp-page",
       "settings": {
         "page_width": "narrow",
         "content_max_width": "m",
-        "desktop_heading_alignment": "center",
-        "mobile_heading_alignment": "center",
+        "desktop_heading_alignment": "left",
+        "mobile_heading_alignment": "left",
         "custom_page_header": false,
         "title": "",
         "italic_convert": "",
