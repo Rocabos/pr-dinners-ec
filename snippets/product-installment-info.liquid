@@ -2,6 +2,40 @@
 
 {%- liquid
   assign current_variant = product.selected_or_first_available_variant
+  assign is_product_card_context = false
+
+  if template.name != 'product'
+    assign is_product_card_context = true
+  endif
+
+  # Match price.liquid card logic: installment follows the cheapest displayed variant price
+  if is_product_card_context and product.price_varies
+    if settings.card_include_unavailable_variants_in_sale_price != true
+      assign min_available_price = blank
+      assign display_variant = blank
+
+      for v in product.variants
+        if v.available
+          if min_available_price == blank or v.price < min_available_price
+            assign min_available_price = v.price
+            assign display_variant = v
+          endif
+        endif
+      endfor
+
+      if display_variant != blank
+        assign current_variant = display_variant
+      endif
+    else
+      for v in product.variants
+        if v.price == product.price_min
+          assign current_variant = v
+          break
+        endif
+      endfor
+    endif
+  endif
+
   assign current_installments_number = 0
   assign current_installment_price = 0
 
@@ -66,6 +100,8 @@
 {%- if settings.installments_enabled and settings.installment_rules != blank and current_installment_price > 0 -%}
   <product-installment-info
     data-section-id="{{ section.id }}"
+    data-default-variant-id="{{ current_variant.id }}"
+    {% if is_product_card_context %}data-product-card="true"{% endif %}
     class="product-installment-info{% if installment_layout == 'box' %} vp-installment-box{% endif %}"
     {% if current_installments_number <= 0 %}
       hidden
@@ -131,7 +167,8 @@
               "id": {{ variant.id | json }},
               "hasInstallments": {{ variant_has_installments | json }},
               "installmentsNumber": {{ variant_installments_number | json }},
-              "installmentPrice": {{ variant_installment_price | money | json }}
+              "installmentPrice": {{ variant_installment_price | money | json }},
+              "featuredMedia": {% if variant.featured_media %}{{ variant.featured_media.preview_image | image_url: width: 400 | json }}{% else %}null{% endif %}
             }{% unless forloop.last %},{% endunless %}
           {%- endfor -%}
         ]
@@ -162,25 +199,42 @@
 
           this.isInitialized = true;
           this.priceElement = priceElement;
+          this.productCard = this.closest('product-card');
+          this.isProductCard = Boolean(this.productCard) || this.dataset.productCard === 'true';
+          this.defaultVariantId = this.dataset.defaultVariantId || null;
+          this.currentVariantId = this.defaultVariantId;
 
           this.numberElements = this.querySelectorAll('[data-installments-number]');
 
           this.variantIds = new Set(this.productData.variants.map((variant) => String(variant.id)));
 
+          this.mediaToVariantId = new Map();
+          this.productData.variants.forEach((variant) => {
+            if (!variant.featuredMedia || this.mediaToVariantId.has(variant.featuredMedia)) return;
+            this.mediaToVariantId.set(variant.featuredMedia, String(variant.id));
+          });
+
           this.sectionRoot = this.closest('[id^="shopify-section-"]') || document;
 
           this.handleChange = this.handleChange.bind(this);
-
           this.handleVariantEvent = this.handleVariantEvent.bind(this);
-
           this.handlePubSubVariant = this.handlePubSubVariant.bind(this);
+          this.handleCardSwatch = this.handleCardSwatch.bind(this);
+          this.handleCardLeave = this.handleCardLeave.bind(this);
+
+          if (this.isProductCard && this.productCard) {
+            this.productCard.addEventListener('mouseover', this.handleCardSwatch, { passive: true });
+            this.productCard.addEventListener('focusin', this.handleCardSwatch, { passive: true });
+            this.productCard.addEventListener('touchstart', this.handleCardSwatch, { passive: true });
+            this.productCard.addEventListener('mouseleave', this.handleCardLeave, { passive: true });
+            this.productCard.addEventListener('focusout', this.handleCardLeave, { passive: true });
+            return;
+          }
 
           this.sectionRoot.addEventListener('change', this.handleChange, true);
 
           document.addEventListener('variant:change', this.handleVariantEvent);
-
           document.addEventListener('variant-change', this.handleVariantEvent);
-
           document.addEventListener('product:variant-change', this.handleVariantEvent);
 
           if (typeof subscribe === 'function' && typeof PUB_SUB_EVENTS !== 'undefined') {
@@ -192,7 +246,6 @@
 
           this.scheduleUpdate();
 
-          // Poll only on PDP box layout; collection cards can mount dozens of instances.
           if (this.classList.contains('vp-installment-box')) {
             this.variantWatcher = window.setInterval(() => {
               this.updateFromProductForm();
@@ -206,10 +259,16 @@
           this.sectionRoot?.removeEventListener('change', this.handleChange, true);
 
           document.removeEventListener('variant:change', this.handleVariantEvent);
-
           document.removeEventListener('variant-change', this.handleVariantEvent);
-
           document.removeEventListener('product:variant-change', this.handleVariantEvent);
+
+          if (this.productCard) {
+            this.productCard.removeEventListener('mouseover', this.handleCardSwatch);
+            this.productCard.removeEventListener('focusin', this.handleCardSwatch);
+            this.productCard.removeEventListener('touchstart', this.handleCardSwatch);
+            this.productCard.removeEventListener('mouseleave', this.handleCardLeave);
+            this.productCard.removeEventListener('focusout', this.handleCardLeave);
+          }
 
           if (typeof this.unsubscribeVariantChange === 'function') {
             this.unsubscribeVariantChange();
@@ -218,6 +277,25 @@
           window.clearInterval(this.variantWatcher);
           window.clearTimeout(this.updateTimer);
           window.clearTimeout(this.delayedUpdateTimer);
+        }
+
+        handleCardSwatch(event) {
+          const swatch = event.target.closest('button.swatch[data-variant-media]');
+          if (!swatch) return;
+
+          const mediaUrl = swatch.dataset.variantMedia;
+          if (!mediaUrl) return;
+
+          const variantId = this.mediaToVariantId.get(mediaUrl);
+          if (variantId) this.update(variantId);
+        }
+
+        handleCardLeave(event) {
+          if (event.type === 'focusout' && this.productCard?.contains(event.relatedTarget)) {
+            return;
+          }
+
+          if (this.defaultVariantId) this.update(this.defaultVariantId);
         }
 
         handleChange() {
@@ -301,7 +379,7 @@
             return String(urlVariantId);
           }
 
-          return null;
+          return this.defaultVariantId || null;
         }
 
         update(variantId) {
