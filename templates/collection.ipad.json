@@ -93,6 +93,7 @@
         },
         "column_standard_q9k3tX": {
           "type": "column_standard",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/image_20_2.png",
             "image_scale": 100,
@@ -256,15 +257,8 @@
       "name": "Product list",
       "settings": {
         "products": [
-          "iphone-18-pro",
-          "iphone-18-pro-max",
-          "iphone-17-pro-max",
-          "iphone-17-pro",
-          "iphone-17",
-          "iphone-16",
-          "iphone-15",
-          "iphone-17-pro-max",
-          "iphone-air"
+          "ipad-air",
+          "ipad-pro"
         ],
         "center_items": false,
         "desktop_layout": "carousel",
