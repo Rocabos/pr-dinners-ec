@@ -1,4 +1,13 @@
 {%- comment -%}theme-check-disable NestedSnippet,SchemaJsonFormat{%- endcomment -%}
+{%- if section.settings.center_items -%}
+  {% style %}
+    @media screen and (min-width: 750px) {
+      #shopify-section-{{ section.id }} #Slider-{{ section.id }} {
+        justify-content: center;
+      }
+    }
+  {% endstyle %}
+{%- endif -%}
 {% render 'featured-collection',
     products_to_show: section.settings.products.count,
     is_product_list: true,
@@ -25,6 +34,13 @@
     {
       "type": "header",
       "content": "Grid/carousel"
+    },
+    {
+      "type": "checkbox",
+      "id": "center_items",
+      "label": "Centrar productos en el grid",
+      "default": false,
+      "info": "Centra las cards cuando no llenan todo el ancho."
     },
     {
       "type": "select",
