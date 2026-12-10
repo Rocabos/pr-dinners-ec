@@ -396,7 +396,7 @@
             "button_style_show_arrow": false,
             "button_style_show_gradient_border": false,
             "button_border_gradient": "linear-gradient(136deg, rgba(10, 234, 237, 1) 11%, rgba(250, 13, 253, 1) 84%)",
-            "card_link": "",
+            "card_link": "shopify://collections/accesorios",
             "card_color_scheme": "scheme-1",
             "custom_background": ""
           }
