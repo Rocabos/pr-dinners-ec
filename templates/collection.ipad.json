@@ -171,11 +171,49 @@
         "bottom_padding": "pb-s"
       }
     },
+    "image_banner_tUpy8b": {
+      "type": "image-banner",
+      "name": "Image banner",
+      "settings": {
+        "image": "shopify://shop_images/UEuA59glMrZMjVnIlQKm-g_1.png",
+        "image_overlay_opacity": 0,
+        "image_link": "",
+        "fix_image": false,
+        "skew_images": false,
+        "stack_images_on_mobile": true,
+        "image_ratio": "adapt",
+        "desktop_section_height": 500,
+        "mobile_section_height": 400,
+        "full_width": false,
+        "full_width_animate": false,
+        "desktop_content_position": "md:justify-center md:items-center",
+        "mobile_content_position": "justify-center items-center",
+        "content_max_width": "m",
+        "desktop_content_alignment": "center",
+        "mobile_content_alignment": "center",
+        "show_text_box": "always",
+        "show_text_below": false,
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "line_separator": "",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s",
+        "visibility": "",
+        "hide_when_empty": false,
+        "show_at_specific_time_of_day": false,
+        "show_time_morning": true,
+        "show_time_afternoon": true,
+        "show_time_evening": true,
+        "show_time_night": true
+      }
+    },
     "product_list_familia": {
       "type": "product-list",
       "name": "Conoce a la familia",
       "settings": {
-        "products": [],
+        "products": [
+          "apple-watch-se-3"
+        ],
         "center_items": true,
         "desktop_layout": "grid",
         "mobile_layout": "grid",
@@ -223,6 +261,7 @@
         "card_heading": "Personaliza tu estilo.",
         "card_text": "Descubre accesorios para hacer tu iPad aún más tuyo.",
         "note": "12 meses sin intereses pagando con tarjetas Diners Club",
+        "image": "shopify://shop_images/Apple_Watch_Series_11_GPS_46mm_Apple_Watch_SE_3_GPS_44mm_2-up_Family_RGB_Hi-Res__USEN_1.png",
         "card_url": "shopify://collections/accesorios",
         "card_background": "#f5f5f7",
         "padding_top": 32,
@@ -236,6 +275,7 @@
     "banner",
     "logo_list_familia",
     "product-grid",
+    "image_banner_tUpy8b",
     "product_list_familia",
     "essentials"
   ]
