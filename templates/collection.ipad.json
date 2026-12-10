@@ -72,90 +72,33 @@
         "column_standard_3dU9bK": {
           "type": "column_standard",
           "settings": {
-            "image": "shopify://shop_images/1500_x_1500_copia_6.png",
+            "image": "shopify://shop_images/image_20_097ed034-dcfb-43a8-be28-cb61758c3fde.png",
             "image_scale": 100,
-            "text": "<p>iPhone 18 Pro</p>",
+            "text": "<p>iPad Pro</p>",
             "text_size": "t3",
-            "card_link": "shopify://pages/iphone-18-pro",
+            "card_link": "shopify://products/ipad-pro",
             "custom_background": ""
           }
         },
         "column_standard_gpqc7t": {
           "type": "column_standard",
           "settings": {
-            "image": "shopify://shop_images/Phone_17Pro.png",
+            "image": "shopify://shop_images/image_20_1.png",
             "image_scale": 100,
-            "text": "<p>iPhone 17 Pro</p>",
+            "text": "<p>iPad Air</p>",
             "text_size": "t3",
-            "card_link": "shopify://products/iphone-17-pro",
+            "card_link": "shopify://products/ipad-air",
             "custom_background": ""
           }
         },
         "column_standard_q9k3tX": {
           "type": "column_standard",
           "settings": {
-            "image": "shopify://shop_images/iPhone_17.png",
+            "image": "shopify://shop_images/image_20_2.png",
             "image_scale": 100,
-            "text": "<p>iPhone 17</p>",
+            "text": "<p>iPad</p>",
             "text_size": "t3",
-            "card_link": "shopify://products/iphone-17",
-            "custom_background": ""
-          }
-        },
-        "column_standard_Rpp6Aq": {
-          "type": "column_standard",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/iphone-16-image.png",
-            "image_scale": 100,
-            "text": "<p>iPhone 16</p>",
-            "text_size": "t3",
-            "card_link": "shopify://products/iphone-16",
-            "custom_background": ""
-          }
-        },
-        "column_standard_tCdUHX": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/iPhone_15.png",
-            "image_scale": 100,
-            "text": "<p>iPhone 15</p>",
-            "text_size": "t3",
-            "card_link": "shopify://products/iphone-15",
-            "custom_background": ""
-          }
-        },
-        "column_standard_NfVKrY": {
-          "type": "column_standard",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/iphone-17e-image.png",
-            "image_scale": 100,
-            "text": "<p>iPhone  17e</p>",
-            "text_size": "t3",
-            "card_link": "#",
-            "custom_background": ""
-          }
-        },
-        "column_standard_xtgaQP": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/Comprar.png",
-            "image_scale": 100,
-            "text": "<p>Comprar</p>",
-            "text_size": "t3",
-            "card_link": "shopify://collections/iphone",
-            "custom_background": ""
-          }
-        },
-        "column_standard_Kx88pw": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/Accesorios.png",
-            "image_scale": 100,
-            "text": "<p>Accesorios</p>",
-            "text_size": "t3",
-            "card_link": "shopify://collections/accesorios",
+            "card_link": "",
             "custom_background": ""
           }
         }
@@ -163,15 +106,11 @@
       "block_order": [
         "column_standard_3dU9bK",
         "column_standard_gpqc7t",
-        "column_standard_q9k3tX",
-        "column_standard_Rpp6Aq",
-        "column_standard_tCdUHX",
-        "column_standard_NfVKrY",
-        "column_standard_xtgaQP",
-        "column_standard_Kx88pw"
+        "column_standard_q9k3tX"
       ],
       "name": "Logo list",
       "settings": {
+        "center_items": true,
         "column_alignment": "center",
         "image_ratio": "landscape_wide",
         "spacing_grid": 4,
@@ -327,6 +266,7 @@
           "iphone-17-pro-max",
           "iphone-air"
         ],
+        "center_items": false,
         "desktop_layout": "carousel",
         "mobile_layout": "carousel",
         "columns_desktop": "3",
