@@ -1,0 +1,83 @@
+.vp-plp-familia {
+  font-family: var(--font-body-family);
+}
+
+.vp-plp-familia__inner {
+  max-width: var(--page-width, 136rem);
+  margin: 0 auto;
+  padding-inline: 1.5rem;
+}
+
+.vp-plp-familia__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.4rem 4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vp-plp-familia__list--center {
+  justify-content: center;
+}
+
+.vp-plp-familia__item {
+  flex: 0 0 auto;
+  width: 12rem;
+  max-width: 100%;
+}
+
+@media screen and (min-width: 750px) {
+  .vp-plp-familia__item {
+    width: 14rem;
+  }
+}
+
+.vp-plp-familia__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.vp-plp-familia__link:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.4rem;
+}
+
+.vp-plp-familia__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.vp-plp-familia__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.vp-plp-familia__title {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.8);
+  font-family: var(--font-body-family);
+  font-size: 1.4rem;
+  font-weight: var(--font-body-weight);
+  letter-spacing: -0.012rem;
+  line-height: 1.6rem;
+  text-align: center;
+}
+
+.vp-plp-familia__empty {
+  margin: 0;
+  color: rgba(var(--color-foreground), 0.6);
+  font-size: 1.4rem;
+  text-align: center;
+}
