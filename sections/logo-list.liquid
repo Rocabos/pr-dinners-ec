@@ -18,6 +18,14 @@
       --logo-list-horizontal-padding: {{ section.settings.horizontal_padding }}rem;
     }
   }
+
+  {%- if section.settings.center_items -%}
+    @media screen and (min-width: 750px) {
+      #Slider-{{ section.id }} {
+        justify-content: center;
+      }
+    }
+  {%- endif -%}
 {%- endstyle -%}
 
 {%- render 'multicolumn', show_placeholder_image: true -%}
@@ -31,6 +39,13 @@
     "groups": ["header", "footer", "aside"]
   },
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "center_items",
+      "label": "Centrar items en el grid",
+      "default": false,
+      "info": "Centra los iconos cuando hay menos columnas llenas."
+    },
     {
       "type": "text_alignment",
       "id": "column_alignment",

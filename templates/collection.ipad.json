@@ -1,0 +1,238 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "settings": {
+        "spacing": 1,
+        "color_scheme": "",
+        "line_separator": "",
+        "visibility": ""
+      }
+    },
+    "vp_collection_h1": {
+      "type": "vp-collection-h1",
+      "settings": {
+        "show_count": false,
+        "heading_size": "h2",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s05"
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "blocks": {
+        "collection_heading": {
+          "type": "collection_heading",
+          "settings": {
+            "show_collection_title_count": true,
+            "heading_size": "h3",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": ["collection_heading"],
+      "disabled": true,
+      "settings": {
+        "show_collection_image": false,
+        "show_product_image": false,
+        "image_overlay_opacity": 0,
+        "fix_image": false,
+        "image_ratio": "custom",
+        "desktop_section_height": 200,
+        "mobile_section_height": 100,
+        "full_width": true,
+        "full_width_animate": false,
+        "desktop_content_position": "md:justify-start md:items-start",
+        "mobile_content_position": "justify-start items-start",
+        "content_max_width": "s",
+        "desktop_content_alignment": "center",
+        "mobile_content_alignment": "center",
+        "show_text_box": "off",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-1",
+        "line_separator": "",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s"
+      }
+    },
+    "logo_list_familia": {
+      "type": "logo-list",
+      "blocks": {
+        "ipad_pro": {
+          "type": "column_standard",
+          "settings": {
+            "image": "",
+            "image_scale": 100,
+            "text": "<p>iPad Pro</p>",
+            "text_size": "t3",
+            "card_link": "",
+            "custom_background": ""
+          }
+        },
+        "ipad_air": {
+          "type": "column_standard",
+          "settings": {
+            "image": "",
+            "image_scale": 100,
+            "text": "<p>iPad Air</p>",
+            "text_size": "t3",
+            "card_link": "",
+            "custom_background": ""
+          }
+        }
+      },
+      "block_order": ["ipad_pro", "ipad_air"],
+      "name": "Familia iPad",
+      "settings": {
+        "center_items": true,
+        "column_alignment": "center",
+        "image_ratio": "landscape_wide",
+        "spacing_grid": 4,
+        "content_padding": 0,
+        "desktop_layout": "grid",
+        "mobile_layout": "grid",
+        "columns_desktop": "6",
+        "columns_mobile": "2",
+        "carousel_width_desktop": "normal",
+        "always_show_arrows": false,
+        "image_overlay_opacity": 0,
+        "content_max_width": "m",
+        "desktop_heading_alignment": "center",
+        "mobile_heading_alignment": "center",
+        "title": "",
+        "italic_convert": "",
+        "heading_size": "h3",
+        "text": "",
+        "text_size": "t3",
+        "view_all_link": "",
+        "view_all_text": "",
+        "view_all_text_size": "t3",
+        "color_scheme": "",
+        "card_color_scheme": "",
+        "color_scheme_bg_fix": false,
+        "card_shadow": false,
+        "line_separator": "",
+        "horizontal_padding": 14,
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s",
+        "visibility": "",
+        "hide_when_empty": false,
+        "show_at_specific_time_of_day": false,
+        "show_time_morning": true,
+        "show_time_afternoon": true,
+        "show_time_evening": true,
+        "show_time_night": true,
+        "heading_tag": "h2"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "products_per_page": 48,
+        "columns_desktop": "5",
+        "columns_mobile": "2",
+        "filter_type": "drawer",
+        "enable_filtering": false,
+        "enable_sorting": false,
+        "show_filter_count": false,
+        "uppercase_filter_titles": true,
+        "open_all_accordions": true,
+        "show_more_number": 8,
+        "filter_text_size": "1.4",
+        "box_filter_active": "fill",
+        "show_image_box_filter_border": true,
+        "show_image_box_filter_labels": false,
+        "image_box_filter_cols": 2,
+        "image_box_filter_active": "color",
+        "swatch_size": 1.5,
+        "show_swatch_filter_labels": false,
+        "color_scheme": "",
+        "color_scheme_drawer": "",
+        "color_scheme_filter": "",
+        "color_scheme_filter_bar": "scheme-2",
+        "card_shadow": true,
+        "top_padding": "pt-s05",
+        "bottom_padding": "pb-s"
+      }
+    },
+    "product_list_familia": {
+      "type": "product-list",
+      "name": "Conoce a la familia",
+      "settings": {
+        "products": [],
+        "center_items": true,
+        "desktop_layout": "grid",
+        "mobile_layout": "grid",
+        "columns_desktop": "3",
+        "columns_mobile": "2",
+        "show_quick_add": true,
+        "carousel_width_desktop": "normal",
+        "always_show_arrows": false,
+        "content_max_width": "m",
+        "desktop_heading_alignment": "left",
+        "mobile_heading_alignment": "left",
+        "title": "Conoce a la familia",
+        "italic_convert": "",
+        "heading_size": "h2",
+        "text": "",
+        "text_size": "t3",
+        "show_view_all_link": false,
+        "view_all_link": "",
+        "view_all_text": "Ver más",
+        "view_all_text_size": "t3",
+        "view_all_card_visibility": "off",
+        "view_all_card_text": "",
+        "color_scheme": "scheme-1",
+        "view_all_color_scheme": "scheme-3",
+        "line_separator": "",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s",
+        "visibility": "",
+        "hide_when_empty": false,
+        "show_at_specific_time_of_day": false,
+        "show_time_morning": true,
+        "show_time_afternoon": true,
+        "show_time_evening": true,
+        "show_time_night": true,
+        "heading_tag": "h2"
+      }
+    },
+    "essentials": {
+      "type": "vp-plp-essentials",
+      "name": "Esenciales iPad",
+      "settings": {
+        "heading": "Esenciales del iPad",
+        "link_label": "Todos los accesorios",
+        "link_url": "shopify://collections/accesorios",
+        "card_heading": "Personaliza tu estilo.",
+        "card_text": "Descubre accesorios para hacer tu iPad aún más tuyo.",
+        "note": "12 meses sin intereses pagando con tarjetas Diners Club",
+        "image": "",
+        "card_url": "shopify://collections/accesorios",
+        "card_background": "#f5f5f7",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "vp_collection_h1",
+    "banner",
+    "logo_list_familia",
+    "product-grid",
+    "product_list_familia",
+    "essentials"
+  ]
+}
