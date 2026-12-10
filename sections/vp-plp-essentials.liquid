@@ -11,6 +11,13 @@
   assign card_url = section.settings.card_url
   assign padding_top = section.settings.padding_top
   assign padding_bottom = section.settings.padding_bottom
+  assign heading_size = section.settings.heading_size
+  assign link_size = section.settings.link_size
+  assign card_heading_size = section.settings.card_heading_size
+  assign card_text_size = section.settings.card_text_size
+  assign note_size = section.settings.note_size
+  assign desktop_section_height = section.settings.desktop_section_height
+  assign mobile_section_height = section.settings.mobile_section_height
 
   assign image_alt = image.alt | default: card_heading | default: heading
   if image_alt == blank
@@ -21,6 +28,15 @@
 <section
   id="vp-plp-essentials-{{ section.id }}"
   class="vp-plp-essentials section-{{ section.id }}-padding"
+  style="
+    --vp-pe-heading-size: {{ heading_size }}px;
+    --vp-pe-link-size: {{ link_size }}px;
+    --vp-pe-card-heading-size: {{ card_heading_size }}px;
+    --vp-pe-card-text-size: {{ card_text_size }}px;
+    --vp-pe-note-size: {{ note_size }}px;
+    --desktop-height: {{ desktop_section_height }}px;
+    --mobile-height: {{ mobile_section_height }}px;
+  "
 >
   <div class="vp-plp-essentials__inner">
     {%- if heading != blank or link_label != blank -%}
@@ -59,7 +75,7 @@
         {%- endif -%}
       </div>
 
-      <div class="vp-plp-essentials__media{% if image == blank %} vp-plp-essentials__media--placeholder{% endif %}">
+      <div class="vp-plp-essentials__media section-height-responsive--mobile section-height-responsive--desktop{% if image == blank %} vp-plp-essentials__media--placeholder{% endif %}">
         {%- if image != blank -%}
           {{
             image
@@ -118,10 +134,30 @@
       "default": "Esenciales del iPad"
     },
     {
+      "type": "range",
+      "id": "heading_size",
+      "min": 20,
+      "max": 64,
+      "step": 2,
+      "unit": "px",
+      "label": "Tamaño del título",
+      "default": 42
+    },
+    {
       "type": "text",
       "id": "link_label",
       "label": "Texto del link",
       "default": "Todos los accesorios"
+    },
+    {
+      "type": "range",
+      "id": "link_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño del link",
+      "default": 16
     },
     {
       "type": "url",
@@ -139,10 +175,30 @@
       "default": "Personaliza tu estilo."
     },
     {
+      "type": "range",
+      "id": "card_heading_size",
+      "min": 16,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño del título de la tarjeta",
+      "default": 28
+    },
+    {
       "type": "textarea",
       "id": "card_text",
       "label": "Texto de la tarjeta",
       "default": "Descubre accesorios para hacer tu iPad aún más tuyo."
+    },
+    {
+      "type": "range",
+      "id": "card_text_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño del texto de la tarjeta",
+      "default": 16
     },
     {
       "type": "text",
@@ -151,10 +207,41 @@
       "default": "12 meses sin intereses pagando con tarjetas Diners Club"
     },
     {
+      "type": "range",
+      "id": "note_size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño de la nota",
+      "default": 14
+    },
+    {
       "type": "image_picker",
       "id": "image",
       "label": "Imagen",
       "info": "Recomendado: producto a la derecha sobre fondo claro."
+    },
+    {
+      "type": "range",
+      "id": "desktop_section_height",
+      "min": 200,
+      "max": 1000,
+      "step": 10,
+      "unit": "px",
+      "label": "Minimum height on desktop",
+      "info": "Set this to the height of the image to reduce the chances of image cropping.",
+      "default": 520
+    },
+    {
+      "type": "range",
+      "id": "mobile_section_height",
+      "min": 100,
+      "max": 800,
+      "step": 20,
+      "unit": "px",
+      "label": "Minimum height on mobile",
+      "default": 280
     },
     {
       "type": "url",

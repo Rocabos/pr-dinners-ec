@@ -66,76 +66,16 @@
         "bottom_padding": "pb-s"
       }
     },
-    "logo_list_familia": {
-      "type": "logo-list",
-      "blocks": {
-        "ipad_pro": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/image_20.png",
-            "image_scale": 100,
-            "text": "<p>Apple Watch &nbsp;Series 11</p>",
-            "text_size": "t3",
-            "card_link": "",
-            "custom_background": ""
-          }
-        },
-        "ipad_air": {
-          "type": "column_standard",
-          "settings": {
-            "image_scale": 100,
-            "text": "<p>iPad Air</p>",
-            "text_size": "t3",
-            "card_link": "",
-            "custom_background": ""
-          }
-        }
-      },
-      "block_order": [
-        "ipad_pro",
-        "ipad_air"
-      ],
+    "familia_ipad": {
+      "type": "vp-plp-familia",
       "name": "Familia iPad",
       "settings": {
+        "products": [
+          "apple-watch-se-3"
+        ],
         "center_items": true,
-        "column_alignment": "center",
-        "image_ratio": "landscape_wide",
-        "spacing_grid": 4,
-        "content_padding": 0,
-        "desktop_layout": "grid",
-        "mobile_layout": "grid",
-        "columns_desktop": "6",
-        "columns_mobile": "2",
-        "carousel_width_desktop": "normal",
-        "always_show_arrows": false,
-        "image_overlay_opacity": 0,
-        "content_max_width": "m",
-        "desktop_heading_alignment": "center",
-        "mobile_heading_alignment": "center",
-        "title": "",
-        "italic_convert": "",
-        "heading_size": "h3",
-        "text": "",
-        "text_size": "t3",
-        "view_all_link": "",
-        "view_all_text": "",
-        "view_all_text_size": "t3",
-        "color_scheme": "",
-        "card_color_scheme": "",
-        "color_scheme_bg_fix": false,
-        "card_shadow": false,
-        "line_separator": "",
-        "horizontal_padding": 14,
-        "top_padding": "pt-s",
-        "bottom_padding": "pb-s",
-        "visibility": "",
-        "hide_when_empty": false,
-        "show_at_specific_time_of_day": false,
-        "show_time_morning": true,
-        "show_time_afternoon": true,
-        "show_time_evening": true,
-        "show_time_night": true,
-        "heading_tag": "h2"
+        "padding_top": 20,
+        "padding_bottom": 20
       }
     },
     "product-grid": {
@@ -256,12 +196,19 @@
       "name": "Esenciales iPad",
       "settings": {
         "heading": "Esenciales del iPad",
+        "heading_size": 42,
         "link_label": "Todos accesorios de iPhone",
+        "link_size": 16,
         "link_url": "shopify://collections/accesorios",
         "card_heading": "Personaliza tu estilo.",
+        "card_heading_size": 28,
         "card_text": "Descubre accesorios para hacer tu iPad aún más tuyo.",
+        "card_text_size": 16,
         "note": "12 meses sin intereses pagando con tarjetas Diners Club",
+        "note_size": 14,
         "image": "shopify://shop_images/Apple_Watch_Series_11_GPS_46mm_Apple_Watch_SE_3_GPS_44mm_2-up_Family_RGB_Hi-Res__USEN_1.png",
+        "desktop_section_height": 520,
+        "mobile_section_height": 280,
         "card_url": "shopify://collections/accesorios",
         "card_background": "#f5f5f7",
         "padding_top": 32,
@@ -273,7 +220,7 @@
     "breadcrumbs",
     "vp_collection_h1",
     "banner",
-    "logo_list_familia",
+    "familia_ipad",
     "product-grid",
     "image_banner_tUpy8b",
     "product_list_familia",
