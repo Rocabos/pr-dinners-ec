@@ -15,8 +15,8 @@
         "slide_rxd8KQ": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_1920x800_3.jpg",
-            "mobile_image": "shopify://shop_images/mobile_1080x1400_4f9b2acf-17d8-4698-a859-5ed7656d77f1.jpg",
+            "image": "shopify://shop_images/desk_1920x800_4.jpg",
+            "mobile_image": "shopify://shop_images/mobile_1080x1400_2.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://collections/iphone-18",
             "horizontal_offset": 0.4,
@@ -57,10 +57,10 @@
         "slide_BJep7n": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_neo_1920x800_1.jpg",
-            "mobile_image": "shopify://shop_images/Mesa_de_trabajo_1_2.jpg",
+            "image": "shopify://shop_images/desk_1920x800_5_000cd8e8-5009-4e13-b089-cfc4dcc89d0c.jpg",
+            "mobile_image": "shopify://shop_images/mob_1080x1400_d05cfddb-d673-44b0-963b-1db9a171472a.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://products/macbook-neo",
+            "image_link": "shopify://products/iphone-17-pro-max",
             "horizontal_offset": 0.4,
             "vertical_offset": 5.8,
             "desktop_content_position": "md:justify-start md:items-center",
@@ -99,10 +99,10 @@
         "slide_yLYyRi": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Escritorio-_1920_x_800px_17.jpg",
-            "mobile_image": "shopify://shop_images/Mobile-_1080_x_1400px_17.jpg",
+            "image": "shopify://shop_images/DESK_iPad_Air_128GB_WiF.jpg",
+            "mobile_image": "shopify://shop_images/MOB_iPad_Air.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://products/airpods-5",
+            "image_link": "shopify://products/ipad-air",
             "horizontal_offset": -6,
             "vertical_offset": -4.8,
             "desktop_content_position": "md:justify-start md:items-center",
@@ -140,6 +140,7 @@
         },
         "slide_9WgPPM": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/desk_1920x800_5.jpg",
             "mobile_image": "shopify://shop_images/mob_1080x1400_3.jpg",
@@ -419,6 +420,7 @@
       ],
       "name": "Logo list",
       "settings": {
+        "center_items": false,
         "column_alignment": "center",
         "image_ratio": "square",
         "spacing_grid": 4,
