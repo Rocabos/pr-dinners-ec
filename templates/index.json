@@ -54,13 +54,13 @@
             "color_scheme": "scheme-1"
           }
         },
-        "slide_BJep7n": {
+        "slide_9WgPPM": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/desk_1920x800_5_000cd8e8-5009-4e13-b089-cfc4dcc89d0c.jpg",
-            "mobile_image": "shopify://shop_images/mob_1080x1400_d05cfddb-d673-44b0-963b-1db9a171472a.jpg",
+            "image": "shopify://shop_images/desk_neo_1920x800_1_c6e06c57-c599-4f5d-98a1-2a26441dd726.jpg",
+            "mobile_image": "shopify://shop_images/Mesa_de_trabajo_1_3874b8a1-1837-431e-8d35-d37d74ac5b24.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://products/iphone-17-pro-max",
+            "image_link": "shopify://products/macbook-neo",
             "horizontal_offset": 0.4,
             "vertical_offset": 5.8,
             "desktop_content_position": "md:justify-start md:items-center",
@@ -138,12 +138,11 @@
             "color_scheme": "scheme-1"
           }
         },
-        "slide_9WgPPM": {
+        "slide_BJep7n": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/desk_1920x800_5.jpg",
-            "mobile_image": "shopify://shop_images/mob_1080x1400_3.jpg",
+            "image": "shopify://shop_images/desk_1920x800_5_000cd8e8-5009-4e13-b089-cfc4dcc89d0c.jpg",
+            "mobile_image": "shopify://shop_images/mob_1080x1400_d05cfddb-d673-44b0-963b-1db9a171472a.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://products/iphone-17-pro-max",
             "horizontal_offset": 0.4,
@@ -227,9 +226,9 @@
       },
       "block_order": [
         "slide_rxd8KQ",
-        "slide_BJep7n",
-        "slide_yLYyRi",
         "slide_9WgPPM",
+        "slide_yLYyRi",
+        "slide_BJep7n",
         "slide_bMYq4n"
       ],
       "custom_css": [],
