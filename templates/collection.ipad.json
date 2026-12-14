@@ -75,7 +75,7 @@
             "image": "shopify://shop_images/image_20_097ed034-dcfb-43a8-be28-cb61758c3fde.png",
             "image_scale": 100,
             "text": "<p>iPad Pro</p>",
-            "text_size": "t3",
+            "text_size": "t0",
             "card_link": "shopify://products/ipad-pro",
             "custom_background": ""
           }
@@ -86,7 +86,7 @@
             "image": "shopify://shop_images/image_20_1.png",
             "image_scale": 100,
             "text": "<p>iPad Air</p>",
-            "text_size": "t3",
+            "text_size": "t0",
             "card_link": "shopify://products/ipad-air",
             "custom_background": ""
           }
@@ -214,7 +214,7 @@
       "type": "video-banner",
       "name": "Video banner",
       "settings": {
-        "video": "shopify://files/videos/iPhone_18_Pro_Product_Animation_16x9_Alpha_Small_Left.mp4",
+        "video": "shopify://files/videos/hero - ipad.mp4",
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "show_play_pause": false,
         "reveal_content_timer": 0,
