@@ -66,90 +66,17 @@
         "bottom_padding": "pb-s"
       }
     },
-    "logo_list_9n4AeP": {
-      "type": "logo-list",
-      "blocks": {
-        "column_standard_3dU9bK": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/image_20_097ed034-dcfb-43a8-be28-cb61758c3fde.png",
-            "image_scale": 100,
-            "text": "<p>iPad Pro</p>",
-            "text_size": "t0",
-            "card_link": "shopify://products/ipad-pro",
-            "custom_background": ""
-          }
-        },
-        "column_standard_gpqc7t": {
-          "type": "column_standard",
-          "settings": {
-            "image": "shopify://shop_images/image_20_1.png",
-            "image_scale": 100,
-            "text": "<p>iPad Air</p>",
-            "text_size": "t0",
-            "card_link": "shopify://products/ipad-air",
-            "custom_background": ""
-          }
-        },
-        "column_standard_q9k3tX": {
-          "type": "column_standard",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/image_20_2.png",
-            "image_scale": 100,
-            "text": "<p>iPad</p>",
-            "text_size": "t3",
-            "card_link": "",
-            "custom_background": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_standard_3dU9bK",
-        "column_standard_gpqc7t",
-        "column_standard_q9k3tX"
-      ],
-      "name": "Logo list",
+    "vp_plp_familia_ybQMXH": {
+      "type": "vp-plp-familia",
+      "name": "Familia iPad",
       "settings": {
+        "products": [
+          "ipad-air",
+          "ipad-pro"
+        ],
         "center_items": true,
-        "column_alignment": "center",
-        "image_ratio": "landscape_wide",
-        "spacing_grid": 4,
-        "content_padding": 0,
-        "desktop_layout": "grid",
-        "mobile_layout": "carousel",
-        "columns_desktop": "6",
-        "columns_mobile": "2",
-        "carousel_width_desktop": "normal",
-        "always_show_arrows": true,
-        "image_overlay_opacity": 0,
-        "content_max_width": "m",
-        "desktop_heading_alignment": "left",
-        "mobile_heading_alignment": "left",
-        "title": "",
-        "italic_convert": "",
-        "heading_size": "h3",
-        "text": "",
-        "text_size": "t3",
-        "view_all_link": "",
-        "view_all_text": "",
-        "view_all_text_size": "t3",
-        "color_scheme": "",
-        "card_color_scheme": "",
-        "color_scheme_bg_fix": false,
-        "card_shadow": false,
-        "line_separator": "",
-        "horizontal_padding": 14,
-        "top_padding": "pt-s",
-        "bottom_padding": "pb-s",
-        "visibility": "",
-        "hide_when_empty": false,
-        "show_at_specific_time_of_day": false,
-        "show_time_morning": true,
-        "show_time_afternoon": true,
-        "show_time_evening": true,
-        "show_time_night": true,
-        "heading_tag": "h2"
+        "padding_top": 20,
+        "padding_bottom": 20
       }
     },
     "product-grid": {
@@ -415,7 +342,7 @@
     "breadcrumbs",
     "vp_collection_h1",
     "banner",
-    "logo_list_9n4AeP",
+    "vp_plp_familia_ybQMXH",
     "product-grid",
     "video_banner_UT4NMc",
     "product_list_Wgq7CW",
