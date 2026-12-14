@@ -199,7 +199,7 @@
         "announcement_FQ73ea": {
           "type": "announcement",
           "settings": {
-            "text": "<p>💳 Llévalo a 12 cuotas con 0% de interés pagando Con tu Diners.</p>",
+            "text": "<p>💳 Hasta 12 cuotas con 0% de interés pagando Con tu Diners.</p>",
             "text_before_size": 16,
             "mobile_text": "<p>💳 Llévalo a 12 cuotas con 0% de interés pagando Con tu Diners.</p>",
             "text_before_size_mobile": 13,
@@ -216,9 +216,8 @@
         },
         "announcement_MxWXNX": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "<p>Our mid-season sale is now on.<strong> </strong><a href=\"/\" title=\"/\">Shop Phones</a> / <a href=\"/\" title=\"/\">Shop Watches</a></p>",
+            "text": "<p>🗓️ 1 mes de gracia con tu Diners</p>",
             "text_before_size": 14,
             "mobile_text": "<p>Our mid-season sale is on.<strong> </strong><a href=\"/\" title=\"/\">Shop Phones</a></p>",
             "text_before_size_mobile": 13,
