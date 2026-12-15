@@ -1,0 +1,35 @@
+.vp-pdp-grace-ribbon {
+  width: 100%;
+  margin: 0.8rem 0;
+  box-sizing: border-box;
+}
+
+.vp-pdp-grace-ribbon__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 3.6rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  background-color: var(--vp-grace-ribbon-bg, #0b2a4a);
+  color: var(--vp-grace-ribbon-text, #ffffff);
+  text-align: center;
+}
+
+.vp-pdp-grace-ribbon__icon {
+  flex-shrink: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  color: currentColor;
+}
+
+.vp-pdp-grace-ribbon__text {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: inherit;
+}
