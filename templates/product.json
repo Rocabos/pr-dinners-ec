@@ -211,10 +211,21 @@
           }
         },
         "sami_flash_sale_discount_app_block_countdown_AniGFp": {
-          "type": "shopify://apps/sami-flash-sale-discount/blocks/app-block-countdown/4a43514a-3558-477f-914e-e834a137453e",
-          "disabled": true,
+          "type": "shopify://apps/free-gift-bogo-sa/blocks/app-block-countdown/4a43514a-3558-477f-914e-e834a137453e",
           "settings": {
-            "shortcode": "<div class=\"samita-countdown\" data-id=\"14762\" data-type=\"timer\"></div>"
+            "shortcode": "<div class=\"samita-countdown\" data-id=\"14818\" data-type=\"timer\"></div>"
+          }
+        },
+        "complementary_V7Ew3r": {
+          "type": "complementary",
+          "settings": {
+            "layout": "stack",
+            "product_list_limit": 4,
+            "block_heading": "Productos complementarios",
+            "label_text_size": "t2",
+            "label_text_weight": "bold",
+            "color_scheme": "scheme-2",
+            "card_shadow": true
           }
         },
         "spacer_gBXtRY": {
@@ -351,18 +362,6 @@
             "color_scheme": "scheme-1"
           }
         },
-        "complementary_V7Ew3r": {
-          "type": "complementary",
-          "settings": {
-            "layout": "stack",
-            "product_list_limit": 4,
-            "block_heading": "Productos complementarios",
-            "label_text_size": "t2",
-            "label_text_weight": "bold",
-            "color_scheme": "scheme-2",
-            "card_shadow": true
-          }
-        },
         "panel_bWz9dJ": {
           "type": "panel",
           "name": "--- PANEL (SHOP SAFELY) ---",
@@ -415,8 +414,8 @@
         "variant_picker",
         "spacer_UYdQbz",
         "buy_buttons",
-        "complementary_V7Ew3r",
         "sami_flash_sale_discount_app_block_countdown_AniGFp",
+        "complementary_V7Ew3r",
         "spacer_gBXtRY",
         "icon_with_text_BHNnm7",
         "panel_8URXGi",
