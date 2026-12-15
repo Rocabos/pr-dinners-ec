@@ -94,9 +94,9 @@
           "settings": {
             "text": "1 mes de gracia: empieza a pagar el próximo mes",
             "show_icon": true,
-            "text_color": "#FFFFFF",
-            "text_size": "t3",
-            "background_color": "#0B2A4A"
+            "text_color": "#ffffff",
+            "text_size": "t7",
+            "background_color": "#0b2a4a"
           }
         },
         "vp_pdp_benefits_diiFfc": {
