@@ -232,13 +232,12 @@
             "color_scheme": "scheme-5"
           }
         },
-        "announcement_kwmC4H": {
+        "announcement_9mqKDg": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "<p>Trade in your old device for up to $100 off. <a href=\"/\" title=\"/\">Trade ins</a></p>",
+            "text": "<p><strong>¡Compra ahora con Diners y empieza a pagar en un mes!</strong></p>",
             "text_before_size": 14,
-            "mobile_text": "<p>Trade in for up to $100 off. <a href=\"/\" title=\"/\">Trade ins</a></p>",
+            "mobile_text": "<p>Our mid-season sale is on.<strong> </strong><a href=\"/\" title=\"/\">Shop Phones</a></p>",
             "text_before_size_mobile": 13,
             "image_alt": "",
             "image_height": 18,
@@ -248,7 +247,7 @@
             "mobile_text_after": "",
             "text_after_size_mobile": 11,
             "announcement_pages": "",
-            "color_scheme": "scheme-11"
+            "color_scheme": "scheme-5"
           }
         }
       },
@@ -256,7 +255,7 @@
         "announcement_7zLFcK",
         "announcement_FQ73ea",
         "announcement_MxWXNX",
-        "announcement_kwmC4H"
+        "announcement_9mqKDg"
       ],
       "settings": {
         "text_size": "t5",

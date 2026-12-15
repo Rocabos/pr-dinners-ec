@@ -92,7 +92,7 @@
           "type": "vp_pdp_grace_ribbon",
           "name": "Precio de gracia",
           "settings": {
-            "text": "¡Compra ahora con Diners y empieza a pagar en un mes!",
+            "text": "1 mes de gracia: empieza a pagar el próximo mes",
             "show_icon": true,
             "text_color": "#ffffff",
             "text_size": "t7",
