@@ -225,7 +225,6 @@
         },
         "complementary_V7Ew3r": {
           "type": "complementary",
-          "disabled": true,
           "settings": {
             "layout": "carousel",
             "product_list_limit": 4,
