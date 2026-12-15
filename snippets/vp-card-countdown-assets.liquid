@@ -26,6 +26,12 @@
       margin-bottom: 10px;
     }
 
+    /* Complementary / related mini cards reuse card-product; keep timer on PLP grids only */
+    .complementary-products .card__countdown,
+    product-recommendations .card__countdown {
+      display: none;
+    }
+
     /* Theme hides div:empty; keep Samita mount points visible until the app fills them */
     .card__countdown .samita-countdown:empty {
       display: block !important;
