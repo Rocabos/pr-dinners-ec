@@ -219,7 +219,6 @@
         },
         "vp_pdp_samita_countdown_LXemQg": {
           "type": "vp_pdp_samita_countdown",
-          "disabled": true,
           "settings": {
             "countdown_id": "14818"
           }
