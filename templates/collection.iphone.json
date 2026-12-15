@@ -71,7 +71,6 @@
       "blocks": {
         "column_standard_3dU9bK": {
           "type": "column_standard",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/1500_x_1500_copia_6.png",
             "image_scale": 100,
@@ -181,7 +180,7 @@
         "content_padding": 0,
         "desktop_layout": "grid",
         "mobile_layout": "carousel",
-        "columns_desktop": "4",
+        "columns_desktop": "5",
         "columns_mobile": "2",
         "carousel_width_desktop": "normal",
         "always_show_arrows": true,
