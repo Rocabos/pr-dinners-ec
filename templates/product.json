@@ -88,6 +88,17 @@
             "stock_visibility": "either"
           }
         },
+        "vp_pdp_grace_ribbon": {
+          "type": "vp_pdp_grace_ribbon",
+          "name": "Precio de gracia",
+          "settings": {
+            "text": "1 mes de gracia: empieza a pagar el próximo mes",
+            "show_icon": true,
+            "text_color": "#FFFFFF",
+            "text_size": "t3",
+            "background_color": "#0B2A4A"
+          }
+        },
         "vp_pdp_benefits_diiFfc": {
           "type": "vp_pdp_benefits",
           "name": "Beneficios PDP",
@@ -407,6 +418,7 @@
         "price",
         "product_installment_info_rdGxyX",
         "custom_liquid_tLCEL9",
+        "vp_pdp_grace_ribbon",
         "vp_pdp_benefits_diiFfc",
         "custom_liquid_gMPzMd",
         "text_RDJ7eX",

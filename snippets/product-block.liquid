@@ -1106,6 +1106,8 @@
   {% render 'vp-pdp-benefits', block: block, product: product, section: section %}
 {%- elsif block.type == 'vp_pdp_samita_countdown' -%}
   {% render 'vp-pdp-samita-countdown', block: block %}
+{%- elsif block.type == 'vp_pdp_grace_ribbon' -%}
+  {% render 'vp-pdp-grace-ribbon', block: block %}
 {%- elsif block.type == 'breadcrumbs' -%}
   {%- if collection -%}
     <div class="product__breadcrumbs">

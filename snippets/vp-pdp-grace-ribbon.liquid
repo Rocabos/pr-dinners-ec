@@ -1,0 +1,43 @@
+{% doc %}
+  PDP grace-period ribbon below the free-shipping pills.
+  @param {object} block - Theme editor block with ribbon settings
+{% enddoc %}
+{{ 'vp-pdp-grace-ribbon.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign ribbon_text = block.settings.text | strip
+  assign ribbon_bg = block.settings.background_color | default: '#0B2A4A'
+  assign ribbon_text_color = block.settings.text_color | default: '#FFFFFF'
+  assign ribbon_text_size = block.settings.text_size | default: 't3'
+  assign show_icon = block.settings.show_icon
+-%}
+{%- if ribbon_text != blank -%}
+  <div
+    class="vp-pdp-grace-ribbon"
+    style="
+      --vp-grace-ribbon-bg: {{ ribbon_bg | escape }};
+      --vp-grace-ribbon-text: {{ ribbon_text_color | escape }};
+    "
+    {{ block.shopify_attributes }}
+  >
+    <div class="vp-pdp-grace-ribbon__inner">
+      {%- if show_icon -%}
+        <svg
+          class="vp-pdp-grace-ribbon__icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"></rect>
+          <path d="M8 3.5v3.5M16 3.5v3.5M3.5 10h17"></path>
+        </svg>
+      {%- endif -%}
+      <p class="vp-pdp-grace-ribbon__text {{ ribbon_text_size | escape }}">{{ ribbon_text | escape }}</p>
+    </div>
+  </div>
+{%- endif -%}
