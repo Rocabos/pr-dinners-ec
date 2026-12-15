@@ -101,7 +101,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/DESK_iPad_Air_128GB_WiF.jpg",
-            "mobile_image": "shopify://shop_images/MOB_iPad_Air.jpg",
+            "mobile_image": "shopify://shop_images/MOB_iPad_Air_3.jpg",
             "image_overlay_opacity": 0,
             "image_link": "shopify://products/ipad-air",
             "horizontal_offset": -6,
