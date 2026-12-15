@@ -212,12 +212,20 @@
         },
         "free_gift_bogo_sa_app_block_countdown_9bFjwG": {
           "type": "shopify://apps/free-gift-bogo-sa/blocks/app-block-countdown/4a43514a-3558-477f-914e-e834a137453e",
+          "disabled": true,
           "settings": {
             "shortcode": "<div class=\"samita-countdown\" data-id=\"14818\" data-type=\"timer\"></div>"
           }
         },
+        "vp_pdp_samita_countdown_LXemQg": {
+          "type": "vp_pdp_samita_countdown",
+          "settings": {
+            "countdown_id": "14818"
+          }
+        },
         "complementary_V7Ew3r": {
           "type": "complementary",
+          "disabled": true,
           "settings": {
             "layout": "carousel",
             "product_list_limit": 4,
@@ -415,6 +423,7 @@
         "spacer_UYdQbz",
         "buy_buttons",
         "free_gift_bogo_sa_app_block_countdown_9bFjwG",
+        "vp_pdp_samita_countdown_LXemQg",
         "complementary_V7Ew3r",
         "spacer_gBXtRY",
         "icon_with_text_BHNnm7",
