@@ -73,6 +73,10 @@
       endif
     endif
   endif
+
+  if show_card_countdown == false or horizontal_class
+    assign vp_show_card_countdown = false
+  endif
 -%}
 
 {%- capture vp_card_countdown_html -%}
