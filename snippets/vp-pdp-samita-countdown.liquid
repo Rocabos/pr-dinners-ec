@@ -1,0 +1,20 @@
+{% doc %}
+  Samita countdown mount for PDP, rendered as a product block below buy buttons.
+{% enddoc %}
+{{ 'vp-pdp-samita-countdown.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign countdown_id = block.settings.countdown_id | strip
+  if countdown_id == blank
+    assign countdown_id = '14818'
+  endif
+-%}
+<div
+  class="vp-pdp-samita-countdown"
+  {{ block.shopify_attributes }}
+>
+  <div
+    class="samita-countdown block-when-empty"
+    data-id="{{ countdown_id | escape }}"
+    data-type="timer"
+  ></div>
+</div>
