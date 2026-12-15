@@ -219,7 +219,7 @@
         "complementary_V7Ew3r": {
           "type": "complementary",
           "settings": {
-            "layout": "stack",
+            "layout": "carousel",
             "product_list_limit": 4,
             "block_heading": "Productos complementarios",
             "label_text_size": "t2",
