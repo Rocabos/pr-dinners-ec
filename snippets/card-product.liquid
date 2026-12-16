@@ -64,13 +64,9 @@
         assign vp_card_countdown_id = vp_countdown_parts[1] | split: "'" | first | strip
       endif
     endif
-    if vp_card_countdown_id != blank
-      assign vp_card_countdown_tag = settings.card_countdown_tag | strip
-      if vp_card_countdown_tag == blank
-        assign vp_show_card_countdown = true
-      elsif card_product.tags contains vp_card_countdown_tag
-        assign vp_show_card_countdown = true
-      endif
+    assign vp_card_countdown_tag = settings.card_countdown_tag | strip
+    if vp_card_countdown_id != blank and vp_card_countdown_tag != blank and card_product.tags contains vp_card_countdown_tag
+      assign vp_show_card_countdown = true
     endif
   endif
 
