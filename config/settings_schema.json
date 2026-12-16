@@ -1274,7 +1274,7 @@
       {
         "type": "text",
         "id": "card_countdown_tag",
-        "label": "Mostrar solo en productos con esta etiqueta (vacío = todos)",
+        "label": "Mostrar solo en productos con esta etiqueta (vacío = ninguna)",
         "visible_if": "{{ settings.card_countdown_enable }}"
       },
       {
