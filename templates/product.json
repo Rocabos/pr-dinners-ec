@@ -223,6 +223,7 @@
         },
         "vp_pdp_samita_countdown_LXemQg": {
           "type": "vp_pdp_samita_countdown",
+          "name": "Contador Samita",
           "settings": {
             "countdown_id": "14818"
           }
