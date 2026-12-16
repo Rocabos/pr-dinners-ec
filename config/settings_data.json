@@ -61,7 +61,7 @@
     "swatch_hide_singles": false,
     "card_countdown_enable": true,
     "card_countdown_code": "<div class=\"samita-countdown\" data-id=\"14817\" data-type=\"timer\"></div>",
-    "card_countdown_tag": "",
+    "card_countdown_tag": "contador-plp",
     "card_enable_quick_add": true,
     "quick_add_popup_style": "side",
     "quick_add_out_of_stock": "disabled",
