@@ -141,6 +141,7 @@
         },
         "slide_BJep7n": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/desk_1920x800_5_000cd8e8-5009-4e13-b089-cfc4dcc89d0c.jpg",
             "mobile_image": "shopify://shop_images/Iphone_17_pro_max..jpg",
