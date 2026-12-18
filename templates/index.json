@@ -60,7 +60,7 @@
             "image": "shopify://shop_images/desk_1920x800_1086c0f8-65a9-4a25-a028-657f31642161.jpg",
             "mobile_image": "shopify://shop_images/mobile_1080x1400_b969302e-4d82-49e5-91ce-f667834933a7.jpg",
             "image_overlay_opacity": 0,
-            "image_link": "shopify://collections/iphone-18",
+            "image_link": "shopify://products/iphone-17",
             "horizontal_offset": 0.4,
             "vertical_offset": 5.8,
             "desktop_content_position": "md:justify-start md:items-center",
