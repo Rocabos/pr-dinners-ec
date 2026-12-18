@@ -327,7 +327,8 @@
           "iphone-16",
           "iphone-15",
           "iphone-17-pro-max",
-          "iphone-air"
+          "iphone-air",
+          "apple-iphone-17e"
         ],
         "center_items": false,
         "desktop_layout": "carousel",
