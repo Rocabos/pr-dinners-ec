@@ -219,7 +219,7 @@
           "settings": {
             "text": "<p>¡Compra ahora con Diners y empieza a pagar en un mes!</p>",
             "text_before_size": 14,
-            "mobile_text": "<p>Our mid-season sale is on.<strong> </strong><a href=\"/\" title=\"/\">Shop Phones</a></p>",
+            "mobile_text": "<p>¡Compra ahora con Diners y empieza a pagar en un mes!</p>",
             "text_before_size_mobile": 13,
             "image_alt": "",
             "image_height": 18,
