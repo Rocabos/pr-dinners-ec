@@ -56,6 +56,7 @@
         },
         "slide_9WgPPM": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/desk_neo_1920x800_1_c6e06c57-c599-4f5d-98a1-2a26441dd726.jpg",
             "mobile_image": "shopify://shop_images/Mesa_de_trabajo_1_3874b8a1-1837-431e-8d35-d37d74ac5b24.jpg",
