@@ -155,6 +155,7 @@
     },
     "product_list_familia": {
       "type": "product-list",
+      "disabled": true,
       "name": "Conoce a la familia",
       "settings": {
         "products": [
