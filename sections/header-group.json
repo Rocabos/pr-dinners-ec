@@ -200,9 +200,9 @@
           "type": "announcement",
           "settings": {
             "text": "<p>💳 Hasta 12 cuotas con 0% de interés pagando Con tu Diners.</p>",
-            "text_before_size": 16,
+            "text_before_size": 12,
             "mobile_text": "<p>💳 Llévalo a 12 cuotas con 0% de interés pagando Con tu Diners.</p>",
-            "text_before_size_mobile": 13,
+            "text_before_size_mobile": 12,
             "image_alt": "",
             "image_height": 18,
             "image_height_mobile": 18,
