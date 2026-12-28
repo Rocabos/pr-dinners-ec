@@ -172,6 +172,92 @@
         "show_time_night": true
       }
     },
+    "vp_beneficios_home": {
+      "type": "vp-beneficios-home",
+      "blocks": {
+        "benefit_coupons": {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "ticket",
+            "title": "Cupones disponibles",
+            "text": "Ahorra con tus descuentos",
+            "title_mobile": "",
+            "text_mobile": "Ahorra con tus\ndescuentos",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        "benefit_installments": {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "card",
+            "title": "Hasta 12 cuotas sin interés",
+            "text": "pagando Con tu Diners",
+            "title_mobile": "12 cuotas sin interés",
+            "text_mobile": "",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        "benefit_shipping": {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "truck",
+            "title": "Envío gratis",
+            "text": "a todo el Ecuador",
+            "title_mobile": "",
+            "text_mobile": "",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        "benefit_warranty": {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "garantia",
+            "title": "Obten de 1 año de garantía",
+            "text": "desde la fecha de tu compra",
+            "title_mobile": "1 año de garantía",
+            "text_mobile": "",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        "benefit_secure": {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "candado",
+            "title": "Pago seguro",
+            "text": "100% protegidos",
+            "title_mobile": "",
+            "text_mobile": "",
+            "footnote": "*Aplican TyC"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_coupons",
+        "benefit_installments",
+        "benefit_shipping",
+        "benefit_warranty",
+        "benefit_secure"
+      ],
+      "settings": {
+        "heading_desktop": "",
+        "heading": "Beneficios Con tu Diners",
+        "note": "*Aplican términos y condiciones",
+        "gradient_from": "#0071E3",
+        "gradient_via": "#5E5CE6",
+        "gradient_to": "#BF5AF2",
+        "gradient_direction": "to right",
+        "heading_size": 22,
+        "title_size_desktop": 19,
+        "text_size_desktop": 15,
+        "title_size_mobile": 14,
+        "text_size_mobile": 12,
+        "note_size": 11,
+        "marquee_duration": 28,
+        "full_width": "off",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "slideshow_AgYgUN": {
       "type": "slideshow",
       "blocks": {
@@ -974,6 +1060,7 @@
   "order": [
     "slideshow_hc4nU7",
     "slideshow_AgYgUN",
+    "vp_beneficios_home",
     "image_banner_d6Dwre",
     "custom_liquid_hEpLNi",
     "logo_list_y8Df3Y",

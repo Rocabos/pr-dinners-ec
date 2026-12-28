@@ -1,0 +1,362 @@
+{{ 'vp-beneficios-home.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'vp-beneficios-home.js' | asset_url }}" defer="defer"></script>
+
+{%- liquid
+  assign heading = section.settings.heading | strip
+  assign heading_desktop = section.settings.heading_desktop | strip
+  assign note = section.settings.note | strip
+  assign marquee_duration = section.settings.marquee_duration | default: 28
+  assign full_width = section.settings.full_width | default: 'off'
+  assign gradient_direction = section.settings.gradient_direction | default: 'to right'
+-%}
+
+<section
+  id="vp-beneficios-home-{{ section.id }}"
+  class="vp-beneficios-home vp-beneficios-home--width-{{ full_width }}{% if heading_desktop != blank %} vp-beneficios-home--has-desktop-heading{% endif %}"
+  data-vp-beneficios-home
+  style="
+    --vp-bh-pad-top: {{ section.settings.padding_top }}px;
+    --vp-bh-pad-bottom: {{ section.settings.padding_bottom }}px;
+    --vp-bh-from: {{ section.settings.gradient_from }};
+    --vp-bh-via: {{ section.settings.gradient_via }};
+    --vp-bh-to: {{ section.settings.gradient_to }};
+    --vp-bh-gradient-dir: {{ gradient_direction }};
+    --vp-bh-heading-size: {{ section.settings.heading_size }}px;
+    --vp-bh-title-desktop: {{ section.settings.title_size_desktop }}px;
+    --vp-bh-text-desktop: {{ section.settings.text_size_desktop }}px;
+    --vp-bh-title-mobile: {{ section.settings.title_size_mobile }}px;
+    --vp-bh-text-mobile: {{ section.settings.text_size_mobile }}px;
+    --vp-bh-note-size: {{ section.settings.note_size }}px;
+    --vp-bh-marquee-duration: {{ marquee_duration }}s;
+  "
+>
+  <div class="vp-beneficios-home__shell">
+    <div class="vp-beneficios-home__bar">
+      {%- if heading_desktop != blank -%}
+        <h2 class="vp-beneficios-home__heading vp-beneficios-home__heading--desktop">{{ heading_desktop | escape }}</h2>
+      {%- endif -%}
+      {%- if heading != blank -%}
+        <h2 class="vp-beneficios-home__heading">{{ heading | escape }}</h2>
+      {%- endif -%}
+
+      {%- if section.blocks.size > 0 -%}
+        <div class="vp-beneficios-home__viewport">
+          <div class="vp-beneficios-home__track" data-vp-bh-track>
+            <ul class="vp-beneficios-home__list" role="list" data-vp-bh-list>
+              {%- for block in section.blocks -%}
+                {% render 'vp-beneficios-home-item',
+                  block: block,
+                  item_index: forloop.index,
+                  show_footnote: true
+                %}
+              {%- endfor -%}
+            </ul>
+          </div>
+        </div>
+      {%- endif -%}
+
+      {%- if note != blank -%}
+        <p class="vp-beneficios-home__note">{{ note | escape }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Beneficios Home",
+  "tag": "section",
+  "class": "section-vp-beneficios-home",
+  "max_blocks": 5,
+  "enabled_on": {
+    "templates": ["index"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading_desktop",
+      "label": "Título (escritorio)"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título (móvil)",
+      "default": "Beneficios Con tu Diners"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Nota general (móvil)",
+      "default": "*Aplican términos y condiciones"
+    },
+    {
+      "type": "header",
+      "content": "Degradado"
+    },
+    {
+      "type": "color",
+      "id": "gradient_from",
+      "label": "Color inicial",
+      "default": "#0071E3"
+    },
+    {
+      "type": "color",
+      "id": "gradient_via",
+      "label": "Color medio",
+      "default": "#5E5CE6"
+    },
+    {
+      "type": "color",
+      "id": "gradient_to",
+      "label": "Color final",
+      "default": "#BF5AF2"
+    },
+    {
+      "type": "select",
+      "id": "gradient_direction",
+      "label": "Dirección del degradado",
+      "options": [
+        { "value": "to right", "label": "Izquierda a derecha" },
+        { "value": "to left", "label": "Derecha a izquierda" },
+        { "value": "to bottom", "label": "Arriba a abajo" },
+        { "value": "to top", "label": "Abajo a arriba" },
+        { "value": "to bottom right", "label": "Diagonal hacia abajo derecha" },
+        { "value": "to bottom left", "label": "Diagonal hacia abajo izquierda" },
+        { "value": "to top right", "label": "Diagonal hacia arriba derecha" },
+        { "value": "to top left", "label": "Diagonal hacia arriba izquierda" }
+      ],
+      "default": "to right"
+    },
+    {
+      "type": "header",
+      "content": "Tipografía"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "min": 16,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño del título móvil",
+      "default": 22
+    },
+    {
+      "type": "range",
+      "id": "title_size_desktop",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Título del bloque (escritorio)",
+      "default": 19
+    },
+    {
+      "type": "range",
+      "id": "text_size_desktop",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "unit": "px",
+      "label": "Texto del bloque (escritorio)",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "title_size_mobile",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Título del bloque (móvil)",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "text_size_mobile",
+      "min": 10,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Texto del bloque (móvil)",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "note_size",
+      "min": 10,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño de la nota",
+      "default": 11
+    },
+    {
+      "type": "range",
+      "id": "marquee_duration",
+      "min": 12,
+      "max": 60,
+      "step": 2,
+      "unit": "s",
+      "label": "Duración de la cinta móvil",
+      "default": 28
+    },
+    {
+      "type": "select",
+      "id": "full_width",
+      "label": "Full width",
+      "options": [
+        {
+          "value": "off",
+          "label": "Off"
+        },
+        {
+          "value": "on",
+          "label": "Mobile & Desktop"
+        },
+        {
+          "value": "mobile",
+          "label": "Mobile only"
+        }
+      ],
+      "default": "off"
+    },
+    {
+      "type": "header",
+      "content": "Espaciado"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding superior",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding inferior",
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Beneficio",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Icono",
+          "info": "Si está vacío se usa el icono por defecto."
+        },
+        {
+          "type": "select",
+          "id": "default_icon",
+          "label": "Icono por defecto",
+          "options": [
+            { "value": "ticket", "label": "Cupón" },
+            { "value": "card", "label": "Tarjeta" },
+            { "value": "truck", "label": "Envío" },
+            { "value": "garantia", "label": "Garantía" },
+            { "value": "candado", "label": "Pago seguro" }
+          ],
+          "default": "ticket"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título escritorio",
+          "default": "Cupones disponibles"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Texto escritorio",
+          "default": "Ahorra con tus descuentos"
+        },
+        {
+          "type": "text",
+          "id": "title_mobile",
+          "label": "Título móvil",
+          "info": "Vacío = usa el título de escritorio."
+        },
+        {
+          "type": "textarea",
+          "id": "text_mobile",
+          "label": "Texto móvil",
+          "info": "Vacío = usa el texto de escritorio."
+        },
+        {
+          "type": "text",
+          "id": "footnote",
+          "label": "Nota escritorio",
+          "default": "*Aplican TyC"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Beneficios Home",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "ticket",
+            "title": "Cupones disponibles",
+            "text": "Ahorra con tus descuentos",
+            "text_mobile": "Ahorra con tus\ndescuentos",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "card",
+            "title": "Hasta 12 cuotas sin interés",
+            "text": "pagando Con tu Diners",
+            "title_mobile": "12 cuotas sin interés",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "truck",
+            "title": "Envío gratis",
+            "text": "a todo el Ecuador",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "garantia",
+            "title": "Obten de 1 año de garantía",
+            "text": "desde la fecha de tu compra",
+            "title_mobile": "1 año de garantía",
+            "footnote": "*Aplican TyC"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "default_icon": "candado",
+            "title": "Pago seguro",
+            "text": "100% protegidos",
+            "footnote": "*Aplican TyC"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,310 @@
+.vp-beneficios-home {
+  font-family: var(--font-body-family);
+  padding-top: var(--vp-bh-pad-top, 0);
+  padding-bottom: var(--vp-bh-pad-bottom, 0);
+}
+
+.vp-beneficios-home__shell {
+  width: 100%;
+}
+
+.vp-beneficios-home__bar {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 25.5rem;
+  padding: 2.4rem 0 2rem;
+  color: #fff;
+  background: linear-gradient(
+    var(--vp-bh-gradient-dir, to right),
+    var(--vp-bh-from, #0071e3) 0%,
+    var(--vp-bh-via, #5e5ce6) 55%,
+    var(--vp-bh-to, #bf5af2) 100%
+  );
+}
+
+.vp-beneficios-home__heading {
+  margin: 0;
+  padding: 0 2rem;
+  color: #fff;
+  font-size: var(--vp-bh-heading-size, 2.2rem);
+  font-weight: 700;
+  line-height: 2.8rem;
+  letter-spacing: -0.005em;
+  text-align: left;
+}
+
+.vp-beneficios-home__heading--desktop {
+  display: none;
+}
+
+.vp-beneficios-home__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.vp-beneficios-home__track {
+  display: flex;
+  width: max-content;
+}
+
+.vp-beneficios-home.is-marquee .vp-beneficios-home__track {
+  animation: vp-bh-marquee var(--vp-bh-marquee-duration, 28s) linear infinite;
+}
+
+.vp-beneficios-home__list {
+  display: flex;
+  align-items: stretch;
+  gap: 3.2rem;
+  margin: 0;
+  padding: 1.6rem 0.8rem 0;
+  list-style: none;
+}
+
+.vp-beneficios-home__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  width: 17rem;
+  min-height: 13.6rem;
+  padding: 0.4rem 1.2rem;
+  text-align: center;
+}
+
+.vp-beneficios-home__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.8rem;
+  height: 4.8rem;
+  margin-bottom: 1rem;
+}
+
+.vp-beneficios-home__icon img {
+  display: block;
+  width: 2.8rem;
+  height: 2.8rem;
+  object-fit: contain;
+}
+
+.vp-beneficios-home__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: 100%;
+}
+
+.vp-beneficios-home__title,
+.vp-beneficios-home__text,
+.vp-beneficios-home__item-note,
+.vp-beneficios-home__note {
+  margin: 0;
+}
+
+.vp-beneficios-home__title--desktop,
+.vp-beneficios-home__text--desktop,
+.vp-beneficios-home__item-note {
+  display: none;
+}
+
+.vp-beneficios-home__title--mobile {
+  color: #fff;
+  font-size: var(--vp-bh-title-mobile, 1.4rem);
+  font-weight: 600;
+  line-height: 1.8rem;
+}
+
+.vp-beneficios-home__text--mobile {
+  color: #fff;
+  font-size: var(--vp-bh-text-mobile, 1.2rem);
+  font-weight: 400;
+  line-height: 1.6rem;
+  opacity: 0.85;
+}
+
+.vp-beneficios-home__note {
+  margin-top: 1.8rem;
+  color: #fff;
+  font-size: var(--vp-bh-note-size, 1.1rem);
+  font-weight: 400;
+  line-height: 1.3rem;
+  text-align: center;
+  opacity: 0.75;
+}
+
+@keyframes vp-bh-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vp-beneficios-home.is-marquee .vp-beneficios-home__track {
+    animation: none;
+  }
+
+  .vp-beneficios-home__viewport {
+    overflow-x: auto;
+  }
+}
+
+@media screen and (min-width: 750px) {
+  .vp-beneficios-home--width-off .vp-beneficios-home__shell,
+  .vp-beneficios-home--width-mobile .vp-beneficios-home__shell {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 5rem;
+  }
+
+  .vp-beneficios-home__bar {
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: none;
+    height: 27.9rem;
+    min-height: 27.9rem;
+    margin: 0 auto;
+    padding: 4.7rem 6rem;
+    border-radius: 2.4rem;
+  }
+
+  .vp-beneficios-home--width-on .vp-beneficios-home__bar {
+    border-radius: 0;
+  }
+
+  .vp-beneficios-home__heading,
+  .vp-beneficios-home__note {
+    display: none;
+  }
+
+  .vp-beneficios-home__heading--desktop {
+    display: block;
+    width: 100%;
+    margin: 0 0 2.4rem;
+    padding: 0;
+    text-align: center;
+  }
+
+  .vp-beneficios-home--has-desktop-heading .vp-beneficios-home__bar {
+    height: auto;
+  }
+
+  .vp-beneficios-home__viewport {
+    overflow: visible;
+    width: 100%;
+    max-width: none;
+  }
+
+  .vp-beneficios-home__track,
+  .vp-beneficios-home.is-marquee .vp-beneficios-home__track {
+    width: 100%;
+    animation: none;
+    transform: none;
+  }
+
+  .vp-beneficios-home__list {
+    justify-content: space-between;
+    gap: 1.6rem;
+    width: 100%;
+    max-width: none;
+    height: 18.5rem;
+    padding: 0;
+  }
+
+  .vp-beneficios-home__list[aria-hidden='true'] {
+    display: none;
+  }
+
+  .vp-beneficios-home__item {
+    position: relative;
+    flex: 1 1 0;
+    width: auto;
+    max-width: none;
+    min-width: max-content;
+    height: 18.5rem;
+    min-height: 18.5rem;
+    padding: 3.2rem 0 1.9rem;
+  }
+
+  .vp-beneficios-home__icon {
+    width: 4.4rem;
+    height: 4.4rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .vp-beneficios-home__icon img {
+    width: auto;
+    height: auto;
+    max-width: 4.4rem;
+    max-height: 4.4rem;
+  }
+
+  .vp-beneficios-home__title--mobile,
+  .vp-beneficios-home__text--mobile {
+    display: none;
+  }
+
+  .vp-beneficios-home__title--desktop,
+  .vp-beneficios-home__text--desktop,
+  .vp-beneficios-home__item-note {
+    display: block;
+  }
+
+  .vp-beneficios-home__copy,
+  .vp-beneficios-home__title--desktop,
+  .vp-beneficios-home__text--desktop,
+  .vp-beneficios-home__item-note {
+    width: 100%;
+  }
+
+  .vp-beneficios-home__title--desktop,
+  .vp-beneficios-home__text--desktop,
+  .vp-beneficios-home__item-note {
+    white-space: nowrap;
+  }
+
+  .vp-beneficios-home__title--desktop {
+    color: #fff;
+    font-size: var(--vp-bh-title-desktop, 1.9rem);
+    font-weight: 600;
+    line-height: 2.3rem;
+  }
+
+  .vp-beneficios-home__text--desktop {
+    color: #fff;
+    font-size: var(--vp-bh-text-desktop, 1.5rem);
+    font-weight: 400;
+    line-height: 1.8rem;
+  }
+
+  .vp-beneficios-home__item-note {
+    position: absolute;
+    right: 0;
+    bottom: 1.9rem;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    color: #f5f5f7;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.3rem;
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 750px) and (max-width: 989px) {
+  .vp-beneficios-home__viewport {
+    overflow-x: auto;
+  }
+
+  .vp-beneficios-home__item {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: max-content;
+    max-width: none;
+  }
+}
