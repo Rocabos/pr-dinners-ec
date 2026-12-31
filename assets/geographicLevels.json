@@ -16,12 +16,12 @@
       "level3Name": "AZUAY",
       "secondLevel": [
         {
-          "idLevel2": "185c9b68-0f80-4c55-9718-b64f79413b98",
-          "level2Name": "CAMILO PONCE ENRÍQUEZ",
+          "idLevel2": "dcb5584c-9f91-43ab-8fe9-5ace17de96c7",
+          "level2Name": "CAMILO PONCE ENRIQUEZ",
           "firstLevel": [
             {
-              "idLevel1": "5aa7b6bb-072a-40d9-a77a-d310be3edc82",
-              "level1Name": "CAMILO PONCE ENRÍQUEZ",
+              "idLevel1": "934a403e-e67f-4785-b90c-33d50fe11f4d",
+              "level1Name": "CAMILO PONCE ENRIQUEZ",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -44,8 +44,17 @@
               ]
             },
             {
-              "idLevel1": "becf27ee-6280-48fc-b216-bbb7a1c26d60",
-              "level1Name": "LA UNIÓN",
+              "idLevel1": "7e680986-b60b-4bf6-a508-405a73a8b978",
+              "level1Name": "LA UNION",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "972a7095-e84c-4da8-bc45-5f8d8f7c9802",
+              "level1Name": "PRINCIPAL",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -59,8 +68,17 @@
           "level2Name": "CUENCA",
           "firstLevel": [
             {
-              "idLevel1": "e7c71ed9-56e4-4e80-acee-d6ceea5b2078",
-              "level1Name": "BAÑOS",
+              "idLevel1": "1bc7bb4b-5cd7-4cc4-9ebe-0738247db0f0",
+              "level1Name": "BANOS",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "71f633a1-f091-46bc-835d-fc388246b7f8",
+              "level1Name": "CHIQUINTAD",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -86,8 +104,26 @@
               ]
             },
             {
-              "idLevel1": "b77e1b2f-1673-4bd4-bcea-3fa5a12e8bab",
-              "level1Name": "OCTAVIO CORDERO PALACIOS",
+              "idLevel1": "41d2f382-c833-4585-a6df-b55c169d7961",
+              "level1Name": "LLACAO",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "38bd3be8-bf58-4724-938a-d91f09f999d2",
+              "level1Name": "NULTI",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "b33e3d70-99aa-4efd-a010-e17dc46eeb5d",
+              "level1Name": "PACCHA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -104,8 +140,8 @@
               ]
             },
             {
-              "idLevel1": "66597bb9-df03-4f98-bfb4-2195629744e1",
-              "level1Name": "SAN JOAQUÍN",
+              "idLevel1": "c3263c8c-1659-4a8e-9c42-f3f8552d4e0b",
+              "level1Name": "SAN JOAQUIN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -113,17 +149,8 @@
               ]
             },
             {
-              "idLevel1": "c5c57d0f-e457-49cc-af86-a4a56e220234",
-              "level1Name": "SANTA ANA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "913ea433-b994-4d21-91c6-6c0418386d28",
-              "level1Name": "SAYAUSÍ",
+              "idLevel1": "22df0b7a-c127-4731-a3f3-0a8b0cf78009",
+              "level1Name": "SAYAUSI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -133,6 +160,15 @@
             {
               "idLevel1": "a2e850fb-7307-43df-80a1-bfd2f8c78bfc",
               "level1Name": "SIDCAY",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "f0c75d73-87a1-4ace-85e5-7d6c16bd8811",
+              "level1Name": "SININCAY",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -178,27 +214,21 @@
           ]
         },
         {
-          "idLevel2": "2b066b49-20c6-4fb3-b05a-119ac6630aab",
-          "level2Name": "EL PAN",
+          "idLevel2": "6cfc79e4-960b-4452-a3d5-4b3bb459b284",
+          "level2Name": "GIRON",
           "firstLevel": [
             {
-              "idLevel1": "34a4a79d-3229-424a-8bf9-a6db30a0c0bf",
-              "level1Name": "EL PAN",
+              "idLevel1": "75fdb517-1bd0-44c3-9ca1-c997d3f66e8a",
+              "level1Name": "GIRON",
               "postalCode": [
                 {
                   "codeZIP": null
                 }
               ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "5a46ab00-f6f0-4eca-8278-1ed49748484a",
-          "level2Name": "GIRÓN",
-          "firstLevel": [
+            },
             {
-              "idLevel1": "7d33586f-bbcd-4027-8d88-ed60bae063bf",
-              "level1Name": "GIRÓN",
+              "idLevel1": "000f8f81-1ecd-4d6f-be69-69643703bd8d",
+              "level1Name": "SAN GERARDO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -236,6 +266,15 @@
               ]
             },
             {
+              "idLevel1": "7f9a6012-3ca0-4e2c-992d-50fccd7caa10",
+              "level1Name": "LUIS CORDERO VEGA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
               "idLevel1": "573d31fd-d6cb-4e20-85c2-9b3f8023d2a9",
               "level1Name": "REMIGIO CRESPO TORAL",
               "postalCode": [
@@ -245,8 +284,8 @@
               ]
             },
             {
-              "idLevel1": "e09a3fe6-87f6-4bf8-9d31-9887c43410bc",
-              "level1Name": "SIMÓN BOLÍVAR",
+              "idLevel1": "0e926ef3-04b6-47cb-bb1d-dbd029ae82a6",
+              "level1Name": "ZHIDMAD",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -256,27 +295,12 @@
           ]
         },
         {
-          "idLevel2": "4907840a-8cfc-4280-9620-0163750a6c03",
-          "level2Name": "NABÓN",
+          "idLevel2": "de702991-7d46-4458-88ac-2bfbb19aa178",
+          "level2Name": "ONA",
           "firstLevel": [
             {
-              "idLevel1": "f886e0f4-5aa8-4935-871e-bb0694ed966c",
-              "level1Name": "NABÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "0e4794be-bc63-4eac-ae16-2a81a1706ccf",
-          "level2Name": "OÑA",
-          "firstLevel": [
-            {
-              "idLevel1": "178d232d-ba5f-4c68-a3c6-f6a897218f3b",
-              "level1Name": "SAN FELIPE DE OÑA",
+              "idLevel1": "981131b9-0a2e-4e84-a51a-c2d011878783",
+              "level1Name": "SAN FELIPE DE ONA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -289,6 +313,15 @@
           "idLevel2": "d5dec14e-b4f8-4fba-99fc-9ac7e3c09332",
           "level2Name": "PAUTE",
           "firstLevel": [
+            {
+              "idLevel1": "ca7659ef-700a-4b83-b496-f8a4c33fec7b",
+              "level1Name": "EL CABO",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
             {
               "idLevel1": "727b67f4-7461-43b5-8831-1ecb34c07488",
               "level1Name": "PAUTE",
@@ -314,6 +347,15 @@
           "level2Name": "SAN FERNANDO",
           "firstLevel": [
             {
+              "idLevel1": "300cf053-eb58-4826-b41f-4d9a008408c0",
+              "level1Name": "CHUMBLIN",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
               "idLevel1": "f80267e2-8f5c-4a04-a80b-0a0c37e2475b",
               "level1Name": "SAN FERNANDO",
               "postalCode": [
@@ -329,6 +371,24 @@
           "level2Name": "SANTA ISABEL",
           "firstLevel": [
             {
+              "idLevel1": "a9420c3a-f851-40d8-8d8a-3afbf83ebb70",
+              "level1Name": "ABDON CALDERON",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "0cff5a19-5029-450b-9bd2-0d165949c12f",
+              "level1Name": "SAN SALVADOR DE CANARIBAMBA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
               "idLevel1": "43ca763f-43dc-4b86-a4d1-12320bc70b9a",
               "level1Name": "SANTA ISABEL",
               "postalCode": [
@@ -340,27 +400,12 @@
           ]
         },
         {
-          "idLevel2": "5c40a820-ef38-4561-a2da-530d80c9bf0d",
-          "level2Name": "SEVILLA DE ORO",
+          "idLevel2": "9c4f8085-59ec-4af4-8d57-a6d5f453208e",
+          "level2Name": "SIGSIG",
           "firstLevel": [
             {
-              "idLevel1": "cd607fda-9442-4f58-af39-925c6a743dec",
-              "level1Name": "SEVILLA DE ORO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "968a4230-9953-4a6e-a5e2-62dc278cf492",
-          "level2Name": "SÍGSIG",
-          "firstLevel": [
-            {
-              "idLevel1": "77761234-80e2-4014-a12e-b92de999b2df",
-              "level1Name": "SÍGSIG",
+              "idLevel1": "db24b08e-38b8-40b6-a8d3-b3049f03b0b4",
+              "level1Name": "SIGSIG",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -372,15 +417,15 @@
       ]
     },
     {
-      "idLevels3": "b7629a30-1f62-406f-a208-2c75b7ee2e33",
-      "level3Name": "BOLÍVAR",
+      "idLevels3": "f820d07a-2e42-4234-a841-8bed3502c334",
+      "level3Name": "BOLIVAR",
       "secondLevel": [
         {
-          "idLevel2": "28cc8543-5c72-4cdc-a01f-00a89c93b009",
+          "idLevel2": "cdcbcd33-2a40-45b8-bd83-6c744a888777",
           "level2Name": "CALUMA",
           "firstLevel": [
             {
-              "idLevel1": "1a210d61-0dc9-42df-9343-2c26feebed01",
+              "idLevel1": "f49408d7-6038-4d12-a87d-f46dd9db3db7",
               "level1Name": "CALUMA",
               "postalCode": [
                 {
@@ -391,11 +436,11 @@
           ]
         },
         {
-          "idLevel2": "c6f04069-fa65-4ff6-a63c-9e44373de3bb",
+          "idLevel2": "0532806f-1a52-4b3b-94d5-ddb595b5c7b9",
           "level2Name": "CHILLANES",
           "firstLevel": [
             {
-              "idLevel1": "a150b525-af1f-43b2-831c-5a11d3bf1360",
+              "idLevel1": "f027ae7a-99f3-440a-aa60-fc5e5a00edc8",
               "level1Name": "CHILLANES",
               "postalCode": [
                 {
@@ -406,39 +451,12 @@
           ]
         },
         {
-          "idLevel2": "581f0dbe-0756-4701-a5a2-661c42d75952",
+          "idLevel2": "d57b3f54-1645-4f4b-aab5-8d1944306bfb",
           "level2Name": "CHIMBO",
           "firstLevel": [
             {
-              "idLevel1": "72800d6f-f1d2-4dd2-8887-6d21658e6ae7",
-              "level1Name": "ASUNCIÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "18d99a42-7ac1-49fa-aa18-bf9eee542734",
-              "level1Name": "LA MAGDALENA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "542f747c-84f0-4adc-9a4d-dab7d1b695b8",
-              "level1Name": "SAN JOSÉ DE CHIMBO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "dfe6ba2c-1a6f-4277-aa31-db3b1edbe63c",
-              "level1Name": "SAN SEBASTIÁN",
+              "idLevel1": "023966a8-de8e-4f61-b4b8-b993c13c0f48",
+              "level1Name": "SAN JOSE DE CHIMBO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -448,12 +466,12 @@
           ]
         },
         {
-          "idLevel2": "647e2b16-07a4-4e0c-8909-680afa7d9ef3",
-          "level2Name": "ECHEANDÍA",
+          "idLevel2": "a4c9cf4f-9bdc-4e65-8225-9453d4f59776",
+          "level2Name": "ECHEANDIA",
           "firstLevel": [
             {
-              "idLevel1": "91871d77-6fb6-452e-9cfc-99ff6490c395",
-              "level1Name": "ECHEANDÍA",
+              "idLevel1": "4b376b70-d5fb-419f-b0a5-6fbdc57ae1de",
+              "level1Name": "ECHEANDIA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -463,11 +481,11 @@
           ]
         },
         {
-          "idLevel2": "1404ad91-4bd4-436d-b3a8-c3e591f8b21a",
+          "idLevel2": "f5b76bd1-bab4-4019-a345-3b26f034b802",
           "level2Name": "GUARANDA",
           "firstLevel": [
             {
-              "idLevel1": "83463745-ffb1-4eda-aa31-5dd8a2f1d5a7",
+              "idLevel1": "11efe7da-f325-4d9d-a55a-02d354f71efc",
               "level1Name": "GUARANDA",
               "postalCode": [
                 {
@@ -476,44 +494,8 @@
               ]
             },
             {
-              "idLevel1": "ecdac07c-d969-4cbe-98e8-e0bc16f42876",
-              "level1Name": "JULIO E. MORENO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "01c7146e-d494-43d2-bfda-a77877d25b4c",
+              "idLevel1": "0f84f6aa-897c-4a2b-917a-e6763943c93d",
               "level1Name": "SALINAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d25a6e3a-ae65-4127-aa80-a155df8143ea",
-              "level1Name": "SAN LORENZO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "2192a56a-ad6c-4c8f-84fa-3eb434619fe2",
-              "level1Name": "SAN SIMÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "50b73069-464d-4089-9244-aff0da4b65d2",
-              "level1Name": "SANTA FE",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -523,57 +505,12 @@
           ]
         },
         {
-          "idLevel2": "6052d71f-6d22-4eb5-b8c5-93f8937c44be",
+          "idLevel2": "93cb95b7-37bc-4bf0-a8f4-27517c458d65",
           "level2Name": "SAN MIGUEL",
           "firstLevel": [
             {
-              "idLevel1": "43a27bf0-d2db-476a-9bc1-6ce2e0b05cb4",
-              "level1Name": "BILOVÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d4ac19a5-1eef-41a0-95e3-7f138182dcbd",
-              "level1Name": "RÉGULO DE MORA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d76a6aee-c4fe-4734-bda9-a70a421bbdc7",
+              "idLevel1": "5d4c626f-d034-4805-ad61-6a1396b043b8",
               "level1Name": "SAN MIGUEL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "5a8115f0-0678-46a4-b20d-fb65cbb421fa",
-              "level1Name": "SAN PABLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "7ba1c678-212c-4a22-a1d3-da01f656ef9c",
-              "level1Name": "SANTIAGO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1f224f15-1829-4094-85a7-42d38634af2f",
-              "level1Name": "SAN VICENTE",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -585,76 +522,31 @@
       ]
     },
     {
-      "idLevels3": "fd223554-90b6-409e-85f3-b9f3562a0aed",
-      "level3Name": "CAÑAR",
+      "idLevels3": "e2fecac6-4962-4b7d-864b-673e77feec06",
+      "level3Name": "CANAR",
       "secondLevel": [
         {
-          "idLevel2": "db799e1e-8e92-4bf6-972b-cd5286fc5a6b",
+          "idLevel2": "26eaeb38-d05d-4061-8b09-1f9a7aac32b3",
           "level2Name": "AZOGUES",
           "firstLevel": [
             {
-              "idLevel1": "30d4d375-bc25-4825-8424-619164f0f31c",
+              "idLevel1": "495b9a59-7f7e-496b-afdd-2ffbf607fc2d",
               "level1Name": "AZOGUES",
               "postalCode": [
                 {
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "511c05b3-65a3-4a3a-b62b-f1df6561b2f2",
-              "level1Name": "COJITAMBO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "aeafe8b6-08e9-4887-9ad5-04116887b018",
-              "level1Name": "GUAPÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "66d8f7f2-6c01-4b2c-a1cb-488a8afdc1f7",
-              "level1Name": "JAVIER LOYOLA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "58996948-451d-4aeb-841d-019e74e23897",
-              "level1Name": "LUIS CORDERO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "4ec85156-2a83-4a8a-bf26-b062c00a21a7",
-          "level2Name": "BIBLIÁN",
+          "idLevel2": "fa420171-5bba-4a72-a0f0-85bc46c7ce38",
+          "level2Name": "BIBLIAN",
           "firstLevel": [
             {
-              "idLevel1": "6357ef3c-5885-479b-a892-73fb642fc279",
-              "level1Name": "BIBLIÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "a98bb5e6-68e3-41a2-9007-917308a25273",
-              "level1Name": "SAN FRANCISCO DE SAGEO",
+              "idLevel1": "a661a540-a7e8-4fc7-8de4-55d321221160",
+              "level1Name": "BIBLIAN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -664,48 +556,12 @@
           ]
         },
         {
-          "idLevel2": "4f7e0c22-9be8-4318-8dc0-01db3f3a363d",
-          "level2Name": "CAÑAR",
+          "idLevel2": "ceac12e7-89ef-4c19-8b29-37370345b6ad",
+          "level2Name": "CANAR",
           "firstLevel": [
             {
-              "idLevel1": "e7c3305d-4554-4f83-8371-37b58b3ee499",
-              "level1Name": "CAÑAR",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "fe419335-a5ec-435e-af3a-82b1835895cf",
-              "level1Name": "HONORATO VÁSQUEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b39d095a-fb20-4a59-a17e-fd455ae13181",
-              "level1Name": "INGAPIRCA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b3ce62f6-7f8f-4227-ac6c-9048f8bac896",
-              "level1Name": "JUNCAL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "abdb4bf4-28a1-4fb7-b7a3-9a4a76884821",
-              "level1Name": "ZHUD",
+              "idLevel1": "8c9cb3a5-2e08-4a66-a28e-1afc6488100e",
+              "level1Name": "CANAR",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -715,26 +571,11 @@
           ]
         },
         {
-          "idLevel2": "9fc8a588-c375-4f8a-8e66-6787bd59730c",
-          "level2Name": "DÉLEG",
-          "firstLevel": [
-            {
-              "idLevel1": "5a3c899e-d960-4480-91b0-12380e28129f",
-              "level1Name": "DÉLEG",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "e0f6b60a-0e5a-472f-8cf1-b43e94a8c082",
+          "idLevel2": "a916c378-3b17-4db6-836b-5b4ad1cad208",
           "level2Name": "EL TAMBO",
           "firstLevel": [
             {
-              "idLevel1": "bd7436b9-b866-4661-8329-d2004bee27ce",
+              "idLevel1": "11d8f914-49f8-4f3a-9df7-a94e30c16923",
               "level1Name": "EL TAMBO",
               "postalCode": [
                 {
@@ -745,12 +586,21 @@
           ]
         },
         {
-          "idLevel2": "ff85607b-c11b-4f15-ad7f-ff105f17561f",
+          "idLevel2": "318533fb-3b04-400c-a073-d8aee4039bef",
           "level2Name": "LA TRONCAL",
           "firstLevel": [
             {
-              "idLevel1": "43d471bd-fb27-4c8e-a081-9d5c22d8d72b",
+              "idLevel1": "73f893c0-5e21-427b-8612-b689f1ad906e",
               "level1Name": "LA TRONCAL",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "c44e8d88-bd60-40fe-aa21-d798dcb1f738",
+              "level1Name": "MANUEL J. CALLE",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -760,11 +610,11 @@
           ]
         },
         {
-          "idLevel2": "fb7f3429-b30f-4688-bbf5-5e92068380a3",
+          "idLevel2": "7c4724e4-1063-41f2-a3f8-07c077cc7899",
           "level2Name": "SUSCAL",
           "firstLevel": [
             {
-              "idLevel1": "2f23a60b-ddd1-4d0a-a9de-3352cdc5451f",
+              "idLevel1": "1f9aaf0e-84cf-461c-bccf-38fc84615530",
               "level1Name": "SUSCAL",
               "postalCode": [
                 {
@@ -781,12 +631,12 @@
       "level3Name": "CARCHI",
       "secondLevel": [
         {
-          "idLevel2": "f60b32d1-026e-4583-a900-c4d054acec5d",
-          "level2Name": "BOLÍVAR",
+          "idLevel2": "752fa70c-0cf1-474f-ab47-f9cd4d3e2765",
+          "level2Name": "BOLIVAR",
           "firstLevel": [
             {
-              "idLevel1": "5d4e8004-dd8a-4864-aa7e-3f5851dc3a83",
-              "level1Name": "BOLÍVAR",
+              "idLevel1": "39136310-49fd-4265-b188-444edba8991a",
+              "level1Name": "BOLIVAR",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -800,17 +650,8 @@
           "level2Name": "ESPEJO",
           "firstLevel": [
             {
-              "idLevel1": "84100eae-680b-45d9-b66a-969fd68dc897",
-              "level1Name": "EL ÁNGEL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1c857063-8dbd-4fcd-98c9-4d8c63fe11bd",
-              "level1Name": "SAN ISIDRO",
+              "idLevel1": "8394c02b-1c95-42ea-b253-05a26ea38e97",
+              "level1Name": "EL ANGEL",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -835,29 +676,11 @@
           ]
         },
         {
-          "idLevel2": "4a573fe9-b42f-498f-b29a-b5b06f3deede",
-          "level2Name": "MONTÚFAR",
+          "idLevel2": "dfacf72c-91e3-44b6-88bb-1489671368cf",
+          "level2Name": "MONTUFAR",
           "firstLevel": [
             {
-              "idLevel1": "48f2e004-5764-4060-b92f-48b5619ac2ea",
-              "level1Name": "CRISTÓBAL COLÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b5a5474b-fd66-4e75-8d15-bec805d040f7",
-              "level1Name": "LA PAZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "8253afad-9199-47ce-b0b5-68e8c40cadc8",
+              "idLevel1": "a8e7f3a8-b4c7-4c03-9123-6bbf45084a25",
               "level1Name": "SAN GABRIEL",
               "postalCode": [
                 {
@@ -883,11 +706,11 @@
           ]
         },
         {
-          "idLevel2": "89041b30-7eb8-4e9e-a95c-787ac836dfb1",
-          "level2Name": "TULCÁN",
+          "idLevel2": "2cc8b5b0-bd55-4235-a628-c87c66c9825f",
+          "level2Name": "TULCAN",
           "firstLevel": [
             {
-              "idLevel1": "b18d00b6-fc79-423c-899e-cffff4f392e0",
+              "idLevel1": "b53660a8-16aa-4255-9921-c3439970e79e",
               "level1Name": "JULIO ANDRADE",
               "postalCode": [
                 {
@@ -896,17 +719,8 @@
               ]
             },
             {
-              "idLevel1": "c8ea8af3-0b60-46dd-97c4-add5ccee6d2e",
-              "level1Name": "SANTA MARTHA DE CUBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "4f6c8a69-ecbd-4887-bea9-423fc61ce441",
-              "level1Name": "TULCÁN",
+              "idLevel1": "3b9aaa59-bb4d-430d-ad26-d6225050caea",
+              "level1Name": "TULCAN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -922,12 +736,12 @@
       "level3Name": "CHIMBORAZO",
       "secondLevel": [
         {
-          "idLevel2": "38211d40-dc87-4664-bc94-3ab4c63a2358",
-          "level2Name": "ALAUSÍ",
+          "idLevel2": "e7b45bb4-b8f6-486f-9fde-d9c821566e03",
+          "level2Name": "ALAUSI",
           "firstLevel": [
             {
-              "idLevel1": "88e138df-d026-442c-9b90-1a8f5351c2e7",
-              "level1Name": "ALAUSÍ",
+              "idLevel1": "b023e0b1-c5f1-4544-97dc-2e83a077a018",
+              "level1Name": "ALAUSI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -967,27 +781,12 @@
           ]
         },
         {
-          "idLevel2": "0f816328-19ab-4764-bb78-058d32fd72de",
-          "level2Name": "COLTA",
+          "idLevel2": "990a4b4a-4043-4fa0-81d0-22d3887c2327",
+          "level2Name": "CUMANDA",
           "firstLevel": [
             {
-              "idLevel1": "52792e37-5e62-4c98-ad30-2979ee7f4215",
-              "level1Name": "COLUMBE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "9693a363-960b-4ca2-9b3f-21451ac19553",
-          "level2Name": "CUMANDÁ",
-          "firstLevel": [
-            {
-              "idLevel1": "adcd7e06-729f-47fa-900e-f96a246c390d",
-              "level1Name": "CUMANDÁ",
+              "idLevel1": "a65e1fa2-d48b-4b34-b99a-d8828a377b0c",
+              "level1Name": "CUMANDA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1023,63 +822,6 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "2061e7c0-48aa-484b-9368-16e148d67c8c",
-              "level1Name": "SAN ANDRÉS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0a523fd4-c554-40af-b1c8-0ea33b25ad88",
-              "level1Name": "SAN GERARDO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "13a1210a-d590-469c-9095-13d2e25c13db",
-              "level1Name": "SANTA FÉ DE GALÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "98cb420a-74fd-42bc-b222-c30c88dab944",
-          "level2Name": "PALLATANGA",
-          "firstLevel": [
-            {
-              "idLevel1": "5a6bda0c-31d2-4f65-aa29-36c49dbcf33f",
-              "level1Name": "PALLATANGA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "193743e0-9e9f-4650-a69b-039adc603532",
-          "level2Name": "PENIPE",
-          "firstLevel": [
-            {
-              "idLevel1": "b8bf1e54-369e-482f-b222-c88e625146f7",
-              "level1Name": "PENIPE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
@@ -1097,26 +839,8 @@
               ]
             },
             {
-              "idLevel1": "f77f580a-841f-4f1b-b232-4a414bf17989",
-              "level1Name": "CUBIJÍES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "a2ead78f-d915-4984-9c79-c3b7bb494dfd",
-              "level1Name": "LICÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "82d2f82f-bf53-4cea-9005-d67fcd903068",
-              "level1Name": "PUNÍN",
+              "idLevel1": "f8946fa8-fac6-4969-9395-e05336b62c7c",
+              "level1Name": "LICAN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1126,24 +850,6 @@
             {
               "idLevel1": "d4112ce6-8944-4efa-8325-8b90290d71ae",
               "level1Name": "RIOBAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c2276c04-7cf3-40e1-b36e-76ebb8f17b44",
-              "level1Name": "SAN JUAN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "ec8d975e-ba48-4230-a4e8-4fedf1d9e7a5",
-              "level1Name": "SAN LUIS",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1159,12 +865,12 @@
       "level3Name": "COTOPAXI",
       "secondLevel": [
         {
-          "idLevel2": "88c493f9-983a-4906-8ca9-17a419dfa645",
-          "level2Name": "LA MANÁ",
+          "idLevel2": "dc0d1e11-ebc3-47ae-81e5-13557b103634",
+          "level2Name": "LA MANA",
           "firstLevel": [
             {
-              "idLevel1": "35660979-bcf7-40b6-82ba-29c33e4d1681",
-              "level1Name": "LA MANÁ",
+              "idLevel1": "e4657ebd-52be-4423-90f6-72674c18efdd",
+              "level1Name": "LA MANA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1177,15 +883,6 @@
           "idLevel2": "dbb40739-4c4e-484a-b42d-5760c138c932",
           "level2Name": "LATACUNGA",
           "firstLevel": [
-            {
-              "idLevel1": "042912b3-6fd3-45a6-9abc-55a9a846d404",
-              "level1Name": "ALÁQUEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "cb902f63-b4b3-4cc6-8cb6-e67b1de33bed",
               "level1Name": "BELISARIO QUEVEDO",
@@ -1205,15 +902,6 @@
               ]
             },
             {
-              "idLevel1": "046409ef-9d83-4971-9ee0-659868a817da",
-              "level1Name": "JOSEGUANGO BAJO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "b23e9fcf-b94d-4de6-9619-500f0decd30c",
               "level1Name": "LATACUNGA",
               "postalCode": [
@@ -1223,26 +911,8 @@
               ]
             },
             {
-              "idLevel1": "efef4a02-e90e-4241-803c-f73635f48597",
-              "level1Name": "MULALÓ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "87c8ee07-89c6-4ce0-9a11-1547d5e54a45",
-              "level1Name": "ONCE DE NOVIEMBRE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "8b135eff-a6c0-42a1-bd12-d4a47b6b7cc8",
-              "level1Name": "POALÓ",
+              "idLevel1": "1b68aa0d-3b46-4a57-851e-60d5929aaee2",
+              "level1Name": "MULALO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1259,17 +929,8 @@
               ]
             },
             {
-              "idLevel1": "5a61a0af-dafa-4373-9b77-e144d7a94ced",
-              "level1Name": "TANICUCHÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0fb50b3e-f345-45cc-97bc-2d558485cba8",
-              "level1Name": "TOACASO",
+              "idLevel1": "75948468-a0ba-4147-89a5-7d76cb1f6702",
+              "level1Name": "TANICUCHI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1279,45 +940,12 @@
           ]
         },
         {
-          "idLevel2": "9abc427e-4036-403d-b740-60f9b81e3c4e",
-          "level2Name": "PANGUA",
+          "idLevel2": "c99bc383-b9e8-470f-8c32-769f68a88fa4",
+          "level2Name": "PUJILI",
           "firstLevel": [
             {
-              "idLevel1": "97a27044-1119-41a1-a10b-e0f86037a2c5",
-              "level1Name": "MORASPUNGO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "5e9acb33-a1bf-4dab-a657-c0f765380fd8",
-          "level2Name": "PUJILÍ",
-          "firstLevel": [
-            {
-              "idLevel1": "7a0b7e77-0627-4f34-81bb-7088a9fb1643",
-              "level1Name": "LA VICTORIA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "09dec237-51f4-4344-ad5b-9bde58326c1c",
-              "level1Name": "PUJILÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "cf640826-3419-4804-980a-f6c108f46771",
-              "level1Name": "ZUMBAHUA",
+              "idLevel1": "701230b3-73b1-4800-90e3-bcead7a1e0fa",
+              "level1Name": "PUJILI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1331,51 +959,6 @@
           "level2Name": "SALCEDO",
           "firstLevel": [
             {
-              "idLevel1": "120c294a-27d6-4740-a99b-a0751ed3f55c",
-              "level1Name": "ANTONIO JOSÉ HOLGUÍN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "466c5bb5-55e5-41d2-976c-e78ddf935d3e",
-              "level1Name": "CUSUBAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1a67f19e-04f6-41d1-accf-6e9732fdc165",
-              "level1Name": "MULALILLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "09329263-2c38-4b10-a2f3-acedba7ac9e1",
-              "level1Name": "MULLIQUINDIL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "99f36901-e97b-493c-90e3-bce7556233cd",
-              "level1Name": "PANSALEO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "3ee95a81-22cd-40ae-bf38-89dc6dc2131e",
               "level1Name": "SAN MIGUEL",
               "postalCode": [
@@ -1387,63 +970,12 @@
           ]
         },
         {
-          "idLevel2": "a360ea66-38e7-4812-b4f4-8dcda657b693",
-          "level2Name": "SAQUISILÍ",
+          "idLevel2": "68d94fa3-69a6-4779-b53c-03468cd1ac74",
+          "level2Name": "SAQUISILI",
           "firstLevel": [
             {
-              "idLevel1": "c0caa5a7-81cb-4867-b9c9-b4be2c946ab1",
-              "level1Name": "CANCHAGUA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1d52b8af-bf13-4d6c-a5e9-dd92061aeaf3",
-              "level1Name": "CHANTILÍN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "69ad9d88-3e61-4523-b858-774e94f8c52e",
-              "level1Name": "COCHAPAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "e86db306-d4a7-4dbb-bf92-96d087021283",
-              "level1Name": "SAQUISILÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "4761a5c7-8371-4adc-917d-2cdbe547e831",
-          "level2Name": "SIGCHOS",
-          "firstLevel": [
-            {
-              "idLevel1": "3123d29f-73d8-4359-b40a-0a9198cc730e",
-              "level1Name": "CHUGCHILLÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "9b734718-69d6-4bf6-9041-14a727930a7a",
-              "level1Name": "SIGCHOS",
+              "idLevel1": "cefba857-7b3d-4120-a495-0587c0f02a07",
+              "level1Name": "SAQUISILI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1470,69 +1002,6 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "80cee0dc-eda3-4801-9837-43348f11baba",
-              "level1Name": "CHACRAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "99d6ae33-e103-42b8-9cbb-706fa1d96150",
-              "level1Name": "PALMALES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "6c7691c3-1cbc-4972-90cf-d625afdf775d",
-          "level2Name": "ATAHUALPA",
-          "firstLevel": [
-            {
-              "idLevel1": "28c86e74-aeba-46ee-90e7-de6105e35613",
-              "level1Name": "PACCHA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "9fbae1c4-9d98-48c3-a5f3-ea10ecd15355",
-          "level2Name": "BALSAS",
-          "firstLevel": [
-            {
-              "idLevel1": "e71a7120-0612-4bf2-935f-ed63d07fea81",
-              "level1Name": "BALSAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "9f132a19-0971-4fb2-af7b-41d8c48a1dfd",
-          "level2Name": "CHILLA",
-          "firstLevel": [
-            {
-              "idLevel1": "cf35ea43-6d1d-403b-9455-f4259c358efe",
-              "level1Name": "CHILLA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
@@ -1540,15 +1009,6 @@
           "idLevel2": "433906b1-6df4-47c6-b6f4-5e6bd0cbd388",
           "level2Name": "EL GUABO",
           "firstLevel": [
-            {
-              "idLevel1": "cf7ae64f-6a05-4f39-8ca4-f54977cfb5fb",
-              "level1Name": "BARBONES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "506628a1-07c8-4098-ae05-6e54a3396d82",
               "level1Name": "EL GUABO",
@@ -1566,24 +1026,6 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "85724ea4-62dd-4601-960a-5c95aeaf5f2d",
-              "level1Name": "RÍO BONITO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0f1db2bd-a644-47d5-a2fb-2f28d86b8b26",
-              "level1Name": "TENDALES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
@@ -1594,21 +1036,6 @@
             {
               "idLevel1": "f1886611-a754-46d1-befa-0ef0ffcae152",
               "level1Name": "HUAQUILLAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "a5b9e916-df1c-47b7-9355-bb4848985081",
-          "level2Name": "LAS LAJAS",
-          "firstLevel": [
-            {
-              "idLevel1": "7882f89b-e6d6-41be-a13a-fbccce4d40ea",
-              "level1Name": "LA VICTORIA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1642,36 +1069,12 @@
           ]
         },
         {
-          "idLevel2": "bd1d8d7f-a056-459d-af08-f96275ea2750",
-          "level2Name": "MARCABELÍ",
-          "firstLevel": [
-            {
-              "idLevel1": "ceb32767-8159-46be-a6f6-6b375a0a6885",
-              "level1Name": "MARCABELÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "5af1ad61-bbed-480f-bccc-0edcdca0bc23",
           "level2Name": "PASAJE",
           "firstLevel": [
             {
-              "idLevel1": "8d081aac-f8a9-4276-9fa2-d885b42bd09b",
-              "level1Name": "BUENAVISTA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "13227970-1b45-495a-b9da-0845aa5bfea5",
-              "level1Name": "LA PEAÑA",
+              "idLevel1": "aa714086-9d81-4b76-bf4b-3833b8ad44ec",
+              "level1Name": "LA PEANA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1690,12 +1093,21 @@
           ]
         },
         {
-          "idLevel2": "a8febb93-0588-4d73-96ae-fab410fd9bbc",
-          "level2Name": "PIÑAS",
+          "idLevel2": "1a565a77-2f6c-42b3-919b-b2b6c2a02835",
+          "level2Name": "PINAS",
           "firstLevel": [
             {
-              "idLevel1": "6d27a2c1-fb7b-4c5a-86d3-4297f7f67797",
-              "level1Name": "PIÑAS",
+              "idLevel1": "1f662477-871c-4652-8304-98c26a499661",
+              "level1Name": "PINAS",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "b6fa2a65-dacd-4d77-a31f-8aac90c9a4a2",
+              "level1Name": "SARACAY",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1708,15 +1120,6 @@
           "idLevel2": "4c94308d-04a1-4f82-b66c-3811b7fd0f00",
           "level2Name": "PORTOVELO",
           "firstLevel": [
-            {
-              "idLevel1": "d96128c7-65ae-4968-82d4-accbd6ee31e9",
-              "level1Name": "MORALES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "177537a2-b995-41c3-92f7-7b90b306c3c2",
               "level1Name": "PORTOVELO",
@@ -1732,24 +1135,6 @@
           "idLevel2": "4ecc7c9e-90ce-4675-bfda-6516673c1662",
           "level2Name": "SANTA ROSA",
           "firstLevel": [
-            {
-              "idLevel1": "d2505e90-6d30-472c-aaa8-e96462a53e45",
-              "level1Name": "BELLAMARÍA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "01493872-c9d9-49f9-bebf-428f3c1522cb",
-              "level1Name": "BELLAVISTA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "9c4e7ebd-f179-4fca-9d9d-5ae7147d13b1",
               "level1Name": "LA AVANZADA",
@@ -1769,8 +1154,8 @@
               ]
             },
             {
-              "idLevel1": "fa8af335-3f8c-407c-ae30-eeae363ee68b",
-              "level1Name": "VICTORIA",
+              "idLevel1": "aa98350e-e6ba-425d-b550-d00dbd43f485",
+              "level1Name": "TORATA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1814,17 +1199,8 @@
               ]
             },
             {
-              "idLevel1": "dd73723e-caec-49df-a518-e41b9d8ff0d0",
-              "level1Name": "SÚA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "570aed75-9432-4287-91f9-1201d218fab7",
-              "level1Name": "TONCHIGÜE",
+              "idLevel1": "bc693474-9ea7-44c6-bd98-47f777a5fcce",
+              "level1Name": "LA UNION",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1843,72 +1219,12 @@
           ]
         },
         {
-          "idLevel2": "6ab54f99-8ec2-4610-ab01-19bab386dcd2",
-          "level2Name": "ELOY ALFARO",
-          "firstLevel": [
-            {
-              "idLevel1": "de5efeb2-effe-4386-92a2-a4f91d5ac838",
-              "level1Name": "BORBÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "68f9067f-e775-4a82-aecf-becbbf4b0161",
-              "level1Name": "LUIS VARGAS TORRES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d58a0291-f9c1-41c6-952c-a6db18f88b30",
-              "level1Name": "MALDONADO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "d5b865a1-3a15-4bef-a815-85605ae4cd5a",
           "level2Name": "ESMERALDAS",
           "firstLevel": [
             {
-              "idLevel1": "95efd475-9024-483f-8400-d4e615724559",
-              "level1Name": "CAMARONES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "fd0e1945-fb87-4dc7-977f-241c9e250189",
               "level1Name": "ESMERALDAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "cf5ab252-6757-40ed-9442-cbf0889933d8",
-              "level1Name": "MAJUA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1ca2c1dd-da95-415a-aed4-908f24fb4fb3",
-              "level1Name": "SAN MATEO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1936,27 +1252,12 @@
           ]
         },
         {
-          "idLevel2": "fc32fc1e-0851-4b09-8838-8353f1fff8a5",
-          "level2Name": "MUISNE",
+          "idLevel2": "cee6b3a7-68a7-4396-acbe-3e023c82b8f1",
+          "level2Name": "QUININDE",
           "firstLevel": [
             {
-              "idLevel1": "19f8abbb-cd11-461e-a404-77fa56398ebe",
-              "level1Name": "MUISNE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "3e500f10-96a6-4ee7-9cfc-40497dbc4831",
-          "level2Name": "QUININDÉ",
-          "firstLevel": [
-            {
-              "idLevel1": "72e9ed9a-b23d-4ccd-8fa5-41c306992d7a",
-              "level1Name": "LA UNIÓN",
+              "idLevel1": "486807b8-4a2a-42c6-a4fb-b0c2581d846b",
+              "level1Name": "LA UNION",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -1964,59 +1265,8 @@
               ]
             },
             {
-              "idLevel1": "ede08528-d280-43c1-9834-dd9d6c595f30",
-              "level1Name": "ROSA ZÁRATE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "8ade0fef-f2d5-4ded-98e7-d54ee65a8bd2",
+              "idLevel1": "9d890e3d-1344-4735-8d14-d06830501205",
               "level1Name": "VICHE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "326bed20-5580-4fbe-8e4e-9e8e1b9f1fd8",
-          "level2Name": "RIOVERDE",
-          "firstLevel": [
-            {
-              "idLevel1": "957e6abf-c950-4353-844d-b367dbfb00b0",
-              "level1Name": "LAGARTO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "18f23461-a336-474b-bb20-420794ef6125",
-              "level1Name": "MONTALVO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "7550eca6-e495-49cf-941a-970a794ba993",
-              "level1Name": "RIOVERDE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "f230e798-eef6-4cc5-a7b5-f3f2866e5a8c",
-              "level1Name": "ROCAFUERTE",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2030,8 +1280,8 @@
           "level2Name": "SAN LORENZO",
           "firstLevel": [
             {
-              "idLevel1": "277f4a56-46a0-4184-8757-7dcfef9a7ae2",
-              "level1Name": "SAN LORENZO",
+              "idLevel1": "9f1054aa-6dd1-4c37-becf-70072adec046",
+              "level1Name": "ANCON",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2043,21 +1293,16 @@
       ]
     },
     {
-      "idLevels3": "13e34f1a-6a13-4427-8b6c-18667ae95ce1",
-      "level3Name": "GALAPAGOS",
-      "secondLevel": []
-    },
-    {
       "idLevels3": "85d854c8-1a1f-4edd-83f7-7463ade9b028",
       "level3Name": "GUAYAS",
       "secondLevel": [
         {
-          "idLevel2": "68054fa4-0ece-4d8b-afbd-b441fe76de0a",
-          "level2Name": "ALFREDO BAQUERIZO MORENO (JUJÁN)",
+          "idLevel2": "0c30b057-bf70-42d4-9906-f400a66ba276",
+          "level2Name": "ALFREDO BAQUERIZO MORENO (JUJAN)",
           "firstLevel": [
             {
-              "idLevel1": "a1655002-0b21-4985-a4eb-d88d0dfc62e6",
-              "level1Name": "ALFREDO BAQUERIZO MORENO (JUJÁN)",
+              "idLevel1": "04bc9026-3506-44aa-b5f6-a69074310016",
+              "level1Name": "ALFREDO BAQUERIZO MORENO (JUJAN)",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2108,25 +1353,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "37613009-fdba-4134-b8ac-5f6fd150c000",
-              "level1Name": "SAN JACINTO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "ee080ebc-5b92-4241-8fe1-da4b6865bae5",
-          "level2Name": "CORONEL MARCELINO MARIDUEÑA",
+          "idLevel2": "9eeec4f6-d792-40ca-8a9e-3e6c16134846",
+          "level2Name": "CORONEL MARCELINO MARIDUENA",
           "firstLevel": [
             {
-              "idLevel1": "8f9afb64-b011-4574-b405-2edbbbe563e9",
-              "level1Name": "CORONEL MARCELINO MARIDUEÑA",
+              "idLevel1": "8bba9f53-4884-478b-9db4-dbdb02a8f26e",
+              "level1Name": "CORONEL MARCELINO MARIDUENA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2142,15 +1378,6 @@
             {
               "idLevel1": "47d277fd-9f3d-43c6-a9e8-088362440135",
               "level1Name": "DAULE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "06e8fe72-4d03-4f05-a6fe-e9fb87b7e2db",
-              "level1Name": "JUAN BAUTISTA AGUIRRE",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2178,42 +1405,9 @@
           ]
         },
         {
-          "idLevel2": "46d95c32-be31-4176-8398-67176c5a1c3f",
-          "level2Name": "DURÁN",
-          "firstLevel": [
-            {
-              "idLevel1": "ce180729-8c10-4087-8ae4-d8ded2d370cb",
-              "level1Name": "ELOY ALFARO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "74e32d5e-9c6d-4e43-87b6-5a4ff242123c",
           "level2Name": "EL EMPALME",
           "firstLevel": [
-            {
-              "idLevel1": "46fe7f03-c509-4f15-9392-24a7fab4fc4e",
-              "level1Name": "EL ROSARIO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "5551e7f3-6aa6-4ef8-8f26-ca314173dfc2",
-              "level1Name": "GUAYAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "bc7f7605-b032-4e17-a945-3c5bd4b00834",
               "level1Name": "VELASCO IBARRA",
@@ -2241,45 +1435,12 @@
           ]
         },
         {
-          "idLevel2": "98f4a477-8391-43da-a65e-d1e6a5098010",
-          "level2Name": "GENERAL  ANTONIO ELIZALDE",
-          "firstLevel": [
-            {
-              "idLevel1": "fdd040b7-e269-422f-be0c-420f3fe7de4f",
-              "level1Name": "GENERAL ANTONIO ELIZALDE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "ae94ed8b-ee2a-4ddf-ab88-03f23e70a8f6",
           "level2Name": "GUAYAQUIL",
           "firstLevel": [
             {
               "idLevel1": "8c05f3fd-bd45-4f04-99af-e89082986702",
               "level1Name": "GUAYAQUIL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "7247529f-5d9a-46d3-a3fe-23723ff015f6",
-              "level1Name": "JUAN GÓMEZ RENDÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "ebd04d05-753c-47c8-97aa-c6197fbd82fb",
-              "level1Name": "MORRO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2341,15 +1502,6 @@
           "level2Name": "MILAGRO",
           "firstLevel": [
             {
-              "idLevel1": "49b359f2-ceea-48ef-94ae-e6a017e7b896",
-              "level1Name": "CHOBO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "79889e1f-8874-42e1-8370-463bdc689c1e",
               "level1Name": "MARISCAL SUCRE",
               "postalCode": [
@@ -2383,15 +1535,6 @@
           "level2Name": "NARANJAL",
           "firstLevel": [
             {
-              "idLevel1": "bb58d5b1-7738-4147-998a-0e547c5b79b6",
-              "level1Name": "JESÚS MARÍA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "98717d18-3c37-4cdb-bc94-55b9a05a5a76",
               "level1Name": "NARANJAL",
               "postalCode": [
@@ -2403,15 +1546,6 @@
             {
               "idLevel1": "02f6f5fe-94db-4b1b-a248-e7b6f8df5384",
               "level1Name": "SAN CARLOS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "fd8443a0-c7d4-4c5b-a32e-77eff08a6e8c",
-              "level1Name": "SANTA ROSA DE FLANDES",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2436,21 +1570,6 @@
             {
               "idLevel1": "bf72f4d6-8fc5-440c-a628-fbe516cee7bb",
               "level1Name": "NARANJITO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "681f9743-0643-423d-aa34-b8457e9884bd",
-          "level2Name": "NOBOL",
-          "firstLevel": [
-            {
-              "idLevel1": "3140376a-2ebd-4088-8281-30525f02f59a",
-              "level1Name": "NARCISA DE JESÚS",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2552,25 +1671,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "0b711ba9-8a2f-4ab3-a9e2-26a789e99e67",
-              "level1Name": "LA VICTORIA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "67006cd9-face-446c-a3d2-d75ed18e0bbf",
-          "level2Name": "SAMBORONDÓN",
+          "idLevel2": "152faf7b-e5cb-43a1-b972-401e4ee3f075",
+          "level2Name": "SAMBORONDON",
           "firstLevel": [
             {
-              "idLevel1": "ac90c668-e587-4fd1-a843-0463c9c93d3c",
-              "level1Name": "SAMBORONDÓN",
+              "idLevel1": "c3b03946-5c23-4d87-a4ac-97a36c14d95e",
+              "level1Name": "SAMBORONDON",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2578,7 +1688,7 @@
               ]
             },
             {
-              "idLevel1": "e3d10100-41cd-4e3b-ac37-644a1cda922b",
+              "idLevel1": "69379a27-6d23-4b0c-9cb4-39c21a367969",
               "level1Name": "TARIFA",
               "postalCode": [
                 {
@@ -2593,15 +1703,6 @@
           "level2Name": "SAN JACINTO DE YAGUACHI",
           "firstLevel": [
             {
-              "idLevel1": "42b4cc0c-2b6c-488b-94b7-986420226b9d",
-              "level1Name": "GENERAL PEDRO J. MONTERO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "65e9d36e-4967-40aa-99ea-4e654cdd1a50",
               "level1Name": "SAN JACINTO DE YAGUACHI",
               "postalCode": [
@@ -2609,48 +1710,15 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "74e00801-d7ea-4011-813c-9b3bd09195b5",
-              "level1Name": "VIRGEN DE FÁTIMA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "bf18721f-0c7e-4a67-ae49-b6cc81442fcc",
-              "level1Name": "YAGUACHI VIEJO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "ed551a4a-751b-4571-94c8-67b58c7bf65d",
-          "level2Name": "SANTA LUCÍA",
+          "idLevel2": "29462f3b-87da-413e-af02-6c5915497782",
+          "level2Name": "SIMON BOLIVAR",
           "firstLevel": [
             {
-              "idLevel1": "d01711aa-8c28-4a3a-83b1-d8264ee74725",
-              "level1Name": "SANTA LUCÍA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "61ab4572-ea81-4d22-a711-c2929ce5a028",
-          "level2Name": "SIMÓN BOLÍVAR",
-          "firstLevel": [
-            {
-              "idLevel1": "6d82dd59-e9eb-4b65-9e57-50a548559298",
+              "idLevel1": "90271c78-a6fc-4d4e-ac70-2c96cfc6e675",
               "level1Name": "CORONEL LORENZO DE GARAYCOA",
               "postalCode": [
                 {
@@ -2659,8 +1727,8 @@
               ]
             },
             {
-              "idLevel1": "b7355b9a-5e26-4331-892e-bd225c795a30",
-              "level1Name": "SIMÓN BOLÍVAR",
+              "idLevel1": "a1613490-6c0f-4e86-a5ad-cb187840a8e9",
+              "level1Name": "SIMON BOLIVAR",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2689,15 +1757,6 @@
               ]
             },
             {
-              "idLevel1": "03c72ea9-94df-4199-9297-95cc2c5f94fa",
-              "level1Name": "IMBAYA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "5b4a28b3-05fd-4ad7-a8c0-8b394e9d5e5c",
               "level1Name": "SAN FRANCISCO DE NATABUELA",
               "postalCode": [
@@ -2707,8 +1766,8 @@
               ]
             },
             {
-              "idLevel1": "76cc4fdf-2074-4780-93e6-a9a0c744415e",
-              "level1Name": "SAN JOSÉ DE CHALTURA",
+              "idLevel1": "7db6ccbd-6f58-4634-b647-fd9a2b26150f",
+              "level1Name": "SAN JOSE DE CHALTURA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2740,15 +1799,6 @@
               ]
             },
             {
-              "idLevel1": "dd018998-d765-4c61-9a1e-14da26097f1e",
-              "level1Name": "IMANTAG",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "3e7c4a31-55d1-4631-a5fc-35bd750db9e3",
               "level1Name": "QUIROGA",
               "postalCode": [
@@ -2763,15 +1813,6 @@
           "idLevel2": "c81a8867-d52b-4f48-a2e2-57164d4123b0",
           "level2Name": "IBARRA",
           "firstLevel": [
-            {
-              "idLevel1": "bf611bf8-c04a-459d-9dc4-aaacdffd7d27",
-              "level1Name": "SALINAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "81b17958-6773-409e-b592-476bf56b5135",
               "level1Name": "SAN ANTONIO",
@@ -2796,33 +1837,6 @@
           "idLevel2": "37adbfb4-bed9-457a-9c5d-05c37e7251b1",
           "level2Name": "OTAVALO",
           "firstLevel": [
-            {
-              "idLevel1": "e516cfc1-aae0-4aa7-a288-098e7e10598a",
-              "level1Name": "DR. MIGUEL EGAS CABEZAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "7432dd88-7cc2-4c7f-9065-b0672ceb040d",
-              "level1Name": "EUGENIO ESPEJO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "248681f8-ba66-4305-9c25-63fde546833a",
-              "level1Name": "GONZÁLEZ SUÁREZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "8823ea95-2ea0-4919-bf23-4a05995bd2a9",
               "level1Name": "OTAVALO",
@@ -2868,12 +1882,12 @@
           ]
         },
         {
-          "idLevel2": "cbe8f651-9876-4231-8a04-c059b97fe89b",
-          "level2Name": "SAN MIGUEL DE URCUQUÍ",
+          "idLevel2": "ba0ed9b2-209b-45b7-a116-9d10c3132689",
+          "level2Name": "SAN MIGUEL DE URCUQUI",
           "firstLevel": [
             {
-              "idLevel1": "17ccdd76-028b-4298-ba6f-46ebbad751ce",
-              "level1Name": "URCUQUÍ",
+              "idLevel1": "bf6d80ec-4b36-4721-ad3c-1b93739f7894",
+              "level1Name": "URCUQUI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2902,8 +1916,8 @@
               ]
             },
             {
-              "idLevel1": "618eaede-8d68-45b3-bf0e-e1f8f593aa2b",
-              "level1Name": "EL LUCERO",
+              "idLevel1": "dfbc8a4e-ae9a-40ad-a5a7-16ec738fe0de",
+              "level1Name": "COLAISACA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2919,24 +1933,6 @@
             {
               "idLevel1": "224642a9-522e-40b4-be52-6d5c8fc735f5",
               "level1Name": "CATAMAYO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "731d9f9b-8c10-4604-9f81-e0b45d576de4",
-              "level1Name": "EL TAMBO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b2f447f0-4ca0-43bc-9452-e90b4eadf942",
-              "level1Name": "GUAYQUICHUMA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -2966,127 +1962,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "7a612668-dadd-4c08-b5a0-6a28f60f5f2e",
-              "level1Name": "CRUZPAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b811e34e-67a8-428a-bd1d-2a0b63c50a59",
-              "level1Name": "PÓZUL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0e02a8b4-5333-4b2d-8c77-ec27c580e09f",
-              "level1Name": "SABANILLA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c5752ceb-6da9-42e0-beb1-3c64abdcc302",
-              "level1Name": "TENIENTE MAXIMILIANO RODRÍGUEZ LOAIZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "1c34c00b-8938-4ad7-abea-ca550e02b80a",
-          "level2Name": "CHAGUARPAMBA",
+          "idLevel2": "51d3adae-7aa4-4a8d-bcde-ac0b70cdfd3c",
+          "level2Name": "GONZANAMA",
           "firstLevel": [
             {
-              "idLevel1": "266bc70e-b6af-4916-8ca7-c88f4b07c64b",
-              "level1Name": "CHAGUARPAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "ee887851-c624-45c6-b967-7a84739183b5",
-          "level2Name": "ESPÍNDOLA",
-          "firstLevel": [
-            {
-              "idLevel1": "7f8c7bbc-f61b-4dff-8dfd-88dfaad784b4",
-              "level1Name": "27 DE ABRIL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "cd3e6208-e57c-4ac3-931b-fd222e5cf65a",
-              "level1Name": "AMALUZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "6a74e4b6-9259-40ff-88d0-a2ce704962d8",
-              "level1Name": "EL INGENIO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "cf021f61-468f-4fb1-a46f-28ffe20ef096",
-              "level1Name": "SANTA TERESITA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "2e74b7b8-4609-4437-b6ea-10aa0e3ad7c6",
-          "level2Name": "GONZANAMÁ",
-          "firstLevel": [
-            {
-              "idLevel1": "9f35cd4a-f26f-467c-a602-04aa2485f616",
-              "level1Name": "CHANGAIMINA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "3bae1ff7-91ad-4175-b17d-2bd96990fa93",
-              "level1Name": "GONZANAMÁ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "998d739a-c494-4f39-825e-3780443c55cd",
-              "level1Name": "NAMBACOLA",
+              "idLevel1": "d1c6e772-5068-4149-900b-50037c88235a",
+              "level1Name": "GONZANAMA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3100,15 +1985,6 @@
           "level2Name": "LOJA",
           "firstLevel": [
             {
-              "idLevel1": "69a592e8-38ab-48ef-ae8e-aa9ad9361378",
-              "level1Name": "EL CISNE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "6cf6150a-0554-4a01-86bd-bda15a20d4fe",
               "level1Name": "LOJA",
               "postalCode": [
@@ -3120,15 +1996,6 @@
             {
               "idLevel1": "23f017cf-a5a4-4a81-af5e-cc3764e2d752",
               "level1Name": "MALACATOS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "41f7c88f-4add-4153-8627-910801a513c9",
-              "level1Name": "QUINARA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3154,15 +2021,6 @@
               ]
             },
             {
-              "idLevel1": "33da5355-ab7d-4c19-852b-350990a88fc7",
-              "level1Name": "SANTIAGO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "d5b6c62c-6283-4db9-b043-884fa0365e93",
               "level1Name": "VILCABAMBA",
               "postalCode": [
@@ -3170,25 +2028,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "179af7ed-5a0a-48f0-94eb-e9550815ff20",
-              "level1Name": "YANGANA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "5203cd3b-a5b9-41ac-a040-f60fcedb90a1",
-          "level2Name": "MACARÁ",
+          "idLevel2": "2ee09dda-f825-4ceb-aebc-43be26d9f83f",
+          "level2Name": "MACARA",
           "firstLevel": [
             {
-              "idLevel1": "eee97f46-e4a5-448c-80ae-f2bc1449bbe0",
-              "level1Name": "MACARÁ",
+              "idLevel1": "fc9661b8-d0c2-41bc-b731-09fd08fb953b",
+              "level1Name": "LARAMA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3196,23 +2045,8 @@
               ]
             },
             {
-              "idLevel1": "0b60fc04-6f00-4380-b4d9-f27f9e1298d1",
-              "level1Name": "SABIANGO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "074f750b-a535-4985-b436-ba2b39c87f03",
-          "level2Name": "OLMEDO",
-          "firstLevel": [
-            {
-              "idLevel1": "6c0259cb-1432-4fb4-9028-df627de5a0df",
-              "level1Name": "OLMEDO",
+              "idLevel1": "78bb0849-306a-4dc9-aa49-cd869c6b6ca7",
+              "level1Name": "MACARA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3237,87 +2071,6 @@
           ]
         },
         {
-          "idLevel2": "30d1c02d-0638-4afa-a1c2-72673ec977bd",
-          "level2Name": "PINDAL",
-          "firstLevel": [
-            {
-              "idLevel1": "e5566a73-b4e8-40ad-80d4-a8adf28a20fe",
-              "level1Name": "12 DE DICIEMBRE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "5e85e2fd-6fd5-45aa-829d-1b70cf404450",
-              "level1Name": "CHAQUINAL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "5b34ffe2-67d0-4109-8193-1486d1e609bc",
-              "level1Name": "PINDAL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "e500be21-4819-40a9-91ef-c50529b093fe",
-          "level2Name": "PUYANGO",
-          "firstLevel": [
-            {
-              "idLevel1": "db13ff49-7edd-41f5-9be8-38577b02fa4d",
-              "level1Name": "ALAMOR",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "9542505e-b88f-4fba-bdc6-f2ab682e415c",
-              "level1Name": "EL LIMO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "21ce18e0-968c-46d9-8b0c-3b6817d886c9",
-              "level1Name": "MERCADILLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "07cd5995-bef3-4a60-9388-eeaa2b5f742d",
-          "level2Name": "QUILANGA",
-          "firstLevel": [
-            {
-              "idLevel1": "97feaea8-cf03-49ce-9e29-ff03a16403f8",
-              "level1Name": "QUILANGA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "b87ad089-182c-4bf3-ab43-7d0141e11911",
           "level2Name": "SARAGURO",
           "firstLevel": [
@@ -3329,60 +2082,21 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "4a7099ce-16a8-4652-b637-b0966b29a991",
-              "level1Name": "URDANETA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "67e47aad-70b8-49b4-9528-13d8ef219b57",
-          "level2Name": "SOZORANGA",
-          "firstLevel": [
-            {
-              "idLevel1": "0e7dd472-783b-42b7-af7a-6d9db6206611",
-              "level1Name": "SOZORANGA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "42169768-d084-4550-be4f-22e99689a47c",
-          "level2Name": "ZAPOTILLO",
-          "firstLevel": [
-            {
-              "idLevel1": "f54e271e-aa63-4a39-a39c-463f1f77b134",
-              "level1Name": "ZAPOTILLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         }
       ]
     },
     {
-      "idLevels3": "43549e44-36b5-4934-a800-10911b15d83e",
-      "level3Name": "LOS RÍOS",
+      "idLevels3": "1b0c1152-8c04-444e-a9ff-4d0b22d51c59",
+      "level3Name": "LOS RIOS",
       "secondLevel": [
         {
-          "idLevel2": "59b8eaaa-9a71-41d3-9a72-5fcca03732c6",
+          "idLevel2": "a01e5202-9fe3-4eb7-807d-3882a479bad4",
           "level2Name": "BABA",
           "firstLevel": [
             {
-              "idLevel1": "73fb3916-b5ce-459f-a62a-6eedd167c4b6",
+              "idLevel1": "011a3fa8-8afe-497e-9a90-e47ef69e28c6",
               "level1Name": "BABA",
               "postalCode": [
                 {
@@ -3391,7 +2105,7 @@
               ]
             },
             {
-              "idLevel1": "1bcd7137-ae82-42a8-b0d1-12ceb6efbc9d",
+              "idLevel1": "bfa94baa-ec1e-4170-b13f-4562f149fdc7",
               "level1Name": "GUARE",
               "postalCode": [
                 {
@@ -3400,7 +2114,7 @@
               ]
             },
             {
-              "idLevel1": "08ca923b-cf80-46f3-9323-452a4c785d5d",
+              "idLevel1": "b9ea8356-3a1d-49df-9358-04a061028cbc",
               "level1Name": "ISLA DE BEJUCAL",
               "postalCode": [
                 {
@@ -3411,11 +2125,11 @@
           ]
         },
         {
-          "idLevel2": "8b3a3d37-a3f4-44ad-80ab-5cdb2a82effe",
+          "idLevel2": "a4e037a5-f061-4d52-be79-2913907a7b3a",
           "level2Name": "BABAHOYO",
           "firstLevel": [
             {
-              "idLevel1": "e2352327-7f29-4a0e-90cd-339b1bf84c2c",
+              "idLevel1": "3b2199a7-1f65-4b83-b41d-a018b067f173",
               "level1Name": "BABAHOYO",
               "postalCode": [
                 {
@@ -3424,7 +2138,7 @@
               ]
             },
             {
-              "idLevel1": "f82e960e-13a0-408c-b7eb-1e097da66127",
+              "idLevel1": "99166db2-97c7-43f1-ace0-76bd9119a2d7",
               "level1Name": "CARACOL",
               "postalCode": [
                 {
@@ -3433,26 +2147,8 @@
               ]
             },
             {
-              "idLevel1": "70c51536-fc28-4689-98cc-767b1787c130",
-              "level1Name": "FEBRES CORDERO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "ca8bf4a0-ca70-433f-bb2d-29deda2e2d7a",
-              "level1Name": "LA UNIÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "01faccb6-dc94-4cbf-b549-338acfc908e3",
-              "level1Name": "PIMOCHA",
+              "idLevel1": "0da94a8a-de8f-46f5-8d7d-3dc327ded36c",
+              "level1Name": "LA UNION",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3462,11 +2158,11 @@
           ]
         },
         {
-          "idLevel2": "4fc74dc6-85a8-449f-a8c6-e0d597088565",
+          "idLevel2": "b368fdcf-d0ae-48d3-8b77-c9ba30f3f870",
           "level2Name": "BUENA FE",
           "firstLevel": [
             {
-              "idLevel1": "35a01148-739a-4dd9-a66c-28fcee8e2155",
+              "idLevel1": "4d10b925-35af-48d7-87ad-a381a5e5116b",
               "level1Name": "PATRICIA PILAR",
               "postalCode": [
                 {
@@ -3475,7 +2171,7 @@
               ]
             },
             {
-              "idLevel1": "f76efa41-f449-465c-bf63-10cd84fa738b",
+              "idLevel1": "727c823d-6d61-42ac-962c-236a0ec243dc",
               "level1Name": "SAN JACINTO DE BUENA FE",
               "postalCode": [
                 {
@@ -3486,11 +2182,11 @@
           ]
         },
         {
-          "idLevel2": "a2fb2949-8726-40e0-8c5a-02b6d9d419ba",
+          "idLevel2": "2242fb9f-8423-4038-98c2-b5553a4fcaee",
           "level2Name": "MOCACHE",
           "firstLevel": [
             {
-              "idLevel1": "c0ec6a12-4b65-4672-a27f-66d1f5f38b6c",
+              "idLevel1": "9436730a-b9e6-47b2-955f-2e0789e18181",
               "level1Name": "MOCACHE",
               "postalCode": [
                 {
@@ -3501,20 +2197,11 @@
           ]
         },
         {
-          "idLevel2": "33780e4b-a7d9-45ce-a59b-d19deb5d20d6",
+          "idLevel2": "7f6414c4-7539-43d4-83f1-dbf4ca2a4933",
           "level2Name": "MONTALVO",
           "firstLevel": [
             {
-              "idLevel1": "78cbe19c-3b23-4355-a327-923c6c75aee4",
-              "level1Name": "LA ESMERALDA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "e048106c-d819-4698-9615-6d574ed55f42",
+              "idLevel1": "2ad05faf-d941-4b30-8e35-2bfd7baec68f",
               "level1Name": "MONTALVO",
               "postalCode": [
                 {
@@ -3525,11 +2212,11 @@
           ]
         },
         {
-          "idLevel2": "6a56ae96-c788-40ff-a007-6194a1197ff6",
+          "idLevel2": "66fd584e-8264-44ef-92f9-ec9c7fc565a6",
           "level2Name": "PALENQUE",
           "firstLevel": [
             {
-              "idLevel1": "f46b67f7-d750-49d6-8c10-e11ca0d0bafc",
+              "idLevel1": "b4119f72-62c0-4d27-a2e1-0f6c9516a6b4",
               "level1Name": "PALENQUE",
               "postalCode": [
                 {
@@ -3540,11 +2227,11 @@
           ]
         },
         {
-          "idLevel2": "629fa7e9-52fb-416b-bf6b-8c477230038d",
+          "idLevel2": "06daa174-dde5-4aaa-b76a-e1056a9ae103",
           "level2Name": "PUEBLOVIEJO",
           "firstLevel": [
             {
-              "idLevel1": "6623b324-fceb-4f9c-827d-0d65e683cf90",
+              "idLevel1": "a2e5cdc7-7da0-4b7f-8fcc-5cd284597691",
               "level1Name": "PUEBLOVIEJO",
               "postalCode": [
                 {
@@ -3553,7 +2240,7 @@
               ]
             },
             {
-              "idLevel1": "c70326cf-bbd1-4d4b-834a-f697544319c1",
+              "idLevel1": "8f589d37-03d4-4e5c-ab26-fc9b3b7c9457",
               "level1Name": "SAN JUAN",
               "postalCode": [
                 {
@@ -3564,11 +2251,11 @@
           ]
         },
         {
-          "idLevel2": "54ed0ef9-a1b3-4423-a314-54ccb5a7400c",
+          "idLevel2": "d95d8d9b-0050-40d3-8590-f5bd6f37c4ec",
           "level2Name": "QUEVEDO",
           "firstLevel": [
             {
-              "idLevel1": "69ebc4c4-0638-43c4-84b0-d8baa4bca66d",
+              "idLevel1": "69f0b86b-2ac4-4379-92b6-210f2734f5bb",
               "level1Name": "LA ESPERANZA",
               "postalCode": [
                 {
@@ -3577,7 +2264,7 @@
               ]
             },
             {
-              "idLevel1": "e5d0c749-08a8-4cb7-98e3-bde1f9d7550b",
+              "idLevel1": "72d8e540-c68a-4a81-815f-ca87dc4c51af",
               "level1Name": "QUEVEDO",
               "postalCode": [
                 {
@@ -3586,7 +2273,7 @@
               ]
             },
             {
-              "idLevel1": "939242e2-0fd2-4410-ab8f-d78eefccc86d",
+              "idLevel1": "5a8bc943-1020-48b5-a730-8352277ce501",
               "level1Name": "SAN CARLOS",
               "postalCode": [
                 {
@@ -3597,11 +2284,11 @@
           ]
         },
         {
-          "idLevel2": "3188cda9-a61c-48fa-9446-9b683781051a",
+          "idLevel2": "91af9132-b63f-44c1-a951-9987fee1e6fa",
           "level2Name": "QUINSALOMA",
           "firstLevel": [
             {
-              "idLevel1": "56da3006-b69d-4e39-861d-64931428a25c",
+              "idLevel1": "63320862-a615-4fcb-b396-538abc2b1676",
               "level1Name": "QUINSALOMA",
               "postalCode": [
                 {
@@ -3612,11 +2299,11 @@
           ]
         },
         {
-          "idLevel2": "2f04765e-cf97-4ff6-b4e7-de443db5271d",
+          "idLevel2": "16496446-f0b1-4d9b-b427-aa9649ecf5c4",
           "level2Name": "URDANETA",
           "firstLevel": [
             {
-              "idLevel1": "1ae812f6-9393-40d4-8517-9ed6e52687ce",
+              "idLevel1": "478ec917-6566-41c7-a81e-c1d00091364d",
               "level1Name": "CATARAMA",
               "postalCode": [
                 {
@@ -3625,7 +2312,7 @@
               ]
             },
             {
-              "idLevel1": "6a67ffda-54bb-4dfd-a5d5-4c97ef645571",
+              "idLevel1": "3017479b-4f23-4db1-b483-75b9aa706893",
               "level1Name": "RICAURTE",
               "postalCode": [
                 {
@@ -3636,11 +2323,11 @@
           ]
         },
         {
-          "idLevel2": "6b003b8e-11c1-4fa6-91e7-aa7f53711dd8",
+          "idLevel2": "e163131e-7fe5-4369-8b5e-0cffd36c5324",
           "level2Name": "VALENCIA",
           "firstLevel": [
             {
-              "idLevel1": "c4c5d811-ca05-4a32-8231-6a83b6460ad3",
+              "idLevel1": "0cda19b4-d087-4e4b-b493-1ab5253eff94",
               "level1Name": "VALENCIA",
               "postalCode": [
                 {
@@ -3651,21 +2338,12 @@
           ]
         },
         {
-          "idLevel2": "aec6720f-fd04-455d-95e4-caf6cd6523bd",
+          "idLevel2": "53c82f5f-1885-4027-9248-c0de751aec69",
           "level2Name": "VENTANAS",
           "firstLevel": [
             {
-              "idLevel1": "6d9f71f1-4357-4226-8403-be2369ffc0d3",
+              "idLevel1": "ee5ddd8b-7e20-450e-a516-06ae5d7c06c2",
               "level1Name": "VENTANAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "21c5a9be-6695-4cbe-8617-49a152c3a32e",
-              "level1Name": "ZAPOTAL",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3675,20 +2353,11 @@
           ]
         },
         {
-          "idLevel2": "53678081-004f-4f84-bb43-ea6e01b01bf9",
+          "idLevel2": "a4f38495-cb80-4eb1-bf1c-402beab4efda",
           "level2Name": "VINCES",
           "firstLevel": [
             {
-              "idLevel1": "db55ff7b-7d35-4da7-8db3-0ca951ae2756",
-              "level1Name": "ANTONIO SOTOMAYOR",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "368c2712-b1b8-4d4a-9872-cc8015e0f9bf",
+              "idLevel1": "ab6428df-efdf-4f67-86d2-552b02eb0845",
               "level1Name": "VINCES",
               "postalCode": [
                 {
@@ -3701,24 +2370,15 @@
       ]
     },
     {
-      "idLevels3": "f0f29278-a895-43c9-8929-9f9efd307032",
-      "level3Name": "MANABÍ",
+      "idLevels3": "1e556192-b013-4f27-a2ee-85e52dabb76c",
+      "level3Name": "MANABI",
       "secondLevel": [
         {
-          "idLevel2": "f4f2daed-7972-4467-a167-e69cd32538c5",
+          "idLevel2": "5f7a658f-755b-4802-a07b-ac9389e392dd",
           "level2Name": "24 DE MAYO",
           "firstLevel": [
             {
-              "idLevel1": "3194b55c-f50b-46d1-8556-a8c22878ea4a",
-              "level1Name": "BELLAVISTA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c9d370eb-91d7-465e-a1eb-be0e76ce6ee1",
+              "idLevel1": "43ba0a51-5422-40a3-8815-659cf76655eb",
               "level1Name": "SUCRE",
               "postalCode": [
                 {
@@ -3729,12 +2389,21 @@
           ]
         },
         {
-          "idLevel2": "624f186a-b6a6-4818-9470-f548e432480e",
-          "level2Name": "BOLÍVAR",
+          "idLevel2": "f1d39214-8a96-4414-8262-2d3e9dffc97e",
+          "level2Name": "BOLIVAR",
           "firstLevel": [
             {
-              "idLevel1": "31fecdbd-0340-4ab0-b929-a20411212e2f",
+              "idLevel1": "a524fc48-c635-483d-936f-5b892c9add8a",
               "level1Name": "CALCETA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "7ab4038c-1d73-49ba-b82c-e38056512c84",
+              "level1Name": "QUIROGA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3744,11 +2413,11 @@
           ]
         },
         {
-          "idLevel2": "cbd66bc1-607c-4b3e-a6d5-c88b1d001b5b",
+          "idLevel2": "aacae3c8-1996-49ab-903c-df94be838f1d",
           "level2Name": "CHONE",
           "firstLevel": [
             {
-              "idLevel1": "d05a2d5f-f5d8-4f26-97eb-c200e3741139",
+              "idLevel1": "050c00b3-1730-409e-b7e2-39091520d765",
               "level1Name": "CANUTO",
               "postalCode": [
                 {
@@ -3757,7 +2426,7 @@
               ]
             },
             {
-              "idLevel1": "6849271a-86c6-461e-a630-d3df466ff8ea",
+              "idLevel1": "8b5c63a5-f740-412b-b971-1b6529c9ffd5",
               "level1Name": "CHONE",
               "postalCode": [
                 {
@@ -3766,7 +2435,7 @@
               ]
             },
             {
-              "idLevel1": "3564bbd6-9ee6-41b3-80b2-3fd09b06151d",
+              "idLevel1": "05dc6ee5-8bf6-4323-ad45-f319a5272702",
               "level1Name": "RICAURTE",
               "postalCode": [
                 {
@@ -3775,7 +2444,7 @@
               ]
             },
             {
-              "idLevel1": "cda228d5-8222-4fda-b0ac-b4b0309a618a",
+              "idLevel1": "e6cf08e5-86eb-4fd5-9da6-3a6222aadf52",
               "level1Name": "SAN ANTONIO",
               "postalCode": [
                 {
@@ -3786,21 +2455,12 @@
           ]
         },
         {
-          "idLevel2": "f66b02eb-db24-45cb-a0de-ae2938ed88fc",
+          "idLevel2": "3f61e0b7-c89b-472a-b750-8f634c43e523",
           "level2Name": "EL CARMEN",
           "firstLevel": [
             {
-              "idLevel1": "4a766bf5-674f-4c46-83df-8985e9ee085e",
+              "idLevel1": "5b82fa28-be17-43ab-bb5a-cce4cffbb05c",
               "level1Name": "EL CARMEN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c05d42e0-b1ae-4b89-8661-d6a93efec434",
-              "level1Name": "EL PARAÍSO LA 14",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3810,11 +2470,11 @@
           ]
         },
         {
-          "idLevel2": "8cdb218f-4afa-4590-b5a9-e02d312d1d7e",
+          "idLevel2": "f40bbe8a-2374-4d46-8045-cefef2810a88",
           "level2Name": "FLAVIO ALFARO",
           "firstLevel": [
             {
-              "idLevel1": "018add21-95e6-4bc1-a543-cad8ba208a43",
+              "idLevel1": "0e767460-7fbe-42c9-b84c-4624e10f4934",
               "level1Name": "FLAVIO ALFARO",
               "postalCode": [
                 {
@@ -3823,7 +2483,7 @@
               ]
             },
             {
-              "idLevel1": "b02ebaa0-970c-495e-9d1f-4976872d568b",
+              "idLevel1": "d8377bc8-5193-43d9-a69a-dd595ee420f0",
               "level1Name": "ZAPALLO",
               "postalCode": [
                 {
@@ -3834,11 +2494,11 @@
           ]
         },
         {
-          "idLevel2": "66679587-6cd5-4d40-843b-5048aa5883a6",
+          "idLevel2": "4828915c-19b4-4d32-9178-7afce3131d0a",
           "level2Name": "JAMA",
           "firstLevel": [
             {
-              "idLevel1": "68b1ea7f-1a15-4692-9fe2-88265fb99ce5",
+              "idLevel1": "3aa61f91-5ee8-4410-8adc-f9548cfd661d",
               "level1Name": "JAMA",
               "postalCode": [
                 {
@@ -3849,12 +2509,12 @@
           ]
         },
         {
-          "idLevel2": "89209a87-1e49-4d80-a06c-9fba4e3a1cec",
-          "level2Name": "JARAMIJÓ",
+          "idLevel2": "aa45831c-5053-466b-918d-53d59b056422",
+          "level2Name": "JARAMIJO",
           "firstLevel": [
             {
-              "idLevel1": "716ccb5b-d76e-4bd7-9fdd-e49e2cfe8a61",
-              "level1Name": "JARAMIJÓ",
+              "idLevel1": "90250ab6-fbac-4914-8954-46af6420c06a",
+              "level1Name": "JARAMIJO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3864,11 +2524,11 @@
           ]
         },
         {
-          "idLevel2": "4c9e1c56-62b7-4f25-b976-ca1bd6ebacd0",
+          "idLevel2": "ee972440-7c4a-49c8-9aca-bc80881e9728",
           "level2Name": "JIPIJAPA",
           "firstLevel": [
             {
-              "idLevel1": "42b47b9f-a24a-41ef-8e8a-da509ff68160",
+              "idLevel1": "3d15692b-4672-4896-a2b8-c9d1e56daa24",
               "level1Name": "JIPIJAPA",
               "postalCode": [
                 {
@@ -3877,7 +2537,7 @@
               ]
             },
             {
-              "idLevel1": "e78676d4-cd08-4b1d-a564-fdb62307d68d",
+              "idLevel1": "cf0aa393-e483-41e5-83ef-1e934eaa29d2",
               "level1Name": "PUERTO CAYO",
               "postalCode": [
                 {
@@ -3888,12 +2548,12 @@
           ]
         },
         {
-          "idLevel2": "f6818a04-746e-41f8-a878-5c95d7f6aa5c",
-          "level2Name": "JUNÍN",
+          "idLevel2": "7b6532bc-838a-4a7a-944b-b608bbed9430",
+          "level2Name": "JUNIN",
           "firstLevel": [
             {
-              "idLevel1": "8e06ea25-ef48-4d02-a9ab-41c4ecdf0324",
-              "level1Name": "JUNÍN",
+              "idLevel1": "92c61483-c530-4533-aa51-4db33af0a884",
+              "level1Name": "JUNIN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3903,44 +2563,26 @@
           ]
         },
         {
-          "idLevel2": "d407a3ed-67df-4b04-a8f8-5fdb3dfaca28",
+          "idLevel2": "1b88a4be-b5d3-4678-b255-19f31fa6912f",
           "level2Name": "MANTA",
           "firstLevel": [
             {
-              "idLevel1": "4c414e65-04ae-4c8c-9e53-7a077914e306",
+              "idLevel1": "63b4397b-05b1-4037-befd-972f140a4c46",
               "level1Name": "MANTA",
               "postalCode": [
                 {
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "bb240780-79b3-496d-91c8-e510eacd54ad",
-              "level1Name": "SANTA MARIANITA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "4a557ed5-1e4c-4a36-be7e-828be5d477c5",
+          "idLevel2": "95b1b36f-fec5-458d-ae77-e7c8f3fc5a79",
           "level2Name": "MONTECRISTI",
           "firstLevel": [
             {
-              "idLevel1": "90c518fe-41a2-4cf4-bdf0-e144fab38a89",
-              "level1Name": "LA PILA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "dab01862-b032-4d6d-9b9c-8b128dc6c9ec",
+              "idLevel1": "f5ae6e0c-068a-450e-9f19-e7dd8ce27455",
               "level1Name": "MONTECRISTI",
               "postalCode": [
                 {
@@ -3951,11 +2593,11 @@
           ]
         },
         {
-          "idLevel2": "e6da18a5-5721-484c-a639-68b3905a8e00",
+          "idLevel2": "2ddff7a1-d669-4d47-b93e-4bd43ad4340c",
           "level2Name": "OLMEDO",
           "firstLevel": [
             {
-              "idLevel1": "7ba48c35-5971-40bd-9650-17ac3ee5bf49",
+              "idLevel1": "dd94a662-8cdf-445c-a880-5230978b624c",
               "level1Name": "OLMEDO",
               "postalCode": [
                 {
@@ -3966,21 +2608,12 @@
           ]
         },
         {
-          "idLevel2": "cd4bc026-40fe-436c-a82c-d83f555be11b",
-          "level2Name": "PAJÁN",
+          "idLevel2": "41ea58c7-a066-43a6-970d-c2cf09a59142",
+          "level2Name": "PAJAN",
           "firstLevel": [
             {
-              "idLevel1": "be947a48-dd06-437b-ad84-427113287921",
-              "level1Name": "CASCOL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "895dedea-ebe1-4ea6-85a2-71424a1eb11f",
-              "level1Name": "PAJÁN",
+              "idLevel1": "26b6db3e-aeba-4ebb-bb9d-7317f96401df",
+              "level1Name": "PAJAN",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -3990,20 +2623,11 @@
           ]
         },
         {
-          "idLevel2": "6135e796-e8a5-4228-8ba5-ea3ef5dbec57",
+          "idLevel2": "d80d2311-c40e-41e2-8328-6c80ccc688bf",
           "level2Name": "PEDERNALES",
           "firstLevel": [
             {
-              "idLevel1": "dc5c7ef8-5a56-4142-9247-e0dd764392a4",
-              "level1Name": "COJIMÍES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "514386fc-2da9-41e0-9127-b8a83bf58ff7",
+              "idLevel1": "993d539a-7fc7-49e2-ab84-ccc49980c426",
               "level1Name": "PEDERNALES",
               "postalCode": [
                 {
@@ -4014,11 +2638,11 @@
           ]
         },
         {
-          "idLevel2": "3a5f58a0-2a42-46b2-9084-ae02f18ac278",
+          "idLevel2": "d96a001e-9e87-4618-8e73-1327e4fe99eb",
           "level2Name": "PICHINCHA",
           "firstLevel": [
             {
-              "idLevel1": "7efa798a-3d30-4ced-bc8a-78e486469b2d",
+              "idLevel1": "56634d4d-798b-4220-8eca-ad6d0f87881a",
               "level1Name": "PICHINCHA",
               "postalCode": [
                 {
@@ -4029,12 +2653,12 @@
           ]
         },
         {
-          "idLevel2": "70eb941f-eb7a-48a6-9db6-0494577f0d06",
+          "idLevel2": "ba8ba3d8-95c8-4995-82f4-919346244b5b",
           "level2Name": "PORTOVIEJO",
           "firstLevel": [
             {
-              "idLevel1": "2da14f92-5465-4bd9-b67f-79341b5d6884",
-              "level1Name": "ABDÓN CALDERÓN",
+              "idLevel1": "77cab0a3-8074-4b13-bebb-5655d93d1984",
+              "level1Name": "ABDON CALDERON",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4042,16 +2666,7 @@
               ]
             },
             {
-              "idLevel1": "5ed9238d-8ebc-44cb-a768-92c047adcf57",
-              "level1Name": "ALHAJUELA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1c754b40-cd0e-415c-91c9-6a13fa68aa5c",
+              "idLevel1": "6216f05d-1b6a-4327-a956-84767cd5199b",
               "level1Name": "CHIRIJOS",
               "postalCode": [
                 {
@@ -4060,7 +2675,7 @@
               ]
             },
             {
-              "idLevel1": "2bd43649-9e5c-4219-9ae0-4c352861d382",
+              "idLevel1": "d3a75201-d466-4b13-9078-085161bfd16d",
               "level1Name": "CRUCITA",
               "postalCode": [
                 {
@@ -4069,7 +2684,7 @@
               ]
             },
             {
-              "idLevel1": "98f753a5-15f3-42c0-b7b8-d31106cb5808",
+              "idLevel1": "db81a38f-c534-4b2d-9296-5d37b77b6e30",
               "level1Name": "PORTOVIEJO",
               "postalCode": [
                 {
@@ -4078,16 +2693,7 @@
               ]
             },
             {
-              "idLevel1": "76a1eea6-1abe-46c9-8b80-a55c37cb1323",
-              "level1Name": "PUEBLO NUEVO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "52616d3c-a50f-415d-8aa5-9e7baee7c240",
+              "idLevel1": "30eeb1a8-0487-4d4d-bd91-c8aa962b6875",
               "level1Name": "RIOCHICO",
               "postalCode": [
                 {
@@ -4096,8 +2702,8 @@
               ]
             },
             {
-              "idLevel1": "c7b9ec8d-f7ba-419c-ad88-14d18b36459e",
-              "level1Name": "SAN PLÁCIDO",
+              "idLevel1": "8b58e0d4-8531-4da7-8a77-90729e774230",
+              "level1Name": "SAN PLACIDO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4107,11 +2713,11 @@
           ]
         },
         {
-          "idLevel2": "2fd0d638-259b-4903-88b8-0296e61d30b6",
-          "level2Name": "PUERTO LÓPEZ",
+          "idLevel2": "1036b04d-9906-45f5-a937-03023750bb6b",
+          "level2Name": "PUERTO LOPEZ",
           "firstLevel": [
             {
-              "idLevel1": "78c23d6d-7810-4eb8-b12a-4034b322a4de",
+              "idLevel1": "c60b9a7d-9b6f-4f4f-8aba-a375a6ac3b60",
               "level1Name": "MACHALILLA",
               "postalCode": [
                 {
@@ -4120,17 +2726,8 @@
               ]
             },
             {
-              "idLevel1": "a764405d-bbe9-4b1c-aaf3-02c3ca63e970",
-              "level1Name": "PUERTO LÓPEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "adb7f2d7-60b4-4675-b34f-6847fb3393de",
-              "level1Name": "SALANGO",
+              "idLevel1": "09aaa76b-1ef5-43cc-b44a-3acdf2ee035d",
+              "level1Name": "PUERTO LOPEZ",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4140,11 +2737,11 @@
           ]
         },
         {
-          "idLevel2": "9d315d4e-fffb-40e2-a65e-09ff0afa0c59",
+          "idLevel2": "795a88e5-3be6-4c39-b638-4327100cc52e",
           "level2Name": "ROCAFUERTE",
           "firstLevel": [
             {
-              "idLevel1": "cec46716-36ba-4cdf-b2e4-3aa818807417",
+              "idLevel1": "aee3b56f-ea5f-413b-9be6-6c331ccfc91f",
               "level1Name": "ROCAFUERTE",
               "postalCode": [
                 {
@@ -4155,12 +2752,12 @@
           ]
         },
         {
-          "idLevel2": "9519d0b2-7ce7-4024-81b7-c90ecab16c0e",
+          "idLevel2": "aca1587e-f456-42e1-96b1-3a5d9368d15b",
           "level2Name": "SANTA ANA",
           "firstLevel": [
             {
-              "idLevel1": "35bf7575-94aa-4be0-9829-133b5be2acc2",
-              "level1Name": "AYACUCHO",
+              "idLevel1": "2fcefa33-16fe-4dc5-bfe0-361da06fbda2",
+              "level1Name": "SAN PABLO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4168,16 +2765,7 @@
               ]
             },
             {
-              "idLevel1": "b3f12a1a-f0ea-4610-9914-275094df6eb9",
-              "level1Name": "HONORATO VÁSQUEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d3929ea5-4059-41c1-b843-b5472ffb8a39",
+              "idLevel1": "a613ef2e-deb1-4e69-ab1c-3697d8fbe5ec",
               "level1Name": "SANTA ANA DE VUELTA LARGA",
               "postalCode": [
                 {
@@ -4188,20 +2776,11 @@
           ]
         },
         {
-          "idLevel2": "e4c2eb67-c3b0-4089-a929-96c77c3c5971",
+          "idLevel2": "3a2e978c-7ad5-4cf7-89bf-b2b71ad83709",
           "level2Name": "SAN VICENTE",
           "firstLevel": [
             {
-              "idLevel1": "33ac2367-9499-4032-a53f-4f89ea23eade",
-              "level1Name": "CANOA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "74e3945f-7be9-4631-9bb0-c67056f514c0",
+              "idLevel1": "9e142348-67b2-4cf8-b58e-bd9fdedb7e6d",
               "level1Name": "SAN VICENTE",
               "postalCode": [
                 {
@@ -4212,12 +2791,12 @@
           ]
         },
         {
-          "idLevel2": "204a1c5d-a5f0-4296-aad2-50b64f3a2096",
+          "idLevel2": "7d741551-62fe-4748-b63d-2ab99ad2bf0d",
           "level2Name": "SUCRE",
           "firstLevel": [
             {
-              "idLevel1": "c5041c78-b2f3-482a-84d2-69f7bf8f533b",
-              "level1Name": "BAHÍA DE CARÁQUEZ",
+              "idLevel1": "214bc4c0-3ba0-4e7c-b5e2-f4eaf619ebf4",
+              "level1Name": "BAHIA DE CARAQUEZ",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4225,17 +2804,8 @@
               ]
             },
             {
-              "idLevel1": "dedb37d4-42c4-43e4-a262-234d5187415e",
-              "level1Name": "CHARAPOTÓ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "3ee66c74-ceca-4185-a69d-51aeaf89df09",
-              "level1Name": "SAN ISIDRO",
+              "idLevel1": "6ea6fd2b-6c43-4bc9-98dc-688c0b354932",
+              "level1Name": "CHARAPOTO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4245,20 +2815,11 @@
           ]
         },
         {
-          "idLevel2": "8fd44176-84c8-4d0d-aab6-d715b67c6cbb",
+          "idLevel2": "8f262526-17bd-4ecb-913d-bfa8bba61cd5",
           "level2Name": "TOSAGUA",
           "firstLevel": [
             {
-              "idLevel1": "6b2be8a6-ae0b-4942-bd3c-4b172c7c48ed",
-              "level1Name": "ÁNGEL PEDRO GILER",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b11e5411-380e-4c81-ac37-461ea430e07a",
+              "idLevel1": "2fe7fc06-de0b-4a6f-9148-45b3ebcad8f8",
               "level1Name": "BACHILLERO",
               "postalCode": [
                 {
@@ -4267,7 +2828,7 @@
               ]
             },
             {
-              "idLevel1": "c3b58d2f-04f4-4641-a570-caee1eb239ec",
+              "idLevel1": "0d67afa6-e33f-4ffd-b04a-b48ec85b53c3",
               "level1Name": "TOSAGUA",
               "postalCode": [
                 {
@@ -4288,116 +2849,8 @@
           "level2Name": "GUALAQUIZA",
           "firstLevel": [
             {
-              "idLevel1": "f65826c7-8db2-466e-9b50-117ba1e2a656",
-              "level1Name": "BERMEJOS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "41c7321a-a0b2-434d-857f-7b9953e7a963",
-              "level1Name": "BOMBOÍZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b84c52c2-f0a4-43c1-adba-93f88d0848bc",
-              "level1Name": "CHIGÜINDA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "3873fe33-053e-4b23-aad2-26a254bd61ba",
-              "level1Name": "EL IDEAL",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d3a8df47-b65b-4307-8d4f-926af7936098",
-              "level1Name": "EL ROSARIO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "df8fe7dd-c4dc-4538-82c0-4844efaf9b3e",
               "level1Name": "GUALAQUIZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "43762ee2-463a-4238-b242-c8824395217e",
-              "level1Name": "NUEVA TARQUI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "a62ea452-1fb2-4390-b304-1a8eee9b0412",
-          "level2Name": "HUAMBOYA",
-          "firstLevel": [
-            {
-              "idLevel1": "c85660ca-77c1-4efa-b496-93c28e774e82",
-              "level1Name": "HUAMBOYA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "a73f0207-e31c-470c-98ae-d1fd7db77803",
-          "level2Name": "LIMÓN INDANZA",
-          "firstLevel": [
-            {
-              "idLevel1": "f52dc1f6-2ffb-46cd-b74d-eb5e8b257095",
-              "level1Name": "GENERAL LEONIDAS PLAZA GUTIÉRREZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "e8ddfa9c-3eba-4c36-8cba-1ce4c07965f3",
-              "level1Name": "INDANZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "6deed1c5-20ce-408f-bef3-e0d243ec4d69",
-          "level2Name": "LOGROÑO",
-          "firstLevel": [
-            {
-              "idLevel1": "96fd6dff-f46d-46cc-a3ff-5aba042a4068",
-              "level1Name": "LOGROÑO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4411,15 +2864,6 @@
           "level2Name": "MORONA",
           "firstLevel": [
             {
-              "idLevel1": "dae1bb7d-e759-47a2-b011-ed570cb47d1c",
-              "level1Name": "GENERAL PROAÑO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "48906e53-5679-4d65-b7c9-964999b17d79",
               "level1Name": "MACAS",
               "postalCode": [
@@ -4427,172 +2871,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "84b5ae4d-c2be-4acb-b746-2512e03a08bd",
-              "level1Name": "RÍO BLANCO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "13818daf-46ed-4033-a159-222056228766",
-          "level2Name": "PABLO SEXTO",
+          "idLevel2": "96d46726-841e-4d06-8b3a-c5233a33b2b7",
+          "level2Name": "SUCUA",
           "firstLevel": [
             {
-              "idLevel1": "43ccf29d-77ce-437a-af68-7495ae714d09",
-              "level1Name": "PABLO SEXTO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "cd3438f8-97e2-4018-b9e7-c60475edd65f",
-          "level2Name": "PALORA",
-          "firstLevel": [
-            {
-              "idLevel1": "a4bf1bc8-35ef-4e26-8031-360f671bc7b7",
-              "level1Name": "16 DE AGOSTO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1503d2d5-90df-4d07-94f0-44ecc450ab24",
-              "level1Name": "PALORA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "2e2d58ce-2ebf-40a6-9713-f205f2d40e11",
-              "level1Name": "SANGAY",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "442604fe-d7a4-4e1e-b21b-9856307dff35",
-          "level2Name": "SAN JUAN BOSCO",
-          "firstLevel": [
-            {
-              "idLevel1": "68480e5b-3126-4d2a-855e-69a2bd8bfd6c",
-              "level1Name": "SAN JUAN BOSCO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "00e4ce5f-5c3e-4dbd-a632-a3fed37828d7",
-          "level2Name": "SANTIAGO",
-          "firstLevel": [
-            {
-              "idLevel1": "be79f1e2-8d96-401c-ab70-cbf2eff39dec",
-              "level1Name": "PATUCA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "6581823c-6b08-427a-a73e-6869255d6447",
-              "level1Name": "SAN FRANCISCO DE CHINIMBIMI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "924f8e09-574f-4770-bb2e-c704e11b6672",
-              "level1Name": "SANTIAGO DE MÉNDEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "de4fd695-26f7-452c-af29-80a0ef3e6241",
-              "level1Name": "TAYUZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "1b5fcfc5-52d7-4dac-ba4a-1c2f4460c531",
-          "level2Name": "SUCÚA",
-          "firstLevel": [
-            {
-              "idLevel1": "e8c95568-779e-44c9-ab8c-002a11ced0da",
-              "level1Name": "ASUNCIÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0cb5e7f2-5b4a-49f3-a68a-19628dcece28",
-              "level1Name": "HUAMBI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "9956d036-327b-41aa-90b5-6b585d720d08",
-              "level1Name": "SANTA MARIANITA DE JESÚS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "2be14bb7-e804-4722-91ad-feb4643e610c",
-              "level1Name": "SUCÚA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "bb80d2e3-a0cd-4af4-a994-1097428dafd6",
-          "level2Name": "TIWINTZA",
-          "firstLevel": [
-            {
-              "idLevel1": "ae093da5-3248-4373-b45c-84c06f7fcfdb",
-              "level1Name": "SANTIAGO",
+              "idLevel1": "9293c4af-2c0b-4ab2-8a01-f76f243aa458",
+              "level1Name": "SUCUA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4614,24 +2902,6 @@
             {
               "idLevel1": "94a09396-a543-4828-bcf8-4c98d5df106e",
               "level1Name": "ARCHIDONA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "620a5454-45c6-4bf4-9454-75c0c2e7f81f",
-              "level1Name": "COTUNDO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "e4a46b9d-d9f1-43ca-b8a9-e0d7c0a98163",
-              "level1Name": "SAN PABLO DE USHPAYACU",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4669,15 +2939,6 @@
               ]
             },
             {
-              "idLevel1": "5df1386e-04cb-46c9-bdaa-0f310fa86f5a",
-              "level1Name": "SANTA ROSA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "24ed651c-8a9b-4af5-935a-02e0c071ba46",
               "level1Name": "SARDINAS",
               "postalCode": [
@@ -4700,15 +2961,6 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "07120691-17b7-4522-b4ed-7abb391e91fb",
-              "level1Name": "SAN FRANCISCO DE BORJA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
@@ -4717,8 +2969,8 @@
           "level2Name": "TENA",
           "firstLevel": [
             {
-              "idLevel1": "0ae59cbc-246e-4627-b1e1-d44c17ed4e8c",
-              "level1Name": "PANO",
+              "idLevel1": "3b6f9482-d590-44b1-a4c6-22b897365e64",
+              "level1Name": "PUERTO MISAHUALLI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4763,6 +3015,15 @@
                   "codeZIP": null
                 }
               ]
+            },
+            {
+              "idLevel1": "0308a348-63ba-456c-9e0b-042d0cc4320c",
+              "level1Name": "SAN LUIS DE ARMENIA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
             }
           ]
         },
@@ -4771,26 +3032,8 @@
           "level2Name": "LA JOYA DE LOS SACHAS",
           "firstLevel": [
             {
-              "idLevel1": "8d9c3bb6-6297-42f5-a5e6-7e1a7c331caa",
-              "level1Name": "ENOKANQUI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "45ad032d-57ff-487c-be51-33c93f416c60",
               "level1Name": "LA JOYA DE LOS SACHAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1f5d9e02-22dd-480c-97b2-3dd04adaa923",
-              "level1Name": "SAN SEBASTIÁN DEL COCA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4804,53 +3047,8 @@
           "level2Name": "LORETO",
           "firstLevel": [
             {
-              "idLevel1": "953d4f8a-63e7-4991-8ce0-18782ff38646",
-              "level1Name": "ÁVILA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "83009389-701f-4c10-9bcb-2ae2b4befe6c",
               "level1Name": "LORETO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "5985df5d-468b-4fbb-8112-4232187ee438",
-              "level1Name": "PUERTO MURIALDO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "70e55e95-9909-4b83-b1f9-f1a2f0fe5095",
-              "level1Name": "SAN JOSÉ DE DAHUANO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "e5bb7920-fd3e-4f27-bbf4-df246b76e267",
-              "level1Name": "SAN JOSÉ DE PAYAMINO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "418c22be-4597-46bd-aa8b-a3fab86f3612",
-              "level1Name": "SAN VICENTE DE HUATICOCHA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -4866,33 +3064,9 @@
       "level3Name": "PASTAZA",
       "secondLevel": [
         {
-          "idLevel2": "26d6e90e-e3b5-4d9a-a6da-fdd0354cfebe",
-          "level2Name": "ARAJUNO",
-          "firstLevel": [
-            {
-              "idLevel1": "0b59f8d0-01ff-47a3-b68a-689ae7834a17",
-              "level1Name": "ARAJUNO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "idLevel2": "e5656d63-a453-4610-b324-bdfba654fe4e",
           "level2Name": "MERA",
           "firstLevel": [
-            {
-              "idLevel1": "44f8a1d7-6ddb-4427-8116-f932622c46e1",
-              "level1Name": "MERA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "1392b9e2-a9b3-4aa3-8d03-cd2a564d522c",
               "level1Name": "SHELL",
@@ -4909,95 +3083,8 @@
           "level2Name": "PASTAZA",
           "firstLevel": [
             {
-              "idLevel1": "03a9f309-9da6-4f45-bcc5-5bead1b6bcad",
-              "level1Name": "DIEZ DE AGOSTO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "75fa9fd3-0ed7-485c-95eb-cb2f1e2c0ee2",
-              "level1Name": "EL TRIUNFO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "557ffd2c-a4be-4ae1-ae4e-1861c025349a",
-              "level1Name": "FÁTIMA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "4f52c97c-cc09-4645-9681-6e1aeaa8e7ed",
               "level1Name": "PUYO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "f2b9650a-7c71-452f-b354-8d4e45604a72",
-              "level1Name": "SIMÓN BOLÍVAR",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "29e0486a-6c35-4ffb-bb2f-16467b573aed",
-              "level1Name": "TARQUI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c659d900-7d55-4578-9d9b-b336a4a42165",
-              "level1Name": "TENIENTE HUGO ORTIZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "f64d3a95-d363-469c-8f18-04da126347fd",
-              "level1Name": "VERACRUZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "6806acd4-e1ac-467d-b727-72b714ec41f7",
-          "level2Name": "SANTA CLARA",
-          "firstLevel": [
-            {
-              "idLevel1": "9d21e959-6a15-4a55-a1a7-3a32b9114f0e",
-              "level1Name": "SAN JOSÉ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "aad52fe0-3a81-46bb-950b-acab9ddd3060",
-              "level1Name": "SANTA CLARA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5017,8 +3104,44 @@
           "level2Name": "CAYAMBE",
           "firstLevel": [
             {
+              "idLevel1": "d0bdf149-b18c-469a-9986-4bbc4532318b",
+              "level1Name": "ASCAZUBI",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
               "idLevel1": "ed6838ee-b7f4-474f-a2a6-9d9b0b5f237d",
               "level1Name": "CAYAMBE",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "5068da7e-36d6-483c-9b84-8e58079d6213",
+              "level1Name": "OTON",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "b011efa8-2576-4fc9-add2-6f05f0a73e99",
+              "level1Name": "SAN JOSE DE AYORA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "1bafdc82-0020-4752-a6fe-63a6bf35ade1",
+              "level1Name": "SANTA ROSA DE CUZUBAMBA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5032,8 +3155,8 @@
           "level2Name": "DISTRITO METROPOLITANO DE QUITO",
           "firstLevel": [
             {
-              "idLevel1": "6016a927-4330-4e1c-bf43-e5ee4f475893",
-              "level1Name": "ALANGASÍ",
+              "idLevel1": "7a11522a-164a-4482-87f6-41b09b6b0b00",
+              "level1Name": "ALANGASI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5041,8 +3164,8 @@
               ]
             },
             {
-              "idLevel1": "53a7d8f0-9064-44e2-889a-8601eba84aa0",
-              "level1Name": "AMAGUAÑA",
+              "idLevel1": "e283e8cd-7bd2-4938-a8e3-271118ed5a09",
+              "level1Name": "AMAGUANA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5059,8 +3182,8 @@
               ]
             },
             {
-              "idLevel1": "531a241b-8ac0-467e-8935-d47fe6cd55f8",
-              "level1Name": "CALACALÍ",
+              "idLevel1": "a9edaa36-752b-4518-a995-7d0405041b41",
+              "level1Name": "CALACALI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5068,8 +3191,8 @@
               ]
             },
             {
-              "idLevel1": "9dfa7856-98e3-4298-8877-d6386ba10b0a",
-              "level1Name": "CALDERÓN",
+              "idLevel1": "3f1c17ac-b079-43c1-8a54-2189d1154c8c",
+              "level1Name": "CALDERON",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5104,8 +3227,8 @@
               ]
             },
             {
-              "idLevel1": "cf5c74e8-9edf-496c-8ba7-019bcf1d09c4",
-              "level1Name": "CUMBAYÁ",
+              "idLevel1": "40bd60d5-1807-42a6-8fda-e83806c66e0b",
+              "level1Name": "CUMBAYA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5167,8 +3290,17 @@
               ]
             },
             {
-              "idLevel1": "7dbd3bf3-0e6e-4cec-8d0b-50bc93e18aef",
-              "level1Name": "NAYÓN",
+              "idLevel1": "7a64c05a-362f-4be5-87e5-8827eb562b64",
+              "level1Name": "NAYON",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "941c9b16-b0f1-433c-a31d-76a8f0c54d6a",
+              "level1Name": "NONO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5194,8 +3326,8 @@
               ]
             },
             {
-              "idLevel1": "90a78a47-002e-4e0e-a48a-6c3f94295d8a",
-              "level1Name": "PÍNTAG",
+              "idLevel1": "b74d52e4-9e3c-4061-a74d-c70979e5c7fa",
+              "level1Name": "PINTAG",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5205,15 +3337,6 @@
             {
               "idLevel1": "9d6d7c57-4032-4912-9239-f65d2274e990",
               "level1Name": "POMASQUI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d41c041a-c542-44bc-993a-8670be835332",
-              "level1Name": "PUÉLLARO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5248,15 +3371,6 @@
               ]
             },
             {
-              "idLevel1": "959425ea-5a98-4a0c-acd1-ac7e727545b0",
-              "level1Name": "SAN JOSÉ DE MINAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "16c6b39f-78a0-4b9d-bffb-6a9347e74002",
               "level1Name": "TABABELA",
               "postalCode": [
@@ -5275,8 +3389,8 @@
               ]
             },
             {
-              "idLevel1": "c5be48b5-4f86-4ec6-814d-52cb4b984b13",
-              "level1Name": "YARUQUÍ",
+              "idLevel1": "2e9b630f-2586-41aa-adf1-c54004db0e4e",
+              "level1Name": "YARUQUI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5284,8 +3398,8 @@
               ]
             },
             {
-              "idLevel1": "c3c68127-04a9-4cac-a843-8e94991f6312",
-              "level1Name": "ZÁMBIZA",
+              "idLevel1": "5a49b952-469d-4392-8732-ce6bc23738ef",
+              "level1Name": "ZAMBIZA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5295,11 +3409,11 @@
           ]
         },
         {
-          "idLevel2": "c33ecb57-36d0-4a67-8e51-e6d5b8060609",
-          "level2Name": "MEJÍA",
+          "idLevel2": "b74aa3b6-6709-430e-b172-b84fa42c9068",
+          "level2Name": "MEJIA",
           "firstLevel": [
             {
-              "idLevel1": "7703840c-23ea-4c12-a536-d04c919f0d6d",
+              "idLevel1": "7a963416-ed61-4d08-9d61-a406ccb04f7d",
               "level1Name": "ALOAG",
               "postalCode": [
                 {
@@ -5308,8 +3422,8 @@
               ]
             },
             {
-              "idLevel1": "eaa3abdd-10e6-44af-ae6a-a8602a2987e8",
-              "level1Name": "ALOASÍ",
+              "idLevel1": "c18e0baa-5fbd-4163-93c9-84ccd47067fa",
+              "level1Name": "ALOASI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5317,7 +3431,7 @@
               ]
             },
             {
-              "idLevel1": "0c4fff53-e49a-46b4-a729-0725d3250518",
+              "idLevel1": "06c10859-21e3-4c84-8257-9f688b8f7b6b",
               "level1Name": "CUTUGLAHUA",
               "postalCode": [
                 {
@@ -5326,7 +3440,16 @@
               ]
             },
             {
-              "idLevel1": "28d6ea0b-9d1e-4695-af7f-182ad4ef5d12",
+              "idLevel1": "33f578e3-4410-4584-a56f-e4cfa30ef639",
+              "level1Name": "EL CHAUPI",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "1958f0a3-a347-4776-90bf-90df28fecacd",
               "level1Name": "MACHACHI",
               "postalCode": [
                 {
@@ -5335,7 +3458,7 @@
               ]
             },
             {
-              "idLevel1": "69a41ad6-5e69-4b8e-9bd1-bd27f040a228",
+              "idLevel1": "035b69b0-20dd-4890-9712-5791d842299e",
               "level1Name": "TAMBILLO",
               "postalCode": [
                 {
@@ -5344,7 +3467,7 @@
               ]
             },
             {
-              "idLevel1": "f67c0077-10fa-4a30-b1d3-a43c9becf4f6",
+              "idLevel1": "5b1c8574-4a28-44ab-871a-b76436c3854f",
               "level1Name": "UYUMBICHO",
               "postalCode": [
                 {
@@ -5368,15 +3491,6 @@
               ]
             },
             {
-              "idLevel1": "753b849e-7532-444d-a50b-605c7247af18",
-              "level1Name": "MALCHINGUÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "3db95f7f-08f2-4c1a-a122-d431ff048673",
               "level1Name": "TABACUNDO",
               "postalCode": [
@@ -5388,6 +3502,15 @@
             {
               "idLevel1": "095866f5-61fd-4864-a597-1f002210cdf2",
               "level1Name": "TOCACHI",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "e3ef2f61-c87e-4887-8e8e-5c98408a3498",
+              "level1Name": "TUPIGACHI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5427,11 +3550,11 @@
           ]
         },
         {
-          "idLevel2": "655556b4-7e14-4244-86c8-41d02cc00d77",
-          "level2Name": "RUMIÑAHUI",
+          "idLevel2": "a52914df-eca2-47c2-83a2-c01ec3c6d6c0",
+          "level2Name": "RUMINAHUI",
           "firstLevel": [
             {
-              "idLevel1": "c2789998-9e16-44b6-98f2-a77334935ccf",
+              "idLevel1": "75cbd8b9-6bde-4fd9-8b06-52dbf5cfb2a0",
               "level1Name": "COTOGCHOA",
               "postalCode": [
                 {
@@ -5440,8 +3563,17 @@
               ]
             },
             {
-              "idLevel1": "dedc9f17-70f5-440b-9482-b89840200f77",
-              "level1Name": "SANGOLQUÍ",
+              "idLevel1": "57300e7d-cc6c-4e19-b325-bb647be77995",
+              "level1Name": "RUMIPAMBA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "0d083b05-eb0f-4b98-864b-25eb46cca20b",
+              "level1Name": "SANGOLQUI",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5500,15 +3632,6 @@
               ]
             },
             {
-              "idLevel1": "2e27030a-f494-45a5-a79f-9dc48c0db985",
-              "level1Name": "JOSÉ LUIS TAMAYO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "960156a6-8be4-4843-9159-b4f73e94d6f1",
               "level1Name": "SALINAS",
               "postalCode": [
@@ -5524,33 +3647,6 @@
           "level2Name": "SANTA ELENA",
           "firstLevel": [
             {
-              "idLevel1": "faf9e45d-f3e4-411f-b72f-cf16b31d14c1",
-              "level1Name": "ATAHUALPA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "32a89719-68c5-4b4d-872a-771c73363a5a",
-              "level1Name": "CHANDUY",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "ecc83356-b86d-4ce8-9ea2-17e589cf8808",
-              "level1Name": "COLONCHE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "34d9eb7e-0a97-40a1-8070-e44967165115",
               "level1Name": "MANGLARALTO",
               "postalCode": [
@@ -5560,8 +3656,8 @@
               ]
             },
             {
-              "idLevel1": "28fdb657-f459-44e6-905d-0138e8812dcd",
-              "level1Name": "SAN JOSÉ DE ANCÓN",
+              "idLevel1": "2f447701-85b0-48d7-812c-f0251bd1e03f",
+              "level1Name": "SAN JOSE DE ANCON",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5578,8 +3674,8 @@
               ]
             },
             {
-              "idLevel1": "ccf547ba-2597-45f8-8c89-c8e2a7b1ff33",
-              "level1Name": "SIMÓN BOLÍVAR",
+              "idLevel1": "fe168da7-843d-4b64-8ce2-f87a58742cf2",
+              "level1Name": "SIMON BOLIVAR",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5591,21 +3687,34 @@
       ]
     },
     {
-      "idLevels3": "b6e67cbc-84f1-4526-b798-2e246de5125d",
-      "level3Name": "SANTO DOMINGO",
-      "secondLevel": []
-    },
-    {
-      "idLevels3": "92f26a1c-398a-4efd-a339-5aa57fe635ab",
-      "level3Name": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "idLevels3": "ce8dcf69-41ea-4272-8976-8ca0499065e4",
+      "level3Name": "SANTO DOMINGO DE LOS TSACHILAS",
       "secondLevel": [
         {
-          "idLevel2": "b735d5a7-0a39-4e6c-96d4-a5c3c2571359",
+          "idLevel2": "d840b2bb-ee2b-4ed9-8fa9-1d7754a9602c",
           "level2Name": "LA CONCORDIA",
           "firstLevel": [
             {
-              "idLevel1": "72b2ebd1-92e6-41a2-95a3-c1c06aba057f",
+              "idLevel1": "ee8a3779-d113-48d7-8114-0aa69d453722",
               "level1Name": "LA CONCORDIA",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "b03d82b3-21a3-4ecc-84bd-84b70f5a4448",
+              "level1Name": "LA VILLEGAS",
+              "postalCode": [
+                {
+                  "codeZIP": null
+                }
+              ]
+            },
+            {
+              "idLevel1": "91369d2e-5b24-4222-b22b-c2977e6680e0",
+              "level1Name": "MONTERREY",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5615,12 +3724,12 @@
           ]
         },
         {
-          "idLevel2": "c7892fa0-c3ca-4fba-9678-59c9140be1e0",
+          "idLevel2": "7f4b6cda-eb34-44ce-be4e-300587740b90",
           "level2Name": "SANTO DOMINGO",
           "firstLevel": [
             {
-              "idLevel1": "ac731f2d-550c-448b-a79d-86289b5a7e17",
-              "level1Name": "ALLURIQUÍN",
+              "idLevel1": "5ce58ccd-fa91-4e6f-9c63-1c8e946f725a",
+              "level1Name": "LUZ DE AMERICA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5628,34 +3737,7 @@
               ]
             },
             {
-              "idLevel1": "590ea40f-1edf-400f-af99-3fe8826a15bc",
-              "level1Name": "LUZ DE AMÉRICA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "37eb2497-d69a-4877-ab4e-71ade7ee1bea",
-              "level1Name": "PUERTO LIMÓN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "6997677e-eeb7-4991-b89e-6ac6ad22b133",
-              "level1Name": "SAN JACINTO DEL BÚA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d318f6a2-0685-4bec-8f22-60d97cc01256",
+              "idLevel1": "57283bf1-0dfe-4220-87ac-f2c3d4a49297",
               "level1Name": "SANTO DOMINGO DE LOS COLORADOS",
               "postalCode": [
                 {
@@ -5664,7 +3746,7 @@
               ]
             },
             {
-              "idLevel1": "4a185862-6699-4d0d-9056-cd2feb225be3",
+              "idLevel1": "666cab91-c994-4307-977c-21102833e4c8",
               "level1Name": "VALLE HERMOSO",
               "postalCode": [
                 {
@@ -5677,96 +3759,15 @@
       ]
     },
     {
-      "idLevels3": "b6f40ba5-d3a5-451c-901f-e1ac6be5778f",
-      "level3Name": "SUCUMBÍOS",
+      "idLevels3": "b69e54a9-d615-4bab-819c-72e05db9ad3a",
+      "level3Name": "SUCUMBIOS",
       "secondLevel": [
         {
-          "idLevel2": "90914469-97e4-4fac-b373-f29ea1ae5f5c",
-          "level2Name": "CASCALES",
-          "firstLevel": [
-            {
-              "idLevel1": "7a956417-2bc4-47ab-9aac-9b412bdc48a8",
-              "level1Name": "EL DORADO DE CASCALES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "4f4788d5-6a20-4ca7-aac8-03c0c5826a09",
-              "level1Name": "SEVILLA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "321e17f8-73dc-40e2-b288-8dd843292180",
-          "level2Name": "CUYABENO",
-          "firstLevel": [
-            {
-              "idLevel1": "a4a6d7e3-84c9-45ba-9212-967b5c98ce30",
-              "level1Name": "AGUAS NEGRAS",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "29045d1e-ad49-4740-b928-40a1d6555dce",
-          "level2Name": "GONZALO PIZARRO",
-          "firstLevel": [
-            {
-              "idLevel1": "1b48982d-d7fb-4066-be3c-d4aec01913e1",
-              "level1Name": "EL REVENTADOR",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "db6afda9-556f-4d8b-aebb-b58c59936659",
-              "level1Name": "GONZALO PIZARRO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "da0d93b5-cda8-4d8a-97f0-2ba40e7298a4",
-              "level1Name": "LUMBAQUÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "c9ea1767-de9e-431a-bb19-7f1200e8e468",
+          "idLevel2": "8bbba4d6-e0e8-4d87-9af0-ead5e6d526f7",
           "level2Name": "LAGO AGRIO",
           "firstLevel": [
             {
-              "idLevel1": "507acd82-20ed-4242-bb20-cf06ca324803",
-              "level1Name": "DURENO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "6ad72535-3734-4abb-84b8-9f2abb463607",
+              "idLevel1": "0761f1b5-a6a1-4177-bfe2-2f87fba2b682",
               "level1Name": "EL ENO",
               "postalCode": [
                 {
@@ -5775,35 +3776,8 @@
               ]
             },
             {
-              "idLevel1": "507100e8-afae-40cb-ba5d-091f537fad78",
-              "level1Name": "JAMBELÍ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "351391ad-2f5f-46cb-88f0-25a6834a268f",
+              "idLevel1": "d4137c93-7985-482a-8ce4-eb7979108676",
               "level1Name": "NUEVA LOJA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "b277792c-9bac-4f08-8a68-d0faf4ac1747",
-              "level1Name": "PACAYACU",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "2689c8c6-ce77-4b47-82a0-c74f27fac62b",
-              "level1Name": "SANTA CECILIA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5813,20 +3787,11 @@
           ]
         },
         {
-          "idLevel2": "c912d18a-97eb-4863-95d8-9af099019341",
+          "idLevel2": "cddc5a0a-0dd9-4b81-9e4d-efb1da2d9922",
           "level2Name": "SHUSHUFINDI",
           "firstLevel": [
             {
-              "idLevel1": "85da73bb-2b2f-4a12-800d-b20f1451093e",
-              "level1Name": "SAN PEDRO DE LOS COFÁNES",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "0ff94ff6-6950-4a43-b649-af3ecfe81e97",
+              "idLevel1": "2d832044-f303-4784-b4d9-42fa71bde1ef",
               "level1Name": "SHUSHUFINDI",
               "postalCode": [
                 {
@@ -5835,7 +3800,7 @@
               ]
             },
             {
-              "idLevel1": "6d19744e-4533-401f-bfc8-4dd603910824",
+              "idLevel1": "3645ddbc-2992-427c-8b3b-f221f59ed49d",
               "level1Name": "SIETE DE JULIO",
               "postalCode": [
                 {
@@ -5856,44 +3821,8 @@
           "level2Name": "AMBATO",
           "firstLevel": [
             {
-              "idLevel1": "088bbaea-defb-485c-ace7-e747bc34baf4",
-              "level1Name": "AMBATILLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "f4262744-f3f9-4671-8092-39c227166835",
               "level1Name": "AMBATO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "8cf06da0-d463-4402-93cd-ce5fee45d0e8",
-              "level1Name": "ATAHUALPA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "038d1b23-c2ee-4d5e-ac57-377071942f37",
-              "level1Name": "AUGUSTO N. MARTÍNEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "49883fed-5e52-45bc-8cec-1125f08fd2f7",
-              "level1Name": "CUNCHIBAMBA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5919,42 +3848,6 @@
               ]
             },
             {
-              "idLevel1": "61737968-51cc-4efe-ac7d-e53dba034f90",
-              "level1Name": "MONTALVO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "20016ef5-611d-43ba-bbc5-286e8179d3b0",
-              "level1Name": "PICAIHUA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "9a38f37e-155a-4c4f-8019-b2257e7cfc31",
-              "level1Name": "QUISAPINCHA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1da09d49-b737-4130-ac62-53a05507530e",
-              "level1Name": "SAN BARTOLOMÉ DE PINLLO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "1ef62f90-2aad-40b9-bd3d-e3aeec69881a",
               "level1Name": "SANTA ROSA",
               "postalCode": [
@@ -5971,25 +3864,16 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "7d666e27-e54c-4771-937d-0df09250d619",
-              "level1Name": "UNAMUNCHO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
         {
-          "idLevel2": "102d47a0-9169-4183-a728-fb6f33a56add",
-          "level2Name": "BAÑOS DE AGUA SANTA",
+          "idLevel2": "e197c326-5ddc-4209-bad9-4f6463610468",
+          "level2Name": "BANOS DE AGUA SANTA",
           "firstLevel": [
             {
-              "idLevel1": "5c97194e-dad8-46a0-babb-1f5d45b7ebf0",
-              "level1Name": "BAÑOS",
+              "idLevel1": "50ae9dae-1279-40e8-984c-692b023100d3",
+              "level1Name": "BANOS",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -5997,34 +3881,7 @@
               ]
             },
             {
-              "idLevel1": "5045c3e8-3f0f-495f-afb6-9b0fbb88bdf0",
-              "level1Name": "LLIGUA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "76b18997-aa5b-4d02-977c-99c49849901e",
-              "level1Name": "RÍO NEGRO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1c8fafbd-5c7e-43d8-8035-306636b509b5",
-              "level1Name": "RÍO VERDE",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "46a0f232-912c-4a34-8336-5f7ad0a1be6b",
+              "idLevel1": "9fe82517-f2ca-437f-bc50-4a68c0e760f7",
               "level1Name": "ULBA",
               "postalCode": [
                 {
@@ -6091,15 +3948,6 @@
                   "codeZIP": null
                 }
               ]
-            },
-            {
-              "idLevel1": "91923c57-1fab-4458-867c-da12335833af",
-              "level1Name": "RUMIPAMBA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
             }
           ]
         },
@@ -6107,33 +3955,6 @@
           "idLevel2": "2894f651-2815-43c6-9606-c407fb33fa43",
           "level2Name": "SAN PEDRO DE PELILEO",
           "firstLevel": [
-            {
-              "idLevel1": "e05cc577-76e3-4994-91ec-9f0a937b3481",
-              "level1Name": "BENÍTEZ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "8e9b4fd0-1fc6-4b16-b107-a19219fcbef1",
-              "level1Name": "GARCÍA MORENO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "cae349ec-9c74-4d4d-b15b-d47dab0c9c25",
-              "level1Name": "GUAMBALÓ",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
             {
               "idLevel1": "31ee9229-6e47-4d6f-88fb-98b29a0aab5c",
               "level1Name": "PELILEO",
@@ -6155,30 +3976,12 @@
           ]
         },
         {
-          "idLevel2": "23eff4b8-aa90-43bc-8aa7-e03624b7382e",
-          "level2Name": "SANTIAGO DE PÍLLARO",
+          "idLevel2": "89d9a169-86b9-4787-8b39-a4fe25cfbd23",
+          "level2Name": "SANTIAGO DE PILLARO",
           "firstLevel": [
             {
-              "idLevel1": "fbbf7361-b298-4881-a572-1e599a1cf93a",
-              "level1Name": "BAQUERIZO MORENO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1e297593-11b7-475e-8a40-5b985e4a888e",
-              "level1Name": "EMILIO MARÍA TERÁN",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "c9f8187b-2a80-403d-8360-8582ad116953",
-              "level1Name": "PÍLLARO",
+              "idLevel1": "2f69def5-3a90-4416-bd23-2a1d3ccccd73",
+              "level1Name": "PILLARO",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -6209,11 +4012,11 @@
       "level3Name": "ZAMORA CHINCHIPE",
       "secondLevel": [
         {
-          "idLevel2": "84a0a076-8a00-47a6-8964-f030a0931907",
-          "level2Name": "CENTINELA DEL CÓNDOR",
+          "idLevel2": "6a2893cd-6888-4891-9b6e-be6da18e9bb6",
+          "level2Name": "CENTINELA DEL CONDOR",
           "firstLevel": [
             {
-              "idLevel1": "aa1f1db1-67b0-42be-8de1-afe2d1fc31a2",
+              "idLevel1": "fd0d36cd-4b31-45d1-ac48-db6d28afc66a",
               "level1Name": "PANGUINTZA",
               "postalCode": [
                 {
@@ -6222,32 +4025,8 @@
               ]
             },
             {
-              "idLevel1": "9faa7f40-857f-4526-88a3-07a08b1dd548",
-              "level1Name": "TRIUNFO DORADO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "d150189d-9c9f-459b-83b4-682257c3df68",
+              "idLevel1": "e5be6a02-8cf9-4850-a606-47e2a4a888d2",
               "level1Name": "ZUMBI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "5727d9a8-3176-43a9-a967-43f722911895",
-          "level2Name": "CHINCHIPE",
-          "firstLevel": [
-            {
-              "idLevel1": "58731a0d-e43f-4f0f-b242-c938e9866bea",
-              "level1Name": "ZUMBA",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -6261,15 +4040,6 @@
           "level2Name": "EL PANGUI",
           "firstLevel": [
             {
-              "idLevel1": "5a5debd1-a34c-4d60-9e44-dfb99b3fe252",
-              "level1Name": "EL GUISME",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
               "idLevel1": "96709129-0770-4e99-9d8e-347245e7a07c",
               "level1Name": "EL PANGUI",
               "postalCode": [
@@ -6281,93 +4051,6 @@
             {
               "idLevel1": "2c3d3e84-53f8-4b53-9d04-fbf22be031a7",
               "level1Name": "PACHICUTZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "a506ff0b-e1f5-4e52-b1eb-5aff11297306",
-              "level1Name": "TUNDAYME",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "4e1c24cc-1413-4330-abd7-b4d07270d403",
-          "level2Name": "NANGARITZA",
-          "firstLevel": [
-            {
-              "idLevel1": "ba0aeb86-54d6-44f5-a092-d495f8956879",
-              "level1Name": "GUAYZIMI",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "bde38372-3635-48af-920e-5cbdda21c9c0",
-          "level2Name": "PALANDA",
-          "firstLevel": [
-            {
-              "idLevel1": "35aa02a2-f4c7-425d-a372-3233e9d099c0",
-              "level1Name": "PALANDA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "1d75157d-bef5-4423-ae93-48921e7d7b31",
-              "level1Name": "VALLADOLID",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "ba0c41ac-658c-4281-985f-ae675fb14f66",
-          "level2Name": "PAQUISHA",
-          "firstLevel": [
-            {
-              "idLevel1": "09b3d0a7-c029-4fc7-b1ef-062188c84a61",
-              "level1Name": "PAQUISHA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "idLevel2": "d92f59aa-a3d4-4d40-ad86-117bc9562851",
-          "level2Name": "YACUAMBI",
-          "firstLevel": [
-            {
-              "idLevel1": "d3db4981-7290-44c9-bf50-aec96750fb52",
-              "level1Name": "28 DE MAYO",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "28a5e56b-9e68-4633-98c0-7480e0c2503a",
-              "level1Name": "LA PAZ",
               "postalCode": [
                 {
                   "codeZIP": null
@@ -6407,15 +4090,6 @@
             {
               "idLevel1": "02c9832b-437e-4ddd-a79b-7d51d58146c6",
               "level1Name": "CUMBARATZA",
-              "postalCode": [
-                {
-                  "codeZIP": null
-                }
-              ]
-            },
-            {
-              "idLevel1": "80373a12-0f61-4696-81c9-302b2e95b256",
-              "level1Name": "GUADALUPE",
               "postalCode": [
                 {
                   "codeZIP": null
