@@ -216,6 +216,7 @@
         },
         "announcement_MxWXNX": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "<p>¡Compra ahora con Diners y empieza a pagar en un mes!</p>",
             "text_before_size": 12,
